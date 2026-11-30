@@ -3816,7 +3816,7 @@ ${crumb([{t:'Home',h:'#/'},{t:'News',h:'#/news'},{t:a.title}])}
   ${a.summary ? `<p class="lede mt16">${esc(a.summary)}</p>` : ''}
   <div class="prose mt32">${md(a.body||'')}</div>
   ${ytCard}
-  ${(a.gallery && a.gallery.length) ? `<div class="mt40"><div class="sec-idx"><span class="lbl">${cx('pages.article.galleryEyebrow', 'Gallery')}</span><i></i></div><div class="grid g4 mt24">${a.gallery.map(src=>`<a class="rv" href="${esc(_assetSrc(src))}" target="_blank" rel="noopener noreferrer" style="display:block;border-radius:14px;overflow:hidden;box-shadow:0 10px 30px -22px rgba(0,0,0,.22);border:1px solid var(--line)"><img src="${esc(_assetSrc(src))}" alt="${esc(a.title)}" loading="lazy" style="width:100%;height:100%;max-height:400px;object-fit:cover;display:block"></a>`).join('')}</div></div>` : ''}
+  ${(a.gallery && a.gallery.length) ? `<div class="mt40"><div class="sec-idx"><span class="lbl">${cx('pages.article.galleryEyebrow', 'Gallery')}</span><i></i></div><div class="grid g4 mt24" style="align-items:start">${a.gallery.map(src=>`<a class="rv" href="${esc(_assetSrc(src))}" target="_blank" rel="noopener noreferrer" style="display:block"><img src="${esc(_assetSrc(src))}" alt="${esc(a.title)}" loading="lazy" style="width:100%;height:auto;display:block;border-radius:14px;border:1px solid var(--line);box-shadow:0 10px 30px -22px rgba(0,0,0,.22)"></a>`).join('')}</div></div>` : ''}
   ${(a.links && a.links.length) ? `<div class="mt32" style="display:flex;gap:12px;flex-wrap:wrap">${a.links.map(l=>`<a class="btn ghost" href="${esc(l.u||'#')}" target="_blank" rel="noopener noreferrer">${esc(l.l||'Link')} <span class="ar" aria-hidden="true">&rarr;</span></a>`).join('')}</div>` : ''}
 </div></section>
 <section class="sec tint"><div class="wrap">
