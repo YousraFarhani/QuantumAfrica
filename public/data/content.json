@@ -476,7 +476,11 @@
       "photo": "media/team/Rana.jpeg",
       "bio": "Rana Saad is a Machine Learning Engineer at Qanary, an IBM Qiskit Advocate, and founder of QCity, a student-led quantum computing community at Zewail City.",
       "fullBio": "Rana Saad is a Machine Learning Engineer at Qanary, an IBM Qiskit Advocate, and founder of QCity, a student-led quantum computing community at Zewail City.",
-      "interests": [],
+      "interests": [
+        "Quantum Computing",
+        "Quantum Programming",
+        "QML"
+      ],
       "chapter": "",
       "linkedin": "https://www.linkedin.com/in/ranazsaad",
       "scholar": "",
