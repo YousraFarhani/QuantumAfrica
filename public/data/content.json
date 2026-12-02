@@ -79,10 +79,10 @@
     "ctaSecondary": ""
   },
   "stats": {
-    "members": 361,
+    "members": 414,
     "chapters": 9,
-    "countries": 48,
-    "events": 10,
+    "countries": 51,
+    "events": 12,
     "projects": 7,
     "partners": 12,
     "note": "Audited HTTP PUT simulated admin browser save after paths fix",

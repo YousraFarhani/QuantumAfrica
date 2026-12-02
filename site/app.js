@@ -1630,10 +1630,10 @@ PAGES.home = () => `
 
 <section class="stats-band">
   <div class="wrap"><div class="stats">
-    ${[[cnum('stats.members',361),'Community members',''],
+    ${[[cnum('stats.members',414),'Community members',''],
        [cnum('stats.chapters',8),'Chapters',''],
-       [cnum('stats.countries',48),'Countries reached',''],
-       [cnum('stats.events',10),'Events held','']]
+       [cnum('stats.countries',51),'Countries reached',''],
+       [cnum('stats.events',12),'Events held','']]
       .map(([n,l,sfx])=>`<div class="stat"><div class="n" data-count="${n}"${sfx?` data-suffix="${sfx}"`:''}>0</div><span class="u"></span><div class="l">${l}</div></div>`).join('')}
   </div></div>
 </section>
@@ -1867,7 +1867,7 @@ ${crumb([{t:'Home',h:'#/'},{t:'About'}])}
     <div class="panel mt16">
       <h5>${cx('pages.about.glancePanelHead', 'At a glance')}</h5>
       <dl class="dl-list">
-        <div class="dl-item"><dt>Members</dt><dd>${cnum('stats.members','361')}</dd></div>
+        <div class="dl-item"><dt>Members</dt><dd>${cnum('stats.members','414')}</dd></div>
         <div class="dl-item"><dt>Chapters</dt><dd>${cnum('stats.chapters',8)}</dd></div>
         <div class="dl-item"><dt>Founded</dt><dd>${cx('site.founded', pht('YEAR'))}</dd></div>
         <div class="dl-item"><dt>Location</dt><dd>${cx('site.registered', pht('COUNTRY'))}</dd></div>
@@ -1898,10 +1898,10 @@ ${crumb([{t:'Home',h:'#/'},{t:'About',h:'#/about'},{t:'Our Impact'}])}
 
 <section class="sec flush"><div class="wrap">
   <div class="bignum">
-    ${[[cnum('stats.members',361),'',cx('pages.impact.kpi1Key','Community members'),cx('pages.impact.kpi1Desc','Across the continent and the diaspora.')],
+    ${[[cnum('stats.members',414),'',cx('pages.impact.kpi1Key','Community members'),cx('pages.impact.kpi1Desc','Across the continent and the diaspora.')],
        [cnum('stats.chapters',8),'',cx('pages.impact.kpi2Key','National chapters'),cx('pages.impact.kpi2Desc','Across North, West, East and Southern Africa.')],
        [cnum('stats.projects',4),'',cx('pages.impact.kpi3Key','Research projects'),cx('pages.impact.kpi3Desc','All open to new contributors.')],
-       [cnum('stats.countries',48),'',cx('pages.impact.kpi4Key','Countries reached'),cx('pages.impact.kpi4Desc','Across the continent and the diaspora.')],
+       [cnum('stats.countries',51),'',cx('pages.impact.kpi4Key','Countries reached'),cx('pages.impact.kpi4Desc','Across the continent and the diaspora.')],
        [cnum('stats.events',12),'',cx('pages.impact.kpi5Key','Events held'),cx('pages.impact.kpi5Desc','Webinars, workshops and chapter events.')],
        [cval('stats.partners'),'',cx('pages.impact.kpi6Key','Partner institutions'),cx('pages.impact.kpi6Desc','Institutions that trust our vision.')]]
       .map(([n,sfx,k,d])=>`<div class="bigcell rv">${n===''
@@ -3445,9 +3445,9 @@ ${PEOPLE_GROUPS.map(([g, note], gi) => `
     cx('pages.people.wideLede', '')
   )}
   <div class="grid g3">
-    ${[[cx('pages.people.p1N','361'),cx('pages.people.p1K','Members'),cx('pages.people.p1D','Across the continent and the diaspora.')],
+    ${[[cx('pages.people.p1N','414'),cx('pages.people.p1K','Members'),cx('pages.people.p1D','Across the continent and the diaspora.')],
        [cx('pages.people.p2N','9'),cx('pages.people.p2K','Chapters'),cx('pages.people.p2D','Each with its own team.')],
-       [cx('pages.people.p3N','48'),cx('pages.people.p3K','Countries reached'),cx('pages.people.p3D','Members, attendees and collaborators.')]
+       [cx('pages.people.p3N','51'),cx('pages.people.p3K','Countries reached'),cx('pages.people.p3D','Members, attendees and collaborators.')]
       ].map(([n,k,d])=>`<div class="pillar rv"><span class="pi">${esc(n)}</span><h3 style="font-size:1.22rem">${esc(k)}</h3><p>${esc(d)}</p></div>`).join('')}
   </div>
 </div></section>
@@ -3499,7 +3499,7 @@ ${crumb([{t:'Home',h:'#/'},{t:'Collaborators & Partners',h:'#/partners'}])}
     cx('pages.partners.whyLede','A credible, measurable way to invest in African quantum capacity, with real reach, transparent outcomes and a single entry point to the continent.')
   )}
   <div class="grid g3">
-    ${[[cx('pages.partners.why1Title','Continental reach'),cx('pages.partners.why1Body','Chapters in nine countries and a network reaching learners and researchers in 48 countries.')],
+    ${[[cx('pages.partners.why1Title','Continental reach'),cx('pages.partners.why1Body','Chapters in nine countries and a network reaching learners and researchers in 51 countries.')],
        [cx('pages.partners.why2Title','Credibility and governance'),cx('pages.partners.why2Body','A board of directors, published outcomes and reporting you can take to your own stakeholders.')],
        [cx('pages.partners.why3Title','Measurable impact'),cx('pages.partners.why3Body','Every programme is tracked: participants, completions, research outputs and ventures supported.')],
        [cx('pages.partners.why4Title','Talent pipeline'),cx('pages.partners.why4Body','Direct access to the students, researchers and founders building Africa&rsquo;s quantum future.')],
@@ -3508,7 +3508,7 @@ ${crumb([{t:'Home',h:'#/'},{t:'Collaborators & Partners',h:'#/partners'}])}
       .map(([t,d])=>`<div class="card pad rv why-card"><div class="card-b"><h4>${t}</h4><p>${d}</p></div></div>`).join('')}
   </div>
   <div class="metric-row">
-    ${[[cnum('stats.chapters',9),'National chapters'],[cnum('stats.countries',48),'Countries reached'],[cnum('stats.members',361),'Community members'],[cnum('stats.events',10),'Events held']]
+    ${[[cnum('stats.chapters',9),'National chapters'],[cnum('stats.countries',51),'Countries reached'],[cnum('stats.members',414),'Community members'],[cnum('stats.events',12),'Events held']]
       .map(([n,l])=>`<div class="metric"><span class="n">${n}</span><span class="l">${l}</span></div>`).join('')}
   </div>
   <div class="phero-meta" style="margin-top:30px">
@@ -3650,7 +3650,7 @@ ${crumb([{t:'Home',h:'#/'},{t:'For Students'}])}
 <section class="cta-band">
   ${ringMark('cta-ring')}
   <div class="wrap"><div class="hero-eye">${cx('pages.students.ctaBandEyebrow', 'Get started')}</div>
-    <h2 class="mt24">${cx('pages.students.ctaBandTitle', 'Join 361 people already in the community.')}</h2>
+    <h2 class="mt24">${cx('pages.students.ctaBandTitle', 'Join 414 people already in the community.')}</h2>
     <div class="btns"><a class="btn teal" href="#/join">${cx('pages.students.ctaBandBtn1', 'Join Quantum Africa')} <span class="ar" aria-hidden="true">&rarr;</span></a><a class="btn inv ghost" href="#/education">${cx('pages.students.ctaBandBtn2', 'Browse programmes')}</a></div>
   </div>
 </section>`;
