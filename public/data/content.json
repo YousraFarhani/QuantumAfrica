@@ -158,7 +158,7 @@
       "category": "",
       "role": "Board Director",
       "institution": "",
-      "country": "",
+      "country": "South Africa",
       "photo": "media/maria_schuld.jpg",
       "bio": "Maria has spent the past decade exploring the intersection of machine learning and quantum computing. Currently between jobs, she spent the last 9 years working remotely for Xanadu, a Canadian quantum technology startup, where she led the quantum machine learning team's efforts to make new ways of machine learning a reality. Maria co-authored the standard textbook in the field, \"Machine Learning with Quantum Computers\", as well as numerous papers on the intersection between AI and quantum sciences, and was one of the core developers of the PennyLane open source software framework for quantum computing. She received her PhD in theoretical physics from the University of KwaZulu-Natal in South Africa in 2017, and her passion projects, such as the long-standing involvement in the Deep Learning Indaba, use AI to understand and strengthen people on the African continent.",
       "fullBio": "Maria has spent the past decade exploring the intersection of machine learning and quantum computing. Currently between jobs, she spent the last 9 years working remotely for Xanadu, a Canadian quantum technology startup, where she led the quantum machine learning team's efforts to make new ways of machine learning a reality. Maria co-authored the standard textbook in the field, \"Machine Learning with Quantum Computers\", as well as numerous papers on the intersection between AI and quantum sciences, and was one of the core developers of the PennyLane open source software framework for quantum computing. She received her PhD in theoretical physics from the University of KwaZulu-Natal in South Africa in 2017, and her passion projects, such as the long-standing involvement in the Deep Learning Indaba, use AI to understand and strengthen people on the African continent.",
@@ -463,6 +463,22 @@
       ],
       "chapter": "Quantum Egypt",
       "linkedin": "https://www.linkedin.com/in/gamal-moneep/",
+      "scholar": "",
+      "orcid": ""
+    },
+    {
+      "name": "Rana Saad",
+      "group": "Directors and Leadership",
+      "category": "",
+      "role": "Education & Outreach",
+      "institution": "",
+      "country": "Egypt",
+      "photo": "media/team/Rana.jpeg",
+      "bio": "Rana Saad is a Machine Learning Engineer at Qanary, an IBM Qiskit Advocate, and founder of QCity, a student-led quantum computing community at Zewail City.",
+      "fullBio": "Rana Saad is a Machine Learning Engineer at Qanary, an IBM Qiskit Advocate, and founder of QCity, a student-led quantum computing community at Zewail City.",
+      "interests": [],
+      "chapter": "",
+      "linkedin": "https://www.linkedin.com/in/ranazsaad",
       "scholar": "",
       "orcid": ""
     }
