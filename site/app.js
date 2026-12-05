@@ -958,6 +958,7 @@ let PEOPLE = [
 ];
 const PEOPLE_GROUPS = [
   ['Directors and Leadership',''],
+  ['Scientific Advisory Committee',''],
   ['Chapter leads',''],
 ];
 const PERSON_LINKS = [

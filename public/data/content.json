@@ -485,6 +485,86 @@
       "linkedin": "https://www.linkedin.com/in/ranazsaad",
       "scholar": "",
       "orcid": ""
+    },
+    {
+      "name": "Mohamed Elmi Ahmed",
+      "group": "Chapter leads",
+      "category": "",
+      "role": "Somalia Chapter Lead",
+      "institution": "",
+      "country": "Somalia",
+      "photo": "media/team/Mohamed Elmi - Mohamed Elmi Ahmed.jpg",
+      "bio": "Lecturer and AI researcher, leading Quantum Africa's chapter in Somalia.",
+      "fullBio": "Lecturer and AI researcher, leading Quantum Africa's chapter in Somalia.",
+      "interests": [
+        "Artificial Intelligence"
+      ],
+      "chapter": "Somalia",
+      "linkedin": "https://www.linkedin.com/in/engmohamedelmi/",
+      "scholar": "",
+      "orcid": ""
+    },
+    {
+      "name": "Dr. Masialeti Masialeti",
+      "group": "Scientific Advisory Committee",
+      "category": "",
+      "role": "Head of IT and Digital, First Quantum Minerals; Adjunct Information Systems Faculty, Copperbelt University",
+      "institution": "First Quantum Minerals · Copperbelt University",
+      "country": "Zambia",
+      "photo": "media/team/Masialeti Masialeti Portrait - Masialeti Masialeti.png",
+      "bio": "Head of IT and Digital at First Quantum Minerals and Adjunct Information Systems Faculty at Copperbelt University.",
+      "fullBio": "Dr. Masialeti Masialeti is Head of IT and Digital (IT & Digital) at First Quantum Minerals, and Adjunct Information Systems Faculty at Copperbelt University.",
+      "interests": [
+        "Information Systems"
+      ],
+      "chapter": "",
+      "linkedin": "https://www.linkedin.com/in/mmasialeti/",
+      "scholar": "",
+      "orcid": "https://orcid.org/0000-0002-5507-1207"
+    },
+    {
+      "name": "Dr. Safia Djemame",
+      "group": "Scientific Advisory Committee",
+      "category": "",
+      "role": "Lecturer and Researcher, Department of Computer Science; Head of the National Master's Programme in Quantum Computing",
+      "institution": "Ferhat Abbas University of Setif 1",
+      "country": "Algeria",
+      "photo": "media/team/Photo-Djemame - s_djemame@yahoo.fr.jpg",
+      "bio": "Lecturer and Researcher in the Department of Computer Science at Ferhat Abbas University of Setif 1, Algeria, and head of the national master's programme in quantum computing.",
+      "fullBio": "Dr. Safia Djemame Zazoua is a Lecturer and Researcher in the Department of Computer Science at Ferhat Abbas University of Setif 1, Algeria.\n\nShe is a member of the Artificial Intelligence Laboratory, where she leads the research team \"Next-Gen AI Models and Applications.\" She is the head of the national master programme in quantum computing, and the doctoral school of QC.\n\nHer research interests include Artificial Intelligence, Quantum Computing, Quantum Machine Learning, and Image Processing. She is also interested in optimization techniques, bio-inspired algorithms, and metaheuristics.\n\nHer recent research focuses on exploring Quantum Machine Learning approaches for medical applications, particularly cancer detection.\n\nShe is actively involved in advancing Quantum Computing education and research through academic collaborations and interdisciplinary initiatives.",
+      "interests": [
+        "Artificial Intelligence",
+        "Quantum Computing",
+        "Quantum Machine Learning",
+        "Image Processing",
+        "Optimization",
+        "Bio-inspired Algorithms",
+        "Metaheuristics"
+      ],
+      "chapter": "",
+      "linkedin": "https://www.linkedin.com/in/safia-djemame-9814183a/",
+      "scholar": "",
+      "orcid": ""
+    },
+    {
+      "name": "Israa Souiki",
+      "group": "Directors and Leadership",
+      "category": "",
+      "role": "Lead Media & Communication",
+      "institution": "",
+      "country": "Algeria",
+      "photo": "media/team/Israa SOUIKI.jpg",
+      "bio": "IT student and STEAM Mentor with hands-on experience in digital marketing, community engagement and technology outreach, passionate about quantum computing.",
+      "fullBio": "IT student and STEAM Mentor with hands-on experience in digital marketing through specialized training, community engagement, and technology outreach. Passionate about quantum computing, I have been independently exploring the field and participating in related hackathons. Eager to bring my communication, leadership, and organizational skills to Quantum Africa as a Community Manager Leader, fostering an active and engaged quantum community.",
+      "interests": [
+        "Quantum Computing",
+        "Digital Marketing",
+        "Community Engagement"
+      ],
+      "chapter": "",
+      "linkedin": "https://www.linkedin.com/in/israa-souiki",
+      "scholar": "",
+      "orcid": ""
     }
   ],
   "chapters": [
