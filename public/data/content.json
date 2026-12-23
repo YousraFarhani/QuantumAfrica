@@ -18,19 +18,19 @@
     "eyebrow": "",
     "statements": [
       {
+        "a": "Advancing quantum science and ",
+        "b": "technology across Africa.",
+        "lede": "Connecting African talent, institutions, research, and global opportunities to build a strong and sustainable quantum ecosystem."
+      },
+      {
         "a": "We are building Africa’s ",
         "b": "quantum ecosystem.",
-        "lede": "We equip African students, educators and researchers with the knowledge, skills and opportunities to shape the quantum future."
+        "lede": "An institutional, continental platform connecting African quantum talent, universities, researchers, industry, governments and international partners."
       },
       {
-        "a": "We are training Africa’s ",
-        "b": "quantum generation.",
-        "lede": "Building accessible learning pathways and strengthening the talent, skills and institutions needed for Africa to thrive in the quantum era."
-      },
-      {
-        "a": " We are connecting Africa to ",
-        "b": "the Quantum World.",
-        "lede": "We connect African talent and institutions with education, research and global opportunities in quantum technology."
+        "a": "Education, research and ",
+        "b": "ecosystem development.",
+        "lede": "Three pillars, one continent and one flagship conference, a connected African quantum ecosystem."
       }
     ],
     "slides": [
