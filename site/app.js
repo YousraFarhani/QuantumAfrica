@@ -6,55 +6,38 @@
 
 /* ---------- navigation ---------- */
 const NAV = [
-  {label:'Home', href:'#/', items:[
-    {t:'Home', h:'#/', d:'The gateway to quantum in Africa'},
-    {t:'10 Years of Quantum in Africa', h:'#/retrospective', d:'A decade of progress across the continent'},
-    {t:'Quantum Africa Conference', h:'#/conference', d:'Our flagship continental event'},
-  ]},
-  {label:'About Us', href:'#/about', items:[
+  {label:'About', href:'#/about', items:[
     {t:'Our Story', h:'#/about', d:'How Quantum Africa began'},
-    {t:'Mission & Vision', h:'#/about', d:'What we exist to do'},
-    {t:'Leadership & Governance', h:'#/governance', d:'Directors, team and advisory committees'},
     {t:'Team', h:'#/people', d:'The people behind Quantum Africa'},
-    {t:'Our Impact', h:'#/impact', d:'Verified numbers and stories'},
   ]},
   {label:'Our Pillars', href:'#/pillars', items:[
-    {t:'Our Three Pillars', h:'#/pillars', d:'Education, research and ecosystem'},
+    {t:'Our Four Pillars', h:'#/pillars', d:'Education, policy, funding and innovation'},
     {t:'Education & Talent Development', h:'#/education', d:'Learning pathways, workshops and tutoring'},
     {t:'Research & Innovation', h:'#/research', d:'Collaborative and open-source projects'},
-    {t:'Ecosystem Development', h:'#/ecosystem', d:'Chapters, universities and networks'},
     {t:'Quantum AI Tutor', h:'#/tutor', d:'Free AI-powered quantum tutor'},
   ]},
   {label:'Ecosystem', href:'#/ecosystem', items:[
-    {t:'The African Quantum Ecosystem', h:'#/ecosystem', d:'One connected continent'},
+    {t:'The African Quantum Ecosystem', h:'#/ecosystem', d:'A connected African ecosystem'},
     {t:'Country Chapters', h:'#/chapters', d:'National chapters across Africa'},
     {t:'University Network', h:'#/universities', d:'Partner with your institution'},
-    {t:'10 Years of Quantum in Africa', h:'#/retrospective', d:'A decade of progress'},
   ]},
   {label:'Conference', href:'#/conference', items:[
     {t:'The Quantum Africa Conference', h:'#/conference', d:'Our flagship continental event'},
-    {t:'Conference Series', h:'#/conference', d:'Quantum Africa 1 to 7, 2010–2025'},
-    {t:'Become a Conference Partner', h:'#/partners', d:'Sponsor or support an edition'},
   ]},
   {label:'News & Impact', href:'#/news-impact', items:[
-    {t:'News & Impact', h:'#/news-impact', d:'Updates, outcomes and stories'},
     {t:'News & Articles', h:'#/news', d:'Announcements and features'},
     {t:'Our Impact', h:'#/impact', d:'Verified organisational indicators'},
-    {t:'Reports & Publications', h:'#/publications', d:'Annual reports and research outputs'},
     {t:'Events', h:'#/events', d:'Webinars, workshops and seminars'},
   ]},
   {label:'Partnerships', href:'#/partners', items:[
     {t:'Partner With Us', h:'#/partners', d:'Universities, industry and governments'},
-    {t:'For Universities', h:'#/universities', d:'Bring Quantum Africa to campus'},
     {t:'For Researchers', h:'#/researchers', d:'Collaborate on research'},
     {t:'For Students', h:'#/students', d:'Start your quantum journey'},
     {t:'Support Our Mission', h:'#/support', d:'Sponsor, partner or donate'},
   ]},
   {label:'Get Involved', href:'#/get-involved', items:[
-    {t:'Get Involved', h:'#/get-involved', d:'Ways to join and contribute'},
     {t:'Join the Community', h:'#/join', d:'Become a member'},
     {t:'Opportunities', h:'#/opportunities', d:'Scholarships, PhDs and jobs'},
-    {t:'Events', h:'#/events', d:'What is happening next'},
     {t:'Contact', h:'#/contact', d:'Get in touch'},
   ]},
 ];
@@ -79,6 +62,7 @@ let CHAPTERS = [
 let CONF = [
   {n:'01', slug:'qa1', year:'2010', city:'Durban', country:'South Africa',
    dates:'19–24 September 2010',
+   host:'University of KwaZulu-Natal',
    locNote:'All committee members are part of the Quantum Research Group, School of Physics, University of KwaZulu-Natal.',
    locLabel:'Organising committee',
    invitedLabel:'Invited speakers and topics',
@@ -94,18 +78,18 @@ let CONF = [
      {n:'Hermann Uys', a:'National Institute of Standards and Technology, Boulder, Colorado, USA', t:'Toward spin squeezing of trapped beryllium ions'},
    ],
    loc:[
-     {n:'Francesco Petruccione', role:'Conference chair'},
-     {n:'Thomas Konrad', role:'Conference secretary'},
-     {n:'Elena Brüning'},
-     {n:'Asif Mirza'},
-     {n:'Mervin Moodley'},
-     {n:'Michael Nock'},
-     {n:'Michael Porrmann'},
-     {n:'Moritz Rehn'},
-     {n:'Ilya Sinayskiy'},
+     {n:'Francesco Petruccione', a:'University of KwaZulu-Natal', role:'Conference chair'},
+     {n:'Thomas Konrad', a:'University of KwaZulu-Natal', role:'Conference secretary'},
+     {n:'Elena Brüning', a:'University of KwaZulu-Natal'},
+     {n:'Asif Mirza', a:'University of KwaZulu-Natal'},
+     {n:'Mervin Moodley', a:'University of KwaZulu-Natal'},
+     {n:'Michael Nock', a:'University of KwaZulu-Natal'},
+     {n:'Michael Porrmann', a:'University of KwaZulu-Natal'},
+     {n:'Moritz Rehn', a:'University of KwaZulu-Natal'},
+     {n:'Ilya Sinayskiy', a:'University of KwaZulu-Natal'},
    ]},
 
-  {n:'02', slug:'qa2', year:'2012', city:'Northern Drakensburg', country:'South Africa',
+  {n:'02', slug:'qa2', year:'2012', city:'Northern Drakensberg', country:'South Africa',
    dates:'3–7 September 2012',
    locLabel:'Organising committee',
    plenary:[
@@ -142,6 +126,7 @@ let CONF = [
 
   {n:'03', slug:'qa3', year:'2014', city:'Rabat', country:'Morocco',
    dates:'22–26 September 2014',
+   host:'Mohamed V-Agdal University',
    locLabel:'Organising committee',
    plenary:[
      {n:'Serge Haroche', a:'Collège de France & École Normale Supérieure, Paris, France'},
@@ -246,6 +231,7 @@ let CONF = [
 
   {n:'05', slug:'qa5', year:'2019', city:'Stellenbosch', country:'South Africa',
    dates:'2–6 September 2019',
+   host:'Stellenbosch University',
    locLabel:'Organising committee',
    plenary:[
      {n:'Gerald Gabrielse', a:'Northwestern University, USA'},
@@ -282,7 +268,8 @@ let CONF = [
    ]},
 
   {n:'06', slug:'qa6', year:'2022', city:'Kigali', country:'Rwanda',
-   dates:'12–16 September 2022',
+   dates:'16–22 September 2022',
+   host:'University of Rwanda',
    venue:'Kigali, Rwanda and online',
    locLabel:'Local organising committee',
    invitedGroups:[
@@ -469,6 +456,183 @@ const CONF_SC = [
 const CONF_SC_PAST = [
   {n:'Fabio Benatti', a:'University of Trieste'},
   {n:'Neil Turok', a:'Perimeter Institute for Theoretical Physics'},
+];
+
+/* Host campus or city photograph for each edition. Files live in
+   public/media/places/. Keyed by slug so the list survives a CMS update. */
+const CONF_PLACES = {
+  qa1:'media/places/durban_campus.jpeg',
+  qa2:'media/places/drakensberg.jpeg',
+  qa3:'media/places/Universite-Mohammed-V-de-Rabat.webp',
+  qa4:'media/places/Universite-de-Tunis-el-Manar.webp',
+  qa5:'media/places/stellenbosch.jpeg',
+  qa6:'media/places/kigali.jpeg',
+  qa7:'media/places/ibn tofail.jpg',
+};
+
+/* Speakers of the series, exactly as listed for each edition, newest first.
+   Per-edition counts read 29, 33, 8, 10, 12, 18 and 9, which is 119 appearances
+   by 108 different speakers. */
+const CONF_SPEAKERS = [
+  {slug:'qa7', ed:'7', year:'2025', label:'Quantum Africa 7, Kénitra 2025', groups:[
+    {t:'Plenary', list:[
+      {n:'Jean-Marc Lévy-Leblond', a:'Université de Nice, France'},
+      {n:'Daniel Braun', a:'Tübingen, Germany'},
+      {n:'Norbert Hounkonnou', a:'University of Abomey-Calavi, Benin'},
+      {n:'Andreas Buchleitner', a:'University of Freiburg, Germany'},
+      {n:'Yahya Tayalati', a:'Mohammed V University and UM6P, Morocco'},
+      {n:'Romain Murenzi', a:'Worcester Polytechnic Institute, USA'},
+      {n:'Janet Anders', a:'University of Potsdam, Germany, and University of Exeter, UK'},
+    ]},
+    {t:'Keynote', list:[
+      {n:'Gerardo Adesso', a:'University of Nottingham, UK'},
+      {n:'Bilal Benzimoun', a:'Clark University, USA'},
+      {n:'Nicolas J. Cerf', a:'Université Libre de Bruxelles, Belgium'},
+      {n:'Evaldo M. F. Curado', a:'CBPF, Brazil'},
+      {n:'Philippe Faist', a:'Freie Universität Berlin, Germany'},
+      {n:'Arkady Fedorov', a:'University of Queensland, Australia'},
+      {n:'Nabil Habiballah', a:'Ibn Zohr University, Morocco'},
+      {n:'Ahmed Jellal', a:'Chouaib Doukkali University, Morocco'},
+      {n:'Mostafa Mansour', a:'Hassan II University, Morocco'},
+      {n:'Nasser Metwally', a:'University of Bahrain, Bahrain'},
+      {n:'Jonathan Oppenheim', a:'University College London, UK'},
+      {n:'Matteo Paris', a:'University of Milan, Italy'},
+      {n:'Mauro Paternostro', a:'University of Palermo, Italy'},
+      {n:'Thomas Konrad', a:'University of KwaZulu-Natal, South Africa'},
+      {n:'Karol Życzkowski', a:'Jagiellonian University, Poland'},
+      {n:'Abdellah Sebbar', a:'University of Ottawa, Canada'},
+      {n:'Mourad Telmini', a:'University of Tunis El Manar, Tunisia'},
+      {n:'Sanae Samsam', a:'INFN, Italy'},
+      {n:'Fadwa El Ayachi', a:'Mohammed V University, Morocco'},
+      {n:'Abdessamad Belfakir', a:'Vanguard Center, UM6P, Morocco'},
+      {n:'Khadija El Anouz', a:'Abdelmalek Essaâdi University, Morocco'},
+      {n:'Laure Gouba', a:'ICTP, Italy'},
+    ]},
+  ]},
+  {slug:'qa6', ed:'6', year:'2022', label:'Quantum Africa 6, Kigali and online 2022', groups:[
+    {t:'Industry', list:[
+      {n:'Trond Andersen', a:'Google Quantum'},
+      {n:'Abe Asfaw', a:'Google Quantum'},
+      {n:'Fernando Brandão', a:'Caltech and AWS'},
+      {n:'Oliver Dial', a:'IBM'},
+      {n:'Mercedes Gimeno-Segovia', a:'PsiQuantum'},
+      {n:'Helmut Katzgraber', a:'AWS'},
+      {n:'Jarred McClean', a:'Google Quantum'},
+      {n:'Marco Pistoia', a:'JPMorgan Chase'},
+      {n:'Pedram Roushan', a:'Google Quantum'},
+      {n:'Terry Rudolph', a:'PsiQuantum'},
+      {n:'Simone Severini', a:'AWS'},
+      {n:'Nathan Shammah', a:'Unitary Fund'},
+    ]},
+    {t:'Academia and government', list:[
+      {n:'Meigan Aronson', a:'University of British Columbia, Canada'},
+      {n:'Tommaso Calarco', a:'Jülich, Germany'},
+      {n:'Susan Coppersmith', a:'University of New South Wales, Australia'},
+      {n:'Marcello Dalmonte', a:'ICTP, Italy'},
+      {n:'Rosario Fazio', a:'ICTP, Italy'},
+      {n:'Giulia Galli', a:'University of Chicago, USA'},
+      {n:'Steve Girvin', a:'Yale University, USA'},
+      {n:'Jens Koch', a:'Northwestern University, USA'},
+      {n:'Erika Kawakami', a:'RIKEN, Japan'},
+      {n:'Daniel Loss', a:'RIKEN, Japan, and University of Basel, Switzerland'},
+      {n:'Tiago Mendes', a:'University of Augsburg, Germany'},
+      {n:'Will Oliver', a:'MIT, USA'},
+      {n:'Francesco Petruccione', a:'University of KwaZulu-Natal, South Africa'},
+      {n:'Anna Sanpera', a:'UAB Barcelona, Spain'},
+      {n:'Christine Silberhorn', a:'Paderborn University, Germany'},
+      {n:'Charles Tahan', a:'White House Office for Quantum Information Science, USA'},
+      {n:'Mark Tame', a:'Stellenbosch University, South Africa'},
+      {n:'J.S. Tsai', a:'RIKEN and Tokyo University of Science, Japan'},
+      {n:'Benoît Vermersch', a:'CNRS Grenoble, France'},
+      {n:'Frank Wilhelm-Mauch', a:'Jülich, Germany'},
+      {n:'Peng Xue', a:'CSRC, China'},
+    ]},
+  ]},
+  {slug:'qa5', ed:'5', year:'2019', label:'Quantum Africa 5, Stellenbosch 2019', groups:[
+    {t:'Plenary', list:[
+      {n:'Gerald Gabrielse', a:'Northwestern University, USA'},
+      {n:'Heike Riel', a:'IBM Research, Zurich, Switzerland'},
+    ]},
+    {t:'Keynote', list:[
+      {n:'Sonja Franke-Arnold', a:'University of Glasgow, UK'},
+      {n:'Michael Kastner', a:'Stellenbosch University, South Africa'},
+      {n:'Tracy Northup', a:'University of Innsbruck, Austria'},
+      {n:'Jason Petta', a:'Princeton University, USA'},
+      {n:'Mourad Telmini', a:'University of Tunis El Manar, Tunisia'},
+      {n:'James Thompson', a:'JILA, University of Colorado Boulder, USA'},
+    ]},
+  ]},
+  {slug:'qa4', ed:'4', year:'2017', label:'Quantum Africa 4, Tunis 2017', groups:[
+    {t:'Plenary', list:[
+      {n:'Alain Aspect', a:"Institut d'Optique, France"},
+      {n:'Claudia Felser', a:'Max Planck Institute for Chemical Physics of Solids, Germany'},
+      {n:'Suchitra Sebastian', a:'University of Cambridge, UK'},
+    ]},
+    {t:'Keynote', list:[
+      {n:'Meigan Aronson', a:'Texas A&M University, USA'},
+      {n:'Vanderlei Salvador Bagnato', a:'University of São Paulo, Brazil'},
+      {n:'Gregory S. Boebinger', a:'National High Magnetic Field Laboratory, USA'},
+      {n:'Fabien Bretenaker', a:'Laboratoire Aimé Cotton, France'},
+      {n:'Rosario Fazio', a:'ICTP, Italy'},
+      {n:'Blaise Jeanneret', a:'Federal Institute of Metrology, Switzerland'},
+      {n:'Catherine Pépin', a:'CEA Saclay, France'},
+    ]},
+  ]},
+  {slug:'qa3', ed:'3', year:'2014', label:'Quantum Africa 3, Rabat 2014', groups:[
+    {t:'Plenary', list:[
+      {n:'Serge Haroche', a:'Collège de France and École Normale Supérieure, France'},
+      {n:'Fedor Jelezko', a:'Ulm University, Germany'},
+      {n:'Greg Scholes', a:'Princeton University, USA'},
+    ]},
+    {t:'Keynote', list:[
+      {n:'Markus Aspelmeyer', a:'University of Vienna, Austria'},
+      {n:'Rainer Blatt', a:'University of Innsbruck and IQOQI, Austria'},
+      {n:'Nilanjana Datta', a:'University of Cambridge, UK'},
+      {n:'Mark Hillery', a:'City University of New York, USA'},
+      {n:'Tjaart Krüger', a:'University of Pretoria, South Africa'},
+      {n:'Alexandra Olaya-Castro', a:'University College London, UK'},
+      {n:'Bruno Robert', a:'CEA Saclay, France'},
+      {n:'Christine Silberhorn', a:'Paderborn University, Germany'},
+      {n:'Peter Zoller', a:'University of Innsbruck and IQOQI, Austria'},
+    ]},
+  ]},
+  {slug:'qa2', ed:'2', year:'2012', label:'Quantum Africa 2, Drakensberg 2012', groups:[
+    {t:'Plenary', list:[
+      {n:'Luiz Davidovich', a:'Federal University of Rio de Janeiro, Brazil'},
+      {n:'Artur Ekert', a:'National University of Singapore and University of Oxford, UK'},
+      {n:'Nicolas Gisin', a:'University of Geneva, Switzerland'},
+      {n:'Fedor Jelezko', a:'Ulm University, Germany'},
+      {n:'Miles Padgett', a:'University of Glasgow, UK'},
+    ]},
+    {t:'Keynote', list:[
+      {n:'Angelo Bassi', a:'University of Trieste, Italy'},
+      {n:'Andreas Buchleitner', a:'University of Freiburg, Germany'},
+      {n:'Marco Genovese', a:'INRiM, Italy'},
+      {n:'Beatrix Hiesmayr', a:'University of Vienna, Austria'},
+      {n:'Wolfgang Loeffler', a:'Leiden University, Netherlands'},
+      {n:'Norbert Lütkenhaus', a:'University of Waterloo, Canada'},
+      {n:'Michele Mosca', a:'University of Waterloo, Canada'},
+      {n:'Juan Pablo Paz', a:'University of Buenos Aires, Argentina'},
+      {n:'Timothy Ralph', a:'University of Queensland, Australia'},
+      {n:'Luis Sánchez Soto', a:'Complutense University of Madrid, Spain'},
+      {n:'Wolfgang Schleich', a:'Ulm University, Germany'},
+      {n:'Simone Severini', a:'University College London, UK'},
+      {n:'Paolo Villoresi', a:'University of Padova, Italy'},
+    ]},
+  ]},
+  {slug:'qa1', ed:'1', year:'2010', label:'Quantum Africa 1, Durban 2010', groups:[
+    {t:'Invited', list:[
+      {n:'Hans Briegel', a:'University of Innsbruck, Austria'},
+      {n:'Andreas Buchleitner', a:'University of Freiburg, Germany'},
+      {n:'Tommaso Calarco', a:'University of Ulm, Germany'},
+      {n:'Lajos Diósi', a:'Research Institute for Particle and Nuclear Physics, Hungary'},
+      {n:'Artur Ekert', a:'University of Oxford, UK'},
+      {n:'Serge Haroche', a:'Collège de France and École Normale Supérieure, France'},
+      {n:'Arne Kastberg', a:'University of Nice and CNRS, France'},
+      {n:'Sir Peter Knight', a:'Imperial College London, UK'},
+      {n:'Hermann Uys', a:'NIST, USA'},
+    ]},
+  ]},
 ];
 
 let EVENTS = [
@@ -962,15 +1126,22 @@ const OPP_SOURCES = OPP_FEED.sources;
 const OPP_TYPES = ['PhD','Postdoc','MSc','Faculty','Research fellow','Internship','Summer school','Industry'];
 
 let PEOPLE = [
-  {slug:'p1', group:'Directors and Leadership'},{slug:'p2', group:'Directors and Leadership'},{slug:'p9', group:'Directors and Leadership'},
-  {slug:'p3', group:'Directors and Leadership'},
+  {slug:'p1', group:'Directors & Leadership'},{slug:'p2', group:'Directors & Leadership'},{slug:'p9', group:'Directors & Leadership'},
+  {slug:'p3', group:'Directors & Leadership'},
   {slug:'p6', group:'Chapter leads'},{slug:'p7', group:'Chapter leads'},{slug:'p8', group:'Chapter leads'},
 ];
 const PEOPLE_GROUPS = [
-  ['Directors and Leadership',''],
+  ['Directors & Leadership',''],
   ['Scientific Advisory Committee',''],
+  ['Executive Team',''],
   ['Chapter leads',''],
 ];
+const PEOPLE_EYEBROW = {
+  'Directors & Leadership': 'Leadership',
+  'Scientific Advisory Committee': 'Scientific advisory',
+  'Executive Team': 'Executive team',
+  'Chapter leads': 'Chapter network',
+};
 const PERSON_LINKS = [
   {k:'linkedin', t:'LinkedIn'},
   {k:'scholar',  t:'Google Scholar'},
@@ -1015,11 +1186,14 @@ let PARTNERS = _cleanPartnerList([
   {name:'New Event', category:'Industry',
    logo:'/media/partners/new-event.png',
    country:'Global', url:''},
+  {name:'International Year of Quantum', category:'International organisations',
+   logo:'/media/partners/International_Year_of_Quantum_logo.png',
+   country:'Global', url:'https://quantum2025.org/'},
 ]);
 function partnerLogoCell(p){
   const src = (p.logo||'').trim();
   const style = 'display:inline-flex;align-items:center;justify-content:center;width:100%;max-width:220px;padding:4px;gap:0;';
-  const imgStyle = 'max-width:100%;max-height:88px;width:auto;height:auto;object-fit:contain;object-position:center;filter:saturate(1.02);';
+  const imgStyle = 'max-width:100%;max-height:100px;width:auto;height:auto;object-fit:contain;object-position:center;filter:saturate(1.02);';
   const img = src
     ? `<img src="${esc(_assetSrc(src))}" alt="${esc(p.name||'Partner logo')}" title="${esc(p.name||'Partner')}" loading="lazy" style="${imgStyle}">`
     : `<span class="mk"></span><span>${esc(p.name||'PARTNER LOGO')}</span>`;
@@ -1045,7 +1219,7 @@ let HERO_LINES = [
   {a:'We are building Africa\u2019s ', b:'quantum ecosystem.',
    p:'An institutional, continental platform connecting African quantum talent, universities, researchers, industry, governments and international partners.'},
   {a:'Education, research and ', b:'ecosystem development.',
-   p:'Three pillars, one continent and one flagship conference, a connected African quantum ecosystem.'},
+   p:'Four pillars, one continent and one flagship conference, a connected African quantum ecosystem.'},
 ];
 let VOICES = [];
 let HIGHLIGHT = null;
@@ -1137,8 +1311,10 @@ const circuitRing = (photo) => {
 };
 const statusPill = () => `<span class="pill current">Active</span>`;
 let __sec = 0;
-const sectionHead = (eyebrow, title, lede, cta) => {
-  const n = String(++__sec).padStart(2,'0');
+const sectionHead = (eyebrow, title, lede, cta, num) => {
+  /* `num` overrides the running section number; pass '' to show the label with
+     no number at all, which leaves the counter untouched. */
+  const n = num !== undefined ? String(num) : String(++__sec).padStart(2,'0');
   return `
   <div class="sec-idx"><span class="n">${n}</span><span class="lbl">${esc(eyebrow)}</span><i></i></div>
   <div class="sec-title">
@@ -1314,19 +1490,13 @@ function articleFeature(a){
     <div class="card-media">${artImage(a, '2400×1350 · JPG')}</div>
     <div class="fb">
       <div class="news-meta"><span class="t">Featured · ${esc(a.type||'News')}</span><span>${artDate(a)}</span>${a.read?`<span>${esc(a.read)}</span>`:''}</div>
-      <h3>${a.title ? esc(a.title) : pht('Lead article headline, the piece you most want read')}</h3>
-      <p>${a.summary ? esc(a.summary) : pht('Standfirst, one or two sentences that make someone want to open it')}</p>
+      <h3>${a.title ? esc(a.title) : pht('Lead article headline')}</h3>
+      <p>${a.summary ? esc(a.summary) : pht('Standfirst')}</p>
       <span class="link-a">Read the article <span class="ar" aria-hidden="true">&rarr;</span></span>
     </div></a>`;
 }
 
-const PILLAR_SVG = {
-  educate:'<path d="M12 4 2.8 8.5 12 13l9.2-4.5z"/><path d="M6.4 10.6v5.2c0 1.6 2.5 2.9 5.6 2.9s5.6-1.3 5.6-2.9v-5.2"/><path d="M21.2 8.5v6"/>',
-  research:'<circle cx="6" cy="6.5" r="2.4"/><circle cx="18" cy="6.5" r="2.4"/><circle cx="12" cy="17.5" r="2.4"/><path d="M7.7 8.3 10.6 15M16.3 8.3 13.4 15M8.4 6.5h7.2"/>',
-  connect:'<ellipse cx="12" cy="12" rx="9.2" ry="4" transform="rotate(-30 12 12)"/><ellipse cx="12" cy="12" rx="9.2" ry="4" transform="rotate(30 12 12)"/><circle cx="12" cy="12" r="2.1"/>',
-  lead:'<path d="M12 3.2 14.5 9l6.3.5-4.8 4.1 1.5 6.2L12 16.6 6.5 19.8 8 13.6 3.2 9.5 9.5 9z"/>'
-};
-function pillarCard(n, title, body, icon, cta, href){
+function pillarCard(n, title, body, cta, href){
   const NAVY_D = '#00162E';
   const NAVY   = '#001F3F';
   const NAVY_L = '#0A3357';
@@ -1335,9 +1505,8 @@ function pillarCard(n, title, body, icon, cta, href){
   const NAVY_SHADOW = 'rgba(0,22,46,';
   return `<div class="pillar rv" style="position:relative;border-top:0;padding:0;background:#fff;border:1px solid var(--line);border-radius:12px;overflow:hidden;transition:transform .4s cubic-bezier(.2,.7,.3,1),box-shadow .4s ease,border-color .4s ease" onmouseenter="const el=this;el.style.transform='translateY(-4px)';el.style.boxShadow='0 22px 56px -28px ${NAVY_SHADOW}.30)';el.style.borderColor='color-mix(in srgb,'+NAVY+' 32%,transparent)';const bar=el.querySelector('.pbar');if(bar)bar.style.width='100%'" onmouseleave="const el=this;el.style.transform='translateY(0)';el.style.boxShadow='none';el.style.borderColor='var(--line)';const bar=el.querySelector('.pbar');if(bar)bar.style.width='56px'">
     <div style="position:absolute;top:0;left:0;right:0;height:3px;background:linear-gradient(90deg,${NAVY_D},${NAVY},var(--gold))"></div>
-    <div style="display:flex;align-items:flex-start;gap:16px;padding:30px 26px 0;position:relative">
-      <span class="ic" style="width:52px;height:52px;display:inline-flex;align-items:center;justify-content:center;border-radius:14px;background:linear-gradient(135deg,${NAVY_D} 0%,${NAVY} 58%,${NAVY_L} 100%);color:#fff;box-shadow:0 10px 26px -14px ${NAVY_SHADOW}.60), inset 0 1px 0 rgba(255,255,255,.12);flex:0 0 52px;margin:0"><svg width="22" height="22" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.75" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true">${PILLAR_SVG[icon]}</svg></span>
-      <span class="n" style="font-size:2.3rem;font-weight:800;letter-spacing:-.045em;line-height:1;color:var(--gold);margin:0 0 0 auto;font-variant-numeric:tabular-nums;opacity:.9">${n}</span>
+    <div style="display:flex;align-items:center;padding:30px 26px 0;position:relative">
+      <span class="n" style="font-size:2.3rem;font-weight:800;letter-spacing:-.045em;line-height:1;color:var(--gold);margin:0;font-variant-numeric:tabular-nums;opacity:.9">${n}</span>
     </div>
     <div class="pbar" style="height:2px;background:linear-gradient(90deg,${NAVY_D},${NAVY},${NAVY_L});width:56px;margin:16px 26px 0;transition:width .55s cubic-bezier(.2,.7,.3,1);border-radius:2px"></div>
     <div style="padding:22px 26px 28px">
@@ -1592,12 +1761,96 @@ function initHighlight(){
   }
 }
 
+/* ---------- conference logos: host institutions, sponsors and partners ----------
+   Every file listed here was supplied by the team and lives in
+   public/media/partners_logo/. A missing file falls back to the name as text. */
+const CONF_LOGO_ROWS = [
+  {t:'Host universities', items:[
+    {n:'University of KwaZulu-Natal',                              u:'https://www.ukzn.ac.za/', f:'UKZN-Logo-Color.png'},
+    {n:'Mohammed V University, Rabat',                             u:'https://www.um5.ac.ma/',  f:'Université Mohammed V.webp'},
+    {n:'Stellenbosch University',                                  u:'https://www.sun.ac.za/',  f:'Stellenbosch_University_New_Logo.jpg'},
+    {n:'University of Rwanda',                                     u:'https://www.ur.ac.rw/',   f:'UT-logo-nuovo-horizontal.webp'},
+    {n:'Ibn Tofail University, Kénitra',                           u:'https://www.uit.ac.ma/',  f:'ibn tofail.png'},
+    {n:'Université de Tunis El Manar',                             u:'https://www.utm.rnu.tn/', f:'el manar.png'},
+    {n:'Durban University of Technology',                          u:'https://www.dut.ac.za/',  f:'durban.png'},
+    {n:'University of Kigali',                                     u:'https://uok.ac.rw/',     f:'univ_kigali.png'},
+  ]},
+  {t:'Sponsors and partners of past editions', items:[
+    {n:'Abdus Salam International Centre for Theoretical Physics', u:'https://www.ictp.it/', f:'ictp.webp'},
+    {n:'ICTP East African Institute for Fundamental Research',     u:'https://eaifr.org/',   f:'ictp.png'},
+    {n:'International Union of Pure and Applied Physics',          u:'https://iupap.org/',   f:'IUPAP_logo.png'},
+    {n:'National Institute for Theoretical and Computational Sciences', u:'https://nithecs.ac.za/', f:'Nithecs.png'},
+    {n:'European Physical Society',                                u:'https://www.eps.org/', f:'eps.webp'},
+    {n:'The Optical Society, now Optica',                          u:'https://optica.org/',  f:'Optica.jpg'},
+    {n:'African Institute for Mathematical Sciences',              u:'https://aims-network.org/', f:'aims.png'},
+  ]},
+];
+
+/* Industry speakers' affiliations for the conference page. Files live in
+   public/media/companies/. JPMorganChase has no file yet, so it shows as its
+   name until one is added. */
+const CONF_INDUSTRY_ROW = {t:'Industry voices', dir:'companies', items:[
+  {n:'Google Quantum AI',   f:'google ai quantum.png'},
+  {n:'Amazon Web Services', f:'Amazon_Web_Services_2025.svg'},
+  {n:'IBM',                 f:'IBM_Quantum_logotype_pos_RGB-edited.png'},
+  {n:'PsiQuantum',          f:'psiquantum.png'},
+  {n:'JPMorganChase',       f:'jpmorganchase.png'},
+]};
+
+/* `dir` is the folder under public/media/; it defaults to the folder holding
+   the university and sponsor logos. */
+const confLogoRow = ({t, items, dir}) => `
+  <div class="cf-logos">
+    <h4 class="cf-logos-h">${esc(t)}</h4>
+    <ul class="cf-logos-row">
+      ${items.map(({n, u, f}) => {
+        const inner = `<span class="cf-logo-mark"><img src="${esc(_assetSrc('media/' + (dir || 'partners_logo') + '/' + f))}" alt="${esc(n)}" loading="lazy" onerror="this.remove()"><span class="cf-logo-txt">${esc(n)}</span></span>`;
+        return `<li class="cf-logo">${u
+          ? `<a class="cf-logo-in" href="${u}" target="_blank" rel="noopener noreferrer">${inner}</a>`
+          : `<div class="cf-logo-in">${inner}</div>`}</li>`;
+      }).join('')}
+    </ul>
+  </div>
+`;
+
+/* ---------- conference speakers: one tab per edition, newest first ---------- */
+const confSpeakerCount = e => e.groups.reduce((t,g)=> t + g.list.length, 0);
+const confSpeakerBlock = () => {
+  const eds = CONF_SPEAKERS;
+  return `
+  <div class="cf-spk">
+    <div class="cf-spk-bar">
+      <div class="cf-tabs" role="tablist" aria-label="Conference editions">
+        ${eds.map((e,i)=>`<button type="button" class="cf-tab${i?'':' on'}" role="tab" id="cftab-${esc(e.slug)}" aria-controls="cfpanel-${esc(e.slug)}" aria-selected="${i?'false':'true'}" tabindex="${i?'-1':'0'}" data-cftab="${esc(e.slug)}" aria-label="${esc(e.label)}: ${confSpeakerCount(e)} speakers"><span class="cf-tab-ed">Edition ${esc(e.ed)}</span><span class="cf-tab-yr">${esc(e.year)}</span><span class="cf-tab-ct">${confSpeakerCount(e)}</span></button>`).join('')}
+      </div>
+      <div class="cf-search">
+        <label class="cf-search-lbl" for="cfSpkSearch">Search speakers</label>
+        <input class="cf-search-in" id="cfSpkSearch" type="search" data-cfsearch placeholder="Name, institution or country" autocomplete="off">
+      </div>
+    </div>
+    ${eds.map((e,i)=>`
+    <div class="cf-panel" id="cfpanel-${esc(e.slug)}" role="tabpanel" aria-labelledby="cftab-${esc(e.slug)}"${i?' hidden':''}>
+      <p class="cf-panel-h">${esc(e.label)} <span aria-hidden="true">·</span> ${confSpeakerCount(e)} speakers</p>
+      ${e.groups.map(g=>`
+      <div class="cf-grp-block">
+        <h4 class="cf-grp">${esc(g.t)}</h4>
+        <div class="cf-spk-grid">
+          ${g.list.map(p=>`<article class="cf-spk-card" data-s="${esc((p.n + ' ' + p.a).toLowerCase())}">
+            <span class="cf-spk-n">${esc(p.n)}</span>
+            <span class="cf-spk-a">${esc(p.a)}</span>
+          </article>`).join('')}
+        </div>
+      </div>`).join('')}
+      <p class="cf-spk-none" hidden>No speakers match that search.</p>
+    </div>`).join('')}
+  </div>`;
+};
+
 /* ---------- HOME ---------- */
 PAGES.home = () => {
   const confLatest = (CONF.find(c => c && c.latest) || CONF[CONF.length - 1] || {});
   const confImg = cval('pages.conference.latestImage') || 'media/conference/kenitra.jpeg';
-  const leadership = PEOPLE.filter(p => p.group === 'Directors and Leadership');
-  const advisory = PEOPLE.filter(p => p.group === 'Scientific Advisory Committee');
+  const confSlug = confLatest.slug || 'qa7';
   return `
 <section class="hero">
   ${ringMark('hero-ring')}
@@ -1644,68 +1897,70 @@ PAGES.home = () => {
   </div>
 </section>
 
-<section class="sec" style="padding-bottom:clamp(28px,4vw,44px)">
+<section class="statband">
   <div class="wrap">
-    ${sectionHead(
-      cx('pages.home.retroEyebrow', 'A decade of progress'),
-      cx('pages.home.retroTitle', '10 Years of Quantum in Africa: a decade of progress, a future of possibilities.'),
-      cx('pages.home.retroLede', 'This retrospective celebrates the development of quantum science and technology across the African continent over the past decade, the researchers, universities, research groups, conferences and collaborations that built the field.'),
-      {t:cx('pages.home.retroCta', 'Explore the 10-Year Retrospective'),h:'#/retrospective'}
-    )}
-    <div class="tl">
-      ${CONF.map(c=>`<a class="tl-i ${c.latest?'now':''}" href="#/conference/${c.slug}">
-        <span class="dot"></span>
-        <span class="ed">QA${c.n.replace(/^0/,'')}</span>
-        <span class="yr">${c.year}</span>
-        <span class="ct">${esc(c.city)}</span>
-        <span class="cy">${cCountry(c.country)}</span>
-      </a>`).join('')}
+    <div class="sb-grid">
+      ${[[cnum('stats.members',414),'Community members','+'],
+         [cnum('stats.countries',51),'Countries reached',''],
+         [cnum('stats.chapters',9),'Chapters',''],
+         [cnum('stats.universities',20),'Universities in our network','+']]
+        .map(([n,l,suf])=>`<div class="sb"><span class="sb-n" data-count="${n}" data-suffix="${suf}">0</span><span class="sb-l">${l}</span></div>`).join('')}
     </div>
   </div>
 </section>
 
-<section class="sec tint">
+<section class="sec cf-home">
   <div class="wrap">
     ${sectionHead(
-      cx('pages.home.pillarEyebrow', 'Our Three Pillars'),
-      cx('pages.home.pillarTitle', 'Education. Research. Ecosystem.'),
-      cx('pages.home.pillarLede', 'Our work is organised around three pillars, built to scale with universities, governments, industry and partners across the continent.'),
-      {t:cx('pages.home.pillarCta', 'Explore our pillars'),h:'#/pillars'}
-    )}
-    <div class="grid g3">
-      ${pillarCard('01','Education &amp; Talent Development','Free, continent-wide learning pathways, the AI tutor, workshops, tutoring and university programmes that train Africa&rsquo;s quantum generation.','educate','Explore','#/education')}
-      ${pillarCard('02','Research &amp; Innovation','Open, collaborative research and the ventures that turn African talent into scientific breakthroughs and industry.','research','Explore','#/research')}
-      ${pillarCard('03','Ecosystem Development &amp; Collaboration','Chapters, universities, policy engagement and international partnerships that connect Africa into one quantum ecosystem.','connect','Explore','#/ecosystem')}
-    </div>
-  </div>
-</section>
-
-<section class="sec deep">
-  <div class="wrap">
-    ${sectionHead(
-      cx('pages.home.confEyebrow', 'Flagship event'),
-      cx('pages.home.confTitle', 'The Quantum Africa Conference'),
-      cx('pages.home.confLede', 'A flagship platform bringing together Africa&rsquo;s quantum community and international partners to exchange knowledge, showcase research, build collaborations, and shape the future of quantum science and technology across the continent.'),
+      cx('pages.home.confEyebrow', 'The Quantum Africa Conference · Since 2010'),
+      cx('pages.home.confTitle', 'Quantum Africa Conference: 10 years of Quantum Science and Technology in Africa'),
+      null,
       {t:cx('pages.home.confCta', 'Explore the Conference'),h:'#/conference'}
     )}
-    <div class="split" style="margin-top:6px">
-      <div>
-        <span class="prog-tag">${cx('pages.home.confLatestTag', 'Latest edition')}</span>
-        <h3 style="color:#fff;font-size:clamp(1.5rem,2.4vw,2rem);letter-spacing:-.03em">
-          ${esc(confLatest.city || '')}${confLatest.country ? ', '+esc(confLatest.country) : ''}${confLatest.year ? ' · '+esc(confLatest.year) : ''}
-        </h3>
-        <ul class="qa-list">
-          <li>${cx('pages.home.confH1','Conference history and previous editions, seven since 2010')}</li>
-          <li>${cx('pages.home.confH2','Speaker and researcher highlights from across the continent and the world')}</li>
-          <li>${cx('pages.home.confH3','Scientific programme and themes spanning the breadth of quantum science')}</li>
-          <li>${cx('pages.home.confH4','Opportunities for sponsorship and institutional partnership')}</li>
-        </ul>
-        <div class="phero-meta" style="margin-top:26px">
-          <a class="btn teal sm" href="#/conference">${cx('pages.home.confBtn1', 'Explore the Conference')} <span class="ar" aria-hidden="true">&rarr;</span></a>
-          <a class="btn inv ghost sm" href="#/partners">${cx('pages.home.confBtn2', 'Become a Conference Partner')}</a>
-        </div>
+    <div class="cf-home-block rv">
+      <div class="cf-home-h">
+        <span class="cf-feat-eyebrow">${cx('pages.home.confTlEyebrow', 'Editions · 10 years · 2010 to 2025')}</span>
       </div>
-      <div class="pillar-visual"><div class="slot wide filled"><img src="${esc(_assetSrc(confImg))}" alt="Photograph from the Quantum Africa Conference" loading="lazy"></div></div>
+      <div class="cf-rail" role="list">
+        ${CONF.map((c,i)=>`<a class="cf-node ${c.latest?'now':''}" role="listitem" href="#/conference/${esc(c.slug)}">
+          <span class="cf-node-top"><span class="cf-node-dot" aria-hidden="true"></span></span>
+          <span class="cf-node-card">
+            <span class="cf-node-ed">Edition ${esc(String(c.n||i+1).replace(/^0/,''))}</span>
+            <span class="cf-node-yr">${esc(c.year || '')}</span>
+            <span class="cf-node-city">${esc(c.city || '')}</span>
+            <span class="cf-node-cy">${cCountry(c.country)}</span>
+            <span class="cf-node-dt">${esc(c.dates || '')}</span>
+          </span>
+        </a>`).join('')}
+      </div>
+    </div>
+    <div class="cf-home-feat">
+      <div class="cf-feat-head rv">
+        <div class="cf-feat-eyebrow">${cx('pages.home.confFeatEyebrow', 'Latest edition · Edition 7')}</div>
+        <h2>${cx('pages.home.confFeatTitle', 'Quantum Africa 7')}</h2>
+        <p class="cf-feat-place">${esc(confLatest.city || '')}${confLatest.country ? ', '+esc(confLatest.country) : ''}${confLatest.dates ? ' · '+esc(confLatest.dates) : ''}</p>
+        ${(confLatest.venue || confLatest.host) ? `<p class="cf-feat-venue">${esc(confLatest.venue || confLatest.host)}</p>` : ''}
+      </div>
+      <div class="cf-feat-grid">
+        <div class="cf-feat-copy rv">
+          <p>${cx('pages.home.confFeatP1', 'A conference series advancing quantum science across Africa. Since the first edition in Durban in 2010 it has become a continental meeting point for researchers, students and institutions.')}</p>
+          <p>${cx('pages.home.confFeatP2', 'Seven editions have been held across South Africa, Morocco, Tunisia and Rwanda, linking African research with the wider scientific community.')}</p>
+          <div class="cf-feat-cta">
+            <a class="btn inv" href="#/conference/${esc(confSlug)}">${cx('pages.home.confBtn1', 'Explore the Conference')} <span class="ar" aria-hidden="true">&rarr;</span></a>
+            <a class="btn ghost" href="#/partners">${cx('pages.home.confBtn2', 'Become a Conference Partner')} <span class="ar" aria-hidden="true">&rarr;</span></a>
+          </div>
+        </div>
+        <figure class="cf-feat-photo rv">
+          <img src="${esc(_assetSrc(confImg))}" alt="Photograph from Quantum Africa 7, Kénitra, Morocco, 2025" loading="lazy">
+          <figcaption>Quantum Africa 7 · Kénitra, Morocco · 2025</figcaption>
+        </figure>
+      </div>
+      <div class="cf-logos-block rv">
+        ${CONF_LOGO_ROWS.map(confLogoRow).join('')}
+      </div>
+      <div class="cf-home-spk rv">
+        <p class="cf-home-more"><a class="link-a" href="#/conference">${cx('pages.home.confSpkMore', 'See all speakers and editions')} <span class="ar" aria-hidden="true">&rarr;</span></a></p>
+      </div>
     </div>
   </div>
 </section>
@@ -1713,57 +1968,40 @@ PAGES.home = () => {
 <section class="sec">
   <div class="wrap">
     ${sectionHead(
-      cx('pages.home.impactEyebrow', 'Our impact'),
-      cx('pages.home.impactTitle', 'Verified organisational indicators'),
-      cx('pages.home.impactLede', 'Every figure below is editable and linked to verified data.'),
-      {t:cx('pages.home.impactCta', 'See our impact'),h:'#/impact'}
+      cx('pages.home.pillarEyebrow', 'Pillars'),
+      cx('pages.home.pillarTitle', 'Our Four Pillars'),
+      cx('pages.home.pillarLede', ''),
+      {t:cx('pages.home.pillarCta', 'Explore our pillars'),h:'#/pillars'}
     )}
-    <div class="stats" style="grid-template-columns:repeat(3,1fr);gap:0;border:1px solid var(--line);border-radius:4px;background:#fff">
-      ${[[cnum('stats.members',414),'Community members'],
-         [cnum('stats.countries',51),'Countries reached'],
-         [cnum('stats.chapters',9),'Chapters'],
-         [cnum('stats.events',12),'Events held'],
-         [cnum('stats.projects',7),'Research projects'],
-         [cnum('stats.partners',12),'Partner institutions']]
-        .map(([n,l])=>`<div class="stat" style="border-right:1px solid var(--line);border-bottom:1px solid var(--line);background:#fff;box-shadow:none;padding:26px 20px;border-radius:0;margin:0"><span class="n" data-count="${n}" style="font-feature-settings:\"tnum\";font-size:2.2rem">0</span><span class="l" style="color:var(--ink-3);text-transform:uppercase;letter-spacing:.08em;font-size:.72rem">${l}</span></div>`).join('')}
+    <div class="grid g4">
+      ${pillarCard('01','Education &amp; Talent','Free learning pathways, the AI tutor, workshops and university programmes training Africa&rsquo;s quantum generation.','Explore','#/education')}
+      ${pillarCard('02','Awareness &amp; Policy','One coordinated African voice on quantum governance, national readiness, standards and policy.','Explore','#/contact')}
+      ${pillarCard('03','Funding &amp; Capital','Connecting development finance, philanthropy and venture capital to the programmes, researchers and ventures that need them.','Explore','#/support')}
+      ${pillarCard('04','Innovation &amp; Ecosystem','Open collaborative research, the ventures that turn African talent into breakthroughs, and one connected ecosystem.','Explore','#/research')}
     </div>
   </div>
 </section>
+
+${highlightSection()}
 
 <section class="sec tint">
-  <div class="wrap">
-    ${sectionHead(
-      cx('pages.home.leadEyebrow', 'Leadership & scientific expertise'),
-      cx('pages.home.leadTitle', 'The people behind Quantum Africa'),
-      cx('pages.home.leadLede', 'A board of directors, an executive team and scientific advisory committees drawn from across the continent and the global quantum community.'),
-      {t:cx('pages.home.leadCta', 'Leadership & governance'),h:'#/governance'}
-    )}
-    <div class="grid g4">${leadership.slice(0,4).map(personCard).join('')}</div>
-    ${advisory.length ? `
-    <div class="sec-idx mt48"><span class="lbl">Scientific Advisory Committee</span><i></i></div>
-    <div class="grid g4">${advisory.slice(0,4).map(personCard).join('')}</div>` : ''}
-  </div>
-</section>
-
-<section class="sec">
   <div class="wrap">
     ${sectionHead(
       cx('pages.home.ecoEyebrow', 'African Quantum Ecosystem'),
       cx('pages.home.ecoTitle', 'Building quantum communities across Africa'),
-      cx('pages.home.ecoLede', 'Chapters, universities and researchers, one connected network.'),
+      cx('pages.home.ecoLede', ''),
       {t:cx('pages.home.ecoCta', 'Explore the African Quantum Ecosystem'),h:'#/ecosystem'}
     )}
     <div class="map-wrap">${africaMap()}${chapterList()}</div>
   </div>
 </section>
 
-<section class="sec tint">
+<section class="sec">
   <div class="wrap">
     ${sectionHead(
       cx('pages.home.newsEyebrow', 'News & publications'),
       cx('pages.home.newsTitle', 'Latest from the network'),
-      cx('pages.home.newsLede', ' '),
-      {t:cx('pages.home.newsCta', 'News & impact'),h:'#/news-impact'}
+      cx('pages.home.newsLede', '')
     )}
     <div class="news-lead">
       ${(() => {
@@ -1775,24 +2013,6 @@ PAGES.home = () => {
              <div class="news-more"><a class="btn ghost sm" href="#/news">Browse the archive <span class="ar" aria-hidden="true">&rarr;</span></a></div>
            </div>`;
       })()}
-    </div>
-  </div>
-</section>
-
-<section class="sec">
-  <div class="wrap">
-    ${sectionHead(
-      cx('pages.home.partnersEyebrow', 'Institutional partnerships'),
-      cx('pages.home.partnersTitle', 'Building Africa&rsquo;s Quantum Future Together'),
-      cx('pages.home.partnersLede', 'Universities, research institutions, governments, industry and international organisations collaborate with Quantum Africa to strengthen capacity across the continent.'),
-      {t:cx('pages.home.partnersCta', 'Partner With Quantum Africa'),h:'#/partners'}
-    )}
-    <div class="logo-wall">${partnerWall()}</div>
-    <div class="grid g3 mt48">
-      ${[[cx('pages.home.par1T','Universities &amp; research institutions'),cx('pages.home.par1B','Curriculum, faculty training, student chapters, joint research and researcher mobility.')],
-         [cx('pages.home.par2T','Governments &amp; funders'),cx('pages.home.par2B','National quantum readiness, workforce development and measurable programmes.')],
-         [cx('pages.home.par3T','Industry &amp; international partners'),cx('pages.home.par3B','Talent pipelines, sponsored research and connection to the global quantum community.')]]
-        .map(([t,b])=>`<a class="card pad rv" href="#/partners" style="text-decoration:none"><div class="card-b"><h4>${t}</h4><p>${b}</p><span class="link-a">Explore <span class="ar" aria-hidden="true">&rarr;</span></span></div></a>`).join('')}
     </div>
   </div>
 </section>
@@ -1823,7 +2043,7 @@ PAGES.about = () => {
   const eyebrow = cx('pages.about.heroEyebrow',
               (cval('about.heroEyebrow') || 'About Quantum Africa'));
   const title   = cx('pages.about.heroTitle',
-              (cval('about.heroTitle')   || 'We build people, not just programmes.'));
+              (cval('about.heroTitle')   || 'A continental platform for quantum science and technology.'));
   const lede    = fall('heroLede',
     "Quantum Africa exists to build Africa's quantum workforce, through education, research, leadership and global connection.");
   const objectives = (function(){
@@ -1870,11 +2090,11 @@ ${crumb([{t:'Home',h:'#/'},{t:'About'}])}
     <h3>${cx('pages.about.whoWeAreHead', 'Who we are')}</h3>
     ${whoHtml
       ? String(whoHtml).split(/\n\s*\n/).filter(Boolean).map(p=>`<p>${esc(p)}</p>`).join('')
-      : `<p>${pht('WHO WE ARE, two or three short paragraphs. What Quantum Africa is, and what it is not.')}</p>`}
+      : `<p>${pht('Content to be published.')}</p>`}
     <h3>${cx('pages.about.storyHead', 'Our story')}</h3>
     ${storyHtml
       ? String(storyHtml).split(/\n\s*\n/).filter(Boolean).map(p=>`<p>${esc(p)}</p>`).join('')
-      : `<p>${pht('OUR STORY, 3 to 4 paragraphs: how Quantum Africa started, who started it, what the first activity was, and what changed as the community grew. Include founding year and any turning points.')}</p>`}
+      : `<p>${pht('Content to be published.')}</p>`}
     <h3>${cx('pages.about.missionHead', 'Mission')}</h3>
     ${missionHtml
       ? `<p>${esc(missionHtml)}</p>`
@@ -1902,6 +2122,7 @@ ${crumb([{t:'Home',h:'#/'},{t:'About'}])}
         <div class="dl-item"><dt>Founded</dt><dd>${cx('site.founded', pht('YEAR'))}</dd></div>
         <div class="dl-item"><dt>Location</dt><dd>${cx('site.registered', pht('COUNTRY'))}</dd></div>
       </dl>
+      <p class="small mt16">${cx('pages.about.npcNote', '© 2026 Quantum Africa Society NPC, a non-profit company registered in South Africa (Reg. No. 2026/275237/08). Registered office: Stellenbosch, Western Cape. contact@quantum-africa.org')}</p>
     </div>
   </aside>
 </div></div></section>
@@ -1909,7 +2130,7 @@ ${crumb([{t:'Home',h:'#/'},{t:'About'}])}
 <section class="sec tint"><div class="wrap">
   ${sectionHead(
     cx('pages.about.peopleEyebrow', 'People'),
-    cx('pages.about.peopleTitle', 'Directors and Leadership'),
+    cx('pages.about.peopleTitle', 'Directors & Leadership'),
     null,
     {t:cx('pages.about.peopleCta', 'Full directory'),h:'#/people'}
   )}
@@ -1922,7 +2143,7 @@ PAGES.impact = () => `
 ${crumb([{t:'Home',h:'#/'},{t:'About',h:'#/about'},{t:'Our Impact'}])}
 <section class="phero"><div class="wrap">
   <div class="sec-idx"><span class="lbl">${cx('pages.impact.heroEyebrow', 'Our impact')}</span><i></i></div>
-  <h1>${cx('pages.impact.heroTitle', ' Our Impact in Numbers')}</h1>
+  <h1>${cx('pages.impact.heroTitle', 'Our impact in numbers')}</h1>
   <p class="lede">${cx('pages.impact.heroLede', 'A snapshot of our measurable achievements and growing reach across Africa.')}</p>
 </div></section>
 
@@ -1936,7 +2157,7 @@ ${crumb([{t:'Home',h:'#/'},{t:'About',h:'#/about'},{t:'Our Impact'}])}
        [cval('stats.partners'),'',cx('pages.impact.kpi6Key','Partner institutions'),cx('pages.impact.kpi6Desc','Institutions that trust our vision.')]]
       .map(([n,sfx,k,d])=>`<div class="bigcell rv">${n===''
         ? `<span class="v tbd">[ ?? ]</span>`
-        : `<span class="v" data-count="${n}"${sfx?` data-suffix="${sfx}"`:''}>0</span>`}<span class="k">${k}</span><span class="d">${n===''?pht(cx('pages.impact.kpiSupply', 'supply the figure')):d}</span></div>`).join('')}
+        : `<span class="v" data-count="${n}"${sfx?` data-suffix="${sfx}"`:''}>0</span>`}<span class="k">${k}</span><span class="d">${n===''?pht(cx('pages.impact.kpiSupply', 'To be published')):d}</span></div>`).join('')}
   </div>
 </div></section>
 
@@ -1955,7 +2176,7 @@ ${crumb([{t:'Home',h:'#/'},{t:'Programs',h:'#/education'},{t:'Quantum Education'
 <section class="phero"><div class="wrap">
   <div class="sec-idx"><span class="lbl">${cx('pages.education.heroEyebrow', 'Programs · Quantum Education')}</span><i></i></div>
   <h1 class="mt24">${cx('pages.education.heroTitle', 'Making Quantum Education Accessible Across Africa.')}</h1>
-  <p class="lede">${cx('pages.education.heroLede', 'Providing students and universities with the knowledge, resources, and pathways needed to learn, teach, and advance in quantum science and technology.')}</p>
+  <p class="lede">${cx('pages.education.heroLede', 'Knowledge, resources and pathways for students and universities to learn, teach and advance in quantum science and technology.')}</p>
 </div></section>
 <section class="sec"><div class="wrap">
   <div class="grid g2">
@@ -1980,13 +2201,13 @@ ${crumb([{t:'Home',h:'#/'},{t:'Programs',h:'#/education'},{t:'Quantum Education'
   <div class="grid g3">${EVENTS.slice(0,3).map((e,i)=>eventCard(e,i)).join('')}</div>
 </div></section>`;
 
-/* ---------- PROGRAMS · THREE PILLARS ---------- */
+/* ---------- PROGRAMS · FOUR PILLARS ---------- */
 PAGES.programs = () => `
-${crumb([{t:'Home',h:'#/'},{t:'Programs',h:'#/programs'},{t:'Our Three Pillars'}])}
+${crumb([{t:'Home',h:'#/'},{t:'Programs',h:'#/programs'},{t:'Our Four Pillars'}])}
 <section class="phero"><div class="wrap">
   <div class="sec-idx"><span class="lbl">${cx('pages.programs.heroEyebrow', 'Programs · Our strategy')}</span><i></i></div>
-  <h1 class="mt24">${cx('pages.programs.heroTitle', 'Three pillars for Africa&rsquo;s quantum future.')}</h1>
-  <p class="lede">${cx('pages.programs.heroLede', 'Quantum Africa builds the skills, institutions and ventures that place Africa at the centre of quantum science. Our work is organised around three pillars, each designed for long-term partnership with universities, governments, industry and funders.')}</p>
+  <h1 class="mt24">${cx('pages.programs.heroTitle', 'Four pillars for a quantum-ready Africa.')}</h1>
+  <p class="lede">${cx('pages.programs.heroLede', 'Quantum Africa builds the skills, institutions and ventures that place Africa at the centre of quantum science, through four pillars designed for long-term partnership with universities, governments, industry and funders.')}</p>
   <div class="phero-meta">
     <a class="btn teal sm" href="#/contact">${cx('pages.programs.heroBtn1','Partner with us')}</a>
     <a class="btn ghost sm" href="#/impact">${cx('pages.programs.heroBtn2','See our impact')}</a>
@@ -1994,10 +2215,11 @@ ${crumb([{t:'Home',h:'#/'},{t:'Programs',h:'#/programs'},{t:'Our Three Pillars'}
 </div></section>
 
 <section class="sec" style="padding-top:0"><div class="wrap">
-  <div class="grid g3">
-    ${[['01','Quantum Education &amp; Accessibility','Free, continent-wide learning, from first principles to research, with the AI tutor, workshops and university programmes.'],
-       ['02','Quantum Diplomacy &amp; Policy','A coordinated African voice in global quantum governance, standards and national readiness.'],
-       ['03','Quantum Innovation','Open research, the African Quantum Startup Program and Women in Quantum.']]
+  <div class="grid g4">
+    ${[['01','Quantum Education &amp; Talent','Free, continent-wide quantum learning, supported by the AI tutor, workshops and university programmes.'],
+       ['02','Quantum Awareness &amp; Policy','A coordinated African voice in global quantum governance, standards and national readiness.'],
+       ['03','Quantum Funding &amp; Capital','Connecting funders to the work: development finance, philanthropy and venture capital for African quantum.'],
+       ['04','Quantum Innovation &amp; Ecosystem','Open research, the African Quantum Startup Program, Women in Quantum and one connected ecosystem.']]
       .map(([n,t,d])=>`<div class="pillar rv"><span class="n">${n}</span><h3 style="font-size:1.24rem">${t}</h3><p>${d}</p></div>`).join('')}
   </div>
 </div></section>
@@ -2006,7 +2228,7 @@ ${crumb([{t:'Home',h:'#/'},{t:'Programs',h:'#/programs'},{t:'Our Three Pillars'}
   <div class="split">
     <div>
       <div class="sec-idx"><span class="n">01</span><span class="lbl">Pillar one</span><i></i></div>
-      <h2 class="mt16">Quantum Education &amp; Accessibility</h2>
+      <h2 class="mt16">Quantum Education &amp; Talent</h2>
       <p class="lede">Talent is everywhere; opportunity is not. We remove the cost, distance and curriculum barriers that keep African students out of quantum.</p>
       <ul class="qa-list">
         <li>A free, always-available <b>Quantum AI Tutor</b> for self-paced learning.</li>
@@ -2026,10 +2248,10 @@ ${crumb([{t:'Home',h:'#/'},{t:'Programs',h:'#/programs'},{t:'Our Three Pillars'}
 
 <section class="sec"><div class="wrap">
   <div class="split">
-    <div class="pillar-visual"><div class="slot wide filled"><img src="/media/programs/Policy.png" alt="Quantum diplomacy and policy" loading="lazy"></div></div>
+    <div class="pillar-visual"><div class="slot wide filled"><img src="/media/programs/Policy.png" alt="Quantum awareness and policy" loading="lazy"></div></div>
     <div>
       <div class="sec-idx"><span class="n">02</span><span class="lbl">Pillar two</span><i></i></div>
-      <h2 class="mt16">Quantum Diplomacy &amp; Policy</h2>
+      <h2 class="mt16">Quantum Awareness &amp; Policy</h2>
       <p class="lede">Quantum is becoming a matter of national strategy. We help African institutions engage that conversation with one clear, evidence-based voice.</p>
       <ul class="qa-list">
         <li><b>Policy briefs and white papers</b> on quantum readiness, ethics and standards.</li>
@@ -2050,17 +2272,40 @@ ${crumb([{t:'Home',h:'#/'},{t:'Programs',h:'#/programs'},{t:'Our Three Pillars'}
   <div class="split">
     <div>
       <div class="sec-idx"><span class="n">03</span><span class="lbl">Pillar three</span><i></i></div>
-      <h2 class="mt16">Quantum Innovation</h2>
-      <p class="lede">We turn talent into ventures and breakthroughs, connecting open research, startups and industry across the continent.</p>
+      <h2 class="mt16">Quantum Funding &amp; Capital</h2>
+      <p class="lede">Research and talent need patient money. We connect the funders who can provide it to the programmes, researchers and ventures that need it most.</p>
+      <ul class="qa-list">
+        <li><b>Development finance</b>, partnerships with development finance institutions and government funders.</li>
+        <li><b>Philanthropy</b>, foundations and individuals who fund education, research and science.</li>
+        <li><b>Venture capital</b>, investors backing quantum and quantum-adjacent ventures built in Africa.</li>
+        <li><b>Programme funding</b> that underwrites workshops, cohorts, the AI Tutor and student support.</li>
+        <li>A <b>funder network</b> linking the continent&rsquo;s quantum work to global capital.</li>
+      </ul>
+      <div class="phero-meta" style="margin-top:26px">
+        <a class="btn teal sm" href="#/support">Fund our work</a>
+        <a class="btn ghost sm" href="#/partners">Partner as a funder</a>
+      </div>
+    </div>
+    <div class="pillar-visual">${media('network','Photograph: quantum funding and capital partnership','16:9','wide')}</div>
+  </div>
+</div></section>
+
+<section class="sec"><div class="wrap">
+  <div class="split">
+    <div>
+      <div class="sec-idx"><span class="n">04</span><span class="lbl">Pillar four</span><i></i></div>
+      <h2 class="mt16">Quantum Innovation &amp; Ecosystem</h2>
+      <p class="lede">We turn talent into ventures and breakthroughs, connecting open research, startups and a continent-wide ecosystem.</p>
       <ul class="qa-list">
         <li><b>Open research projects</b>, built in the open with published code.</li>
         <li>The <b>African Quantum Startup Program</b>, incubation and early support for quantum ventures.</li>
         <li><b>Women in Quantum</b>, mentoring, visibility and leadership for women in the field.</li>
         <li><b>Industry partnerships</b>: sponsored challenges, tooling access and pilot projects.</li>
         <li><b>Hackathons and innovation sprints</b> with universities and industry.</li>
+        <li><b>Country chapters and the university network</b> that connect Africa into one quantum ecosystem.</li>
       </ul>
     </div>
-    <div class="pillar-visual"><div class="slot wide filled"><img src="/media/programs/Programs.png" alt="Quantum innovation" loading="lazy"></div></div>
+    <div class="pillar-visual"><div class="slot wide filled"><img src="/media/programs/Programs.png" alt="Quantum innovation and ecosystem" loading="lazy"></div></div>
   </div>
   <div class="grid g2" style="margin-top:44px">
     <div class="card pad rv"><div class="card-b">
@@ -2084,6 +2329,10 @@ ${crumb([{t:'Home',h:'#/'},{t:'Programs',h:'#/programs'},{t:'Our Three Pillars'}
       </ul>
     </div></div>
   </div>
+  <div class="phero-meta" style="margin-top:34px">
+    <a class="btn teal sm" href="#/research">Explore research</a>
+    <a class="btn ghost sm" href="#/ecosystem">Explore the ecosystem</a>
+  </div>
 </div></section>
 
 <section class="cta-band">
@@ -2092,75 +2341,13 @@ ${crumb([{t:'Home',h:'#/'},{t:'Programs',h:'#/programs'},{t:'Our Three Pillars'}
   <div class="btns"><a class="btn teal" href="#/contact">Start a conversation</a><a class="btn inv ghost" href="#/partners">Ways to partner</a></div>
 </div></section>`;
 
-/* ---------- 10 YEARS OF QUANTUM IN AFRICA ---------- */
-PAGES.retrospective = () => `
-${crumb([{t:'Home',h:'#/'},{t:'10 Years of Quantum in Africa'}])}
-<section class="phero">${africaWatermark('wm-hero')}<div class="wrap">
-  <div class="sec-idx"><span class="lbl">${cx('pages.retrospective.heroEyebrow','10 Years of Quantum in Africa')}</span><i></i></div>
-  <h1 class="mt24">${cx('pages.retrospective.heroTitle','10 Years of Quantum in Africa:<br>A decade of progress, a future of possibilities.')}</h1>
-  <p class="lede">${cx('pages.retrospective.heroLede','A retrospective on the development of quantum science and technology across the African continent over the past decade: the researchers and research groups, universities, educational programmes, conferences and collaborations that built it.')}</p>
-  <div class="phero-meta">
-    <a class="btn teal sm" href="#/conference">${cx('pages.retrospective.heroBtn1','Explore the Conference Series')}</a>
-    <a class="btn ghost sm" href="#/publications">${cx('pages.retrospective.heroBtn2','Reports &amp; Publications')}</a>
-  </div>
-</div></section>
-
-<section class="sec" style="padding-top:22px"><div class="wrap">
-  ${sectionHead(
-    cx('pages.retrospective.tlEyebrow','The story so far'),
-    cx('pages.retrospective.tlTitle','A continent coming into quantum'),
-    cx('pages.retrospective.tlLede','Quantum Africa’s flagship conference series has travelled the continent since 2010, connecting African universities and researchers with the global quantum community. It is one thread in a much wider story of African quantum talent.'),
-    {t:cx('pages.retrospective.tlCta','See every edition'),h:'#/conference'}
-  )}
-  <div class="tl">
-    ${CONF.map(c=>`<a class="tl-i ${c.latest?'now':''}" href="#/conference/${c.slug}">
-      <span class="dot"></span>
-      <span class="ed">QA${c.n.replace(/^0/,'')}</span>
-      <span class="yr">${c.year}</span>
-      <span class="ct">${esc(c.city)}</span>
-      <span class="cy">${cCountry(c.country)}</span>
-    </a>`).join('')}
-  </div>
-  <div class="panel mt24" style="background:var(--grad-soft);border-color:var(--line);max-width:72ch">
-    <h5>${cx('pages.retrospective.noteHead','A note on the ten years')}</h5>
-    <p class="small" style="margin:0;color:var(--ink-2);line-height:1.7">${cx('pages.retrospective.noteBody','This retrospective celebrates a decade of quantum science and technology across Africa, the researchers, universities and collaborations that built the field. It is the history of the African quantum ecosystem, which long predates Quantum Africa itself.')}</p>
-  </div>
-</div></section>
-
-<section class="sec tint"><div class="wrap">
-  ${sectionHead(
-    cx('pages.retrospective.msEyebrow','Milestones'),
-    cx('pages.retrospective.msTitle','Key scientific and institutional milestones'),
-    cx('pages.retrospective.msLede','Highlights from a decade of African quantum research, education and collaboration.')
-  )}
-  <div class="grid g3">
-    ${[
-      [cx('pages.retrospective.m1T','African research groups'),cx('pages.retrospective.m1B','Research groups and centres across the continent grew into the field, training the first generation of African quantum scientists.')],
-      [cx('pages.retrospective.m2T','University and education developments'),cx('pages.retrospective.m2B','New quantum courses, masters and PhD programmes opened at African universities, widening access to the field.')],
-      [cx('pages.retrospective.m3T','Conferences and collaborations'),cx('pages.retrospective.m3B','Continental and international conferences, summer schools and partnerships connected African quantum talent with the world.')],
-    ].map(([t,b])=>`<div class="card pad rv"><div class="card-b">
-      <h4>${t}</h4><p>${b}</p>
-      <p class="xs mt16">${pht('Milestone detail, dates, institutions and outcomes to be confirmed by the Quantum Africa team')}</p>
-    </div></div>`).join('')}
-  </div>
-</div></section>
-
-<section class="cta-band">${ringMark('cta-ring')}
-  <div class="wrap"><div class="hero-eye">${cx('pages.retrospective.ctaEyebrow','The next decade')}</div>
-  <h2 class="mt24">${cx('pages.retrospective.ctaTitle','Help write the next ten years of African quantum.')}</h2>
-  <div class="btns">
-    <a class="btn teal" href="#/partners">${cx('pages.retrospective.ctaBtn1','Partner with us')}</a>
-    <a class="btn inv ghost" href="#/get-involved">${cx('pages.retrospective.ctaBtn2','Get involved')}</a>
-  </div></div>
-</section>`;
-
 /* ---------- AFRICAN QUANTUM ECOSYSTEM ---------- */
 PAGES.ecosystem = () => `
 ${crumb([{t:'Home',h:'#/'},{t:'African Quantum Ecosystem'}])}
 <section class="phero">${africaWatermark('wm-hero')}<div class="wrap">
   <div class="sec-idx"><span class="lbl">${cx('pages.ecosystem.heroEyebrow','African Quantum Ecosystem')}</span><i></i></div>
-  <h1 class="mt24">${cx('pages.ecosystem.heroTitle','One connected<br>quantum continent.')}</h1>
-  <p class="lede">${cx('pages.ecosystem.heroLede','Quantum Africa connects African talent, universities, research institutions, industry, governments and international partners into a single, sustainable ecosystem.')}</p>
+  <h1 class="mt24">${cx('pages.ecosystem.heroTitle','A connected African<br>quantum ecosystem.')}</h1>
+  <p class="lede">${cx('pages.ecosystem.heroLede','Connecting African talent, universities, research institutions, industry, governments and international partners into one sustainable ecosystem.')}</p>
   <div class="phero-meta">
     <a class="btn teal sm" href="#/chapters">${cx('pages.ecosystem.heroBtn1','Explore our chapters')}</a>
     <a class="btn ghost sm" href="#/universities">${cx('pages.ecosystem.heroBtn2','University network')}</a>
@@ -2208,47 +2395,20 @@ ${crumb([{t:'Home',h:'#/'},{t:'African Quantum Ecosystem'}])}
 </div></section>
 
 <section class="sec tint"><div class="wrap">
-  ${sectionHead(
-    cx('pages.ecosystem.demoEyebrow','Reach'),
-    cx('pages.ecosystem.demoTitle','A continental and global network'),
-    cx('pages.ecosystem.demoLede','')
-  )}
-  <div class="stats" style="grid-template-columns:repeat(4,1fr);gap:0;border:1px solid var(--line);border-radius:4px;background:#fff">
-    ${[[cnum('stats.chapters',9),'Chapters'],[cnum('stats.countries',51),'Countries reached'],
-       [cnum('stats.members',414),'Community members'],[cnum('stats.partners',12),'Partner institutions']]
-      .map(([n,l])=>`<div class="stat" style="border-right:1px solid var(--line);background:#fff;box-shadow:none;padding:22px 18px;border-radius:0;margin:0"><span class="n" data-count="${n}" style="font-feature-settings:\"tnum\";font-size:2rem">0</span><span class="l" style="color:var(--ink-3);text-transform:uppercase;letter-spacing:.08em;font-size:.72rem">${l}</span></div>`).join('')}
+  <div class="cf-logos-block">
+    ${CONF_LOGO_ROWS.map(confLogoRow).join('')}
   </div>
 </div></section>`;
 
 /* ---------- LEADERSHIP & GOVERNANCE ---------- */
 PAGES.governance = () => `
 ${crumb([{t:'Home',h:'#/'},{t:'About',h:'#/about'},{t:'Leadership & Governance'}])}
-<section class="phero">${africaWatermark('wm-hero')}<div class="wrap">
-  <div class="sec-idx"><span class="lbl">${cx('pages.governance.heroEyebrow','Leadership &amp; Governance')}</span><i></i></div>
-  <h1 class="mt24">${cx('pages.governance.heroTitle','The leadership behind<br>Quantum Africa.')}</h1>
-  <p class="lede">${cx('pages.governance.heroLede','Quantum Africa is led by a board of directors, an executive team and academic and industry advisory committees drawn from across the continent and the global quantum community.')}</p>
-</div></section>
 
 ${PEOPLE_GROUPS.map(([g, note], gi) => `
 <section class="sec ${gi % 2 ? 'tint' : ''}" style="padding-top:28px;padding-bottom:28px"><div class="wrap">
-  ${sectionHead(g, g, note)}
+  ${sectionHead(PEOPLE_EYEBROW[g] || 'Governance', esc(g), note)}
   <div class="grid g4 pgrid">${PEOPLE.filter(p => p.group === g).map(personCard).join('')}</div>
 </div></section>`).join('')}
-
-<section class="sec"><div class="wrap">
-  ${sectionHead(
-    cx('pages.governance.docEyebrow','Governance'),
-    cx('pages.governance.docTitle','Structure, statutes and reporting'),
-    cx('pages.governance.docLede','Quantum Africa is a pan-African non-profit. Our governance documents and reporting will be published here.')
-  )}
-  <div class="grid g3">
-    ${[[cx('pages.governance.doc1T','Board of Directors'),cx('pages.governance.doc1B','Our board provides oversight, fiduciary responsibility and strategic direction.')],
-       [cx('pages.governance.doc2T','Academic Advisory Committee'),cx('pages.governance.doc2B','Senior scientists advise on our research, education and scientific priorities.')],
-       [cx('pages.governance.doc3T','Statutes and annual reports'),cx('pages.governance.doc3B','Constitution, policies and annual reporting.')]]
-      .map(([t,b])=>`<div class="card pad rv"><div class="card-b"><h4>${t}</h4><p>${b}</p>
-        <p class="xs mt16">${pht('Document to be published by the Quantum Africa team')}</p></div></div>`).join('')}
-  </div>
-</div></section>
 
 <section class="cta-band">${ringMark('cta-ring')}
   <div class="wrap"><div class="hero-eye">${cx('pages.governance.ctaEyebrow','Work with us')}</div>
@@ -2272,13 +2432,13 @@ ${crumb([{t:'Home',h:'#/'},{t:'News & Impact',h:'#/news-impact'},{t:'Reports & P
   ${sectionHead(
     cx('pages.publications.repEyebrow','Annual reports'),
     cx('pages.publications.repTitle','Institutional reporting'),
-    cx('pages.publications.repLede','Our annual reports set out what we did, what it cost and what it achieved.')
+    null
   )}
   <div class="grid g3">
     ${[1,2,3].map(i=>`<div class="card pad rv"><div class="card-b">
       <span class="prog-tag">${pht('Report year')}</span>
       <h4>${pht('Annual report title')}</h4>
-      <p class="small">${pht('One-line summary of the report')}</p>
+      <p class="small">${pht('Summary')}</p>
       <div class="card-foot"><span class="link-a">${pht('Download link')}</span></div>
     </div></div>`).join('')}
   </div>
@@ -2288,7 +2448,7 @@ ${crumb([{t:'Home',h:'#/'},{t:'News & Impact',h:'#/news-impact'},{t:'Reports & P
   ${sectionHead(
     cx('pages.publications.outEyebrow','Research outputs'),
     cx('pages.publications.outTitle','Papers, preprints and open resources'),
-    cx('pages.publications.outLede','Research produced by our network, published openly wherever possible.'),
+    null,
     {t:cx('pages.publications.outCta','Explore research'),h:'#/research'}
   )}
   <div class="grid g4">${PROJECTS.slice(0,4).map(projectCard).join('')}</div>
@@ -2299,7 +2459,7 @@ PAGES.newsImpact = () => `
 ${crumb([{t:'Home',h:'#/'},{t:'News & Impact'}])}
 <section class="phero">${africaWatermark('wm-hero')}<div class="wrap">
   <div class="sec-idx"><span class="lbl">${cx('pages.newsImpact.heroEyebrow','News &amp; Impact')}</span><i></i></div>
-  <h1 class="mt24">${cx('pages.newsImpact.heroTitle','What is happening, and what it changes.')}</h1>
+  <h1 class="mt24">${cx('pages.newsImpact.heroTitle','Latest news and verified impact.')}</h1>
   <p class="lede">${cx('pages.newsImpact.heroLede','Announcements, research, institutional partnerships and verified indicators of our impact across the continent.')}</p>
 </div></section>
 
@@ -2348,7 +2508,7 @@ PAGES.getInvolved = () => `
 ${crumb([{t:'Home',h:'#/'},{t:'Get Involved'}])}
 <section class="phero">${africaWatermark('wm-hero')}<div class="wrap">
   <div class="sec-idx"><span class="lbl">${cx('pages.getInvolved.heroEyebrow','Get Involved')}</span><i></i></div>
-  <h1 class="mt24">${cx('pages.getInvolved.heroTitle','Be part of Africa’s<br>quantum future.')}</h1>
+  <h1 class="mt24">${cx('pages.getInvolved.heroTitle','Get involved with<br>Quantum Africa.')}</h1>
   <p class="lede">${cx('pages.getInvolved.heroLede','Whatever your background, there is a way for you to contribute to quantum science and technology in Africa.')}</p>
   <div class="phero-meta">
     <a class="btn teal sm" href="#/join">${cx('pages.getInvolved.heroBtn1','Join the community')}</a>
@@ -2398,7 +2558,7 @@ ${crumb([{t:'Home',h:'#/'},{t:'Programs',h:'#/education'},{t:'Quantum AI Tutor'}
     <div>
       <div class="sec-idx"><span class="lbl">${cx('pages.tutor.heroEyebrow', 'Quantum Africa · Flagship project')}</span><i></i></div>
       <h1 class="mt24" style="font-size:clamp(2.1rem,4.4vw,3.4rem);line-height:1.06;letter-spacing:-.035em;color:#fff">${cx('pages.tutor.heroTitle', 'Learn quantum computing<br>With our Quantum AI tutor.')}</h1>
-      <p class="lede mt24" style="max-width:48ch">${cx('pages.tutor.heroLede', 'A free tutor built by Quantum Africa. From first principles to running circuits at your own pace, in your own words.')}</p>
+      <p class="lede mt24" style="max-width:48ch">${cx('pages.tutor.heroLede', 'A free tutor built by Quantum Africa. Learn quantum computing at your own pace, starting with the fundamentals and progressing to running real circuits.')}</p>
       <div class="hero-cta" style="margin-top:22px">
         <a class="btn teal" href="https://quantum-tutor-726z.vercel.app/" target="_blank" rel="noopener">${cx('pages.tutor.ctaPrimary', 'Try the Quantum AI Tutor')} <span class="ar" aria-hidden="true">→</span></a>
         <a class="btn inv ghost" href="#tutor-conv">${cx('pages.tutor.ctaSecondary', 'See how it works')}</a>
@@ -2423,8 +2583,8 @@ ${crumb([{t:'Home',h:'#/'},{t:'Programs',h:'#/education'},{t:'Quantum AI Tutor'}
 <section class="sec tint" id="tutor-conv"><div class="wrap">
   ${sectionHead(
     cx('pages.tutor.convEyebrow', 'See it in action'),
-    cx('pages.tutor.convTitle', 'A conversation, not a lecture'),
-    cx('pages.tutor.convLede', 'Ask anything. The tutor meets you where you are, with explanations, figures and code that fit the question.')
+    cx('pages.tutor.convTitle', 'How the tutor works'),
+    null
   )}
   <div style="max-width:760px;margin:10px auto 0">${tutorMock()}</div>
   <div style="margin-top:28px">
@@ -2438,8 +2598,8 @@ ${crumb([{t:'Home',h:'#/'},{t:'Programs',h:'#/education'},{t:'Quantum AI Tutor'}
 <section class="sec"><div class="wrap">
   ${sectionHead(
     cx('pages.tutor.pathEyebrow', 'Learning pathways'),
-    cx('pages.tutor.pathTitle', 'Four roads into quantum'),
-    cx('pages.tutor.pathLede', 'Structured tracks take you from first principles to real applications, follow one in order, or dip in wherever you are.')
+    cx('pages.tutor.pathTitle', 'Four learning pathways'),
+    null
   )}
   <div class="grid g4">
     ${[
@@ -2454,7 +2614,7 @@ ${crumb([{t:'Home',h:'#/'},{t:'Programs',h:'#/education'},{t:'Quantum AI Tutor'}
 <section class="sec inv"><div class="wrap">
   ${sectionHead(
     cx('pages.tutor.audienceEyebrow', 'Who it is for'),
-    cx('pages.tutor.audienceTitle', 'Built for the person who has no one to ask')
+    cx('pages.tutor.audienceTitle', 'Designed for self-directed learners')
   )}
   <div class="grid g4">
     ${[[cx('pages.tutor.a1Title','Students'),cx('pages.tutor.a1Desc','Learning quantum alongside a physics, maths or computing degree, or entirely outside one.')],
@@ -2499,7 +2659,7 @@ PAGES.research = () => `
 ${crumb([{t:'Home',h:'#/'},{t:'Research'}])}
 <section class="phero"><div class="wrap">
   <div class="sec-idx"><span class="lbl">${cx('pages.research.heroEyebrow', 'Research &amp; innovation')}</span><i></i></div>
-  <h1>${cx('pages.research.heroTitle', 'Collaborate. Research. Build.')}</h1>
+  <h1>${cx('pages.research.heroTitle', 'Open, collaborative quantum research')}</h1>
   <p class="lede">${cx('pages.research.heroLede', 'Projects are open to new contributors, and code is published where possible.')}</p>
   <div class="phero-meta">
     <a class="btn sm" href="#/join">${cx('pages.research.heroBtn1', 'Join a project')} <span class="ar" aria-hidden="true">&rarr;</span></a>
@@ -2576,7 +2736,7 @@ PAGES.researchDetail = (slug) => {
         return `<p>${line.split('\n').map(l=>esc(l)).join('<br>')}</p>`;
       }).join('');
     }
-    return `<p>${esc(p.short || '')}</p><p>${pht(cx('pages.researchDetail.descExtended', 'EXTENDED DESCRIPTION, 2 to 3 paragraphs written by the project lead'))}</p>`;
+    return `<p>${esc(p.short || '')}</p><p>${pht(cx('pages.researchDetail.descExtended', 'Description to be published.'))}</p>`;
   };
   const _objRender = (p) => {
     const list = Array.isArray(p.objectives) ? p.objectives : [];
@@ -2589,7 +2749,7 @@ PAGES.researchDetail = (slug) => {
     if(p.needs){
       return `<p style="margin:0">${String(p.needs).split('\n').map(l=>esc(l)).join('<br>')}</p>`;
     }
-    return `<p>${cx('pages.researchDetail.joinPrefix', 'This project is open to new contributors.')} ${pht(cx('pages.researchDetail.joinBody', 'Skills needed and time commitment'))}</p>`;
+    return `<p>${cx('pages.researchDetail.joinPrefix', 'This project is open to new contributors.')} ${pht(cx('pages.researchDetail.joinBody', 'Details to be published.'))}</p>`;
   };
   const _heroArt = p.image ? p.image : (p.art || 'circuit');
   return `
@@ -2657,8 +2817,8 @@ PAGES.chapters = () => `
 ${crumb([{t:'Home',h:'#/'},{t:'Community',h:'#/chapters'},{t:'Chapters'}])}
 <section class="phero"><div class="wrap">
   <div class="sec-idx"><span class="lbl">${cx('pages.chapters.heroEyebrow', 'Community · Chapters')}</span><i></i></div>
-  <h1 class="mt24">${cx('pages.chapters.heroTitle', 'Building Quantum Communities Across Africa Through Chapters')}</h1>
-  <p class="lede">${cx('pages.chapters.heroLede', 'Empowering local leaders to build and grow quantum communities through dedicated chapters, university engagement, events, and collaboration..')}</p>
+  <h1 class="mt24">${cx('pages.chapters.heroTitle', 'Quantum Africa chapters across the continent')}</h1>
+  <p class="lede">${cx('pages.chapters.heroLede', 'Local leaders build and grow quantum communities through dedicated chapters, university engagement, events and collaboration.')}</p>
 </div></section>
 <section class="sec"><div class="wrap">
   <div class="map-wrap">${africaMap()}${chapterList()}</div>
@@ -2666,7 +2826,7 @@ ${crumb([{t:'Home',h:'#/'},{t:'Community',h:'#/chapters'},{t:'Chapters'}])}
 <section class="sec tint"><div class="wrap">
   ${sectionHead(
     cx('pages.chapters.allEyebrow', 'All chapters'),
-    cx('pages.chapters.allTitle', 'Many Chapters, one network')
+    cx('pages.chapters.allTitle', 'A network of national chapters')
   )}
   <div class="grid g3">${CHAPTERS.map(chapterCard).join('')}</div>
   <div class="mt48 panel">
@@ -2712,7 +2872,7 @@ ${crumb([{t:'Home',h:'#/'},{t:'Chapters',h:'#/chapters'},{t:nm}])}
     cx('pages.chapterDetail.leadTitle', 'Who runs this chapter')
   )}
   ${leadBlock}
-  <div class="grid g4 mt24">${showPeople.length ? showPeople.map(personCard).join('') : '<p class="small">'+pht(cx('pages.chapterDetail.emptyLeadNote', 'Add chapter leads in the admin panel under Team by setting a person\'s Group to "Chapter leads" and their Chapter field to this country.'))+'</p>'}</div>
+  <div class="grid g4 mt24">${showPeople.length ? showPeople.map(personCard).join('') : '<p class="small">'+pht(cx('pages.chapterDetail.emptyLeadNote', 'Chapter leads to be announced.'))+'</p>'}</div>
 </div></section>
 
 <section class="sec tint"><div class="wrap">
@@ -2896,7 +3056,7 @@ ${crumb([{t:'Home',h:'#/'},{t:'Events',h:'#/events'},{t:'Workshops'}])}
 <section class="phero"><div class="wrap">
   <div class="sec-idx"><span class="lbl">${cx('pages.workshops.heroEyebrow', 'Workshop series')}</span><i></i></div>
   <h1>${cx('pages.workshops.heroTitle', 'Quantum Machine Learning 4 Africa')}</h1>
-  <p class="lede">${cx('pages.workshops.heroLede', 'A hands-on workshop series designed to equip African students and researchers with practical skills in quantum machine learning, combining foundational concepts with programming and real-world applications.')}</p>
+  <p class="lede">${cx('pages.workshops.heroLede', 'Hands-on workshops equipping African students and researchers with practical quantum machine learning skills, from foundations to programming and real applications.')}</p>
   <div class="phero-meta"><a class="btn teal" href="#/join">${cx('pages.workshops.heroBtn1', 'Join the next edition')} <span class="ar" aria-hidden="true">&rarr;</span></a><a class="btn ghost" href="#/events">${cx('pages.workshops.heroBtn2', 'All events')}</a></div>
   ${africaWatermark('wm-hero')}
 </div></section>
@@ -2920,8 +3080,8 @@ ${crumb([{t:'Home',h:'#/'},{t:'Events',h:'#/events'},{t:'Workshops'}])}
         : '';
       const titleShort = e.subhead || e.title.replace('Quantum Machine Learning 4 Africa: ','');
       const copy =
-        e.edition==='01' ? cx('pages.workshops.editionCopy1','An introductory hands-on workshop introducing participants to the foundations of quantum machine learning, quantum computing concepts, and quantum programming.') :
-        e.edition==='02' ? cx('pages.workshops.editionCopy2','Explored more advanced concepts and practical approaches to quantum machine learning, bringing together African students, researchers, and quantum enthusiasts.') :
+        e.edition==='01' ? cx('pages.workshops.editionCopy1','An introductory hands-on workshop on the foundations of quantum machine learning, quantum computing concepts and quantum programming.') :
+        e.edition==='02' ? cx('pages.workshops.editionCopy2','Advanced concepts and practical approaches to quantum machine learning, with African students, researchers and quantum enthusiasts.') :
         '';
       const pillCls = (e.when==='upcoming'||e.status==='Planned') ? 'future' : 'current';
       return `<a class="edition rv" href="${editionHref}" ${e.editionUrl?'target="_blank" rel="noopener noreferrer"':''} style="position:relative;overflow:hidden">
@@ -2980,17 +3140,17 @@ ${crumb([{t:'Home',h:'#/'},{t:'Events',h:'#/events'},{t:'Workshops'}])}
     <div class="ql-card rv">
       <span class="ql-ico">${svgIcon('ui', 22)}</span>
       <h4>${cx('pages.workshops.card1Title','Who It Is For')}</h4>
-      <p>${cx('pages.workshops.card1Body','Students and researchers in physics, mathematics, computer science, artificial intelligence, and data science, as well as learners with a strong interest in exploring the intersection of quantum computing and machine learning.')}</p>
+      <p>${cx('pages.workshops.card1Body','Students and researchers in physics, mathematics, computer science, AI and data science, and learners interested in quantum computing and machine learning.')}</p>
     </div>
     <div class="ql-card rv">
       <span class="ql-ico">${svgIcon('data', 22)}</span>
       <h4>${cx('pages.workshops.card2Title','What It Covers')}</h4>
-      <p>${cx('pages.workshops.card2Body','Quantum computing fundamentals, quantum machine learning concepts, quantum circuits and algorithms, variational methods, quantum neural networks, and practical implementation using quantum programming frameworks.<br><br>Participants work through hands-on examples and exercises designed to connect theoretical concepts with practical quantum machine learning applications.')}</p>
+      <p>${cx('pages.workshops.card2Body','Quantum computing fundamentals, quantum machine learning concepts, circuits and algorithms, variational methods, quantum neural networks, and implementation with quantum programming frameworks.<br><br>Hands-on exercises connect theory to practical quantum machine learning applications.')}</p>
     </div>
     <div class="ql-card rv">
       <span class="ql-ico">${svgIcon('doc', 22)}</span>
       <h4>${cx('pages.workshops.card3Title','What You Leave With')}</h4>
-      <p>${cx('pages.workshops.card3Body','Participants gain a practical foundation in quantum machine learning, experience working with quantum programming tools, and a clearer understanding of how quantum methods can be applied to machine learning problems.<br><br>The workshops also provide opportunities to connect with researchers, peers, and the wider African quantum community and identify pathways for further learning and research.')}</p>
+      <p>${cx('pages.workshops.card3Body','Participants gain a practical foundation in quantum machine learning, experience with quantum programming tools, and a clearer view of how quantum methods apply to machine learning problems.<br><br>They also connect with researchers, peers and the wider African quantum community, and identify pathways for further learning and research.')}</p>
     </div>
   </div>
   <div class="mt28 grid g2">
@@ -3028,7 +3188,7 @@ ${crumb([{t:'Home',h:'#/'},{t:'Events',h:'#/events'},{t:'Workshops'}])}
 <section class="sec tint" style="padding-top:40px"><div class="wrap">
   ${sectionHead(
     cx('pages.workshops.galleryEyebrow', 'Gallery'),
-    cx('pages.workshops.galleryTitle', 'From the workshops'),
+    cx('pages.workshops.galleryTitle', 'Workshop gallery'),
     cx('pages.workshops.galleryLede', '')
   )}
   <div class="grid g3 workshops-gallery">${[
@@ -3102,7 +3262,7 @@ ${crumb([{t:'Home',h:'#/'},{t:'Events',h:'#/events'},{t:'Webinars'}])}
 <section class="phero"><div class="wrap">
   <div class="sec-idx"><span class="lbl">${cx('pages.webinars.heroEyebrow', 'Online series')}</span><i></i></div>
   <h1>${cx('pages.webinars.heroTitle', 'Quantum Africa Webinar Series')}</h1>
-  <p class="lede">${cx('pages.webinars.heroLede', 'Bringing Quantum Knowledge to Africa')}</p>
+  <p class="lede">${cx('pages.webinars.heroLede', 'A webinar series for the African quantum community.')}</p>
   <div class="phero-meta"><a class="btn teal" href="#/join">${cx('pages.webinars.heroBtn1', 'Watch the next session')} <span class="ar" aria-hidden="true">&rarr;</span></a><a class="btn ghost" href="#/events">${cx('pages.webinars.heroBtn2', 'All events')}</a></div>
   ${africaWatermark('wm-hero')}
 </div></section>
@@ -3132,10 +3292,10 @@ ${crumb([{t:'Home',h:'#/'},{t:'Events',h:'#/events'},{t:'Webinars'}])}
             </span>
           </div>
           <p style="margin:0;color:rgba(255,255,255,.94);font-size:1rem;line-height:1.55;font-weight:500">
-            ${cx('pages.webinars.heroCopy','The Quantum Africa Webinar Series brings together leading researchers, educators, and practitioners from Africa and around the world to share knowledge, explore emerging quantum technologies, and connect with the continent’s growing quantum community.')}
+            ${cx('pages.webinars.heroCopy','A webinar series bringing together leading researchers, educators and practitioners from Africa and around the world to share knowledge and explore emerging quantum technologies.')}
           </p>
           <p style="margin:10px 0 0;color:rgba(255,255,255,.82);font-size:.92rem;line-height:1.5">
-            ${cx('pages.webinars.heroCopy2','From quantum computing and machine learning to optimization, communication, cryptography, and beyond, each session offers accessible insights into the technologies shaping the quantum future.')}
+            ${cx('pages.webinars.heroCopy2','Each session offers accessible insights across quantum computing, machine learning, optimization, communication and cryptography.')}
           </p>
         </div>
       </div>
@@ -3148,7 +3308,7 @@ ${crumb([{t:'Home',h:'#/'},{t:'Events',h:'#/events'},{t:'Webinars'}])}
   <div class="sec-title" style="color:#fff">
     <h2 style="color:#fff;margin:0 0 10px">${cx('pages.webinars.seriesTitle','Explore the Series')}</h2>
     <p style="margin:0;color:rgba(255,255,255,.78);max-width:680px;font-size:1rem;line-height:1.6">
-      ${cx('pages.webinars.seriesBody','Discover previous sessions, meet the experts who joined us, and access recordings and learning materials from our growing collection of quantum talks.')}
+      ${cx('pages.webinars.seriesBody','Previous sessions, the experts who joined us, and recordings and learning materials from our quantum talks.')}
     </p>
   </div>
 </div></section>
@@ -3226,123 +3386,125 @@ const CONF_FLAG = {'South Africa':'\u{1F1FF}\u{1F1E6}','Morocco':'\u{1F1F2}\u{1F
 const cflag = (country) => CONF_FLAG[country] ? `<span class="flag" role="img" aria-label="Flag of ${esc(country)}">${CONF_FLAG[country]}</span>` : '';
 const cCountry = (country) => `${cflag(country)}${esc(country)}`;
 
+const cfField = () => `
+<svg class="cf-field" viewBox="0 0 1200 620" preserveAspectRatio="xMidYMid slice" aria-hidden="true" focusable="false">
+  <g class="cf-net">
+    <line x1="120" y1="120" x2="260" y2="64"/><line x1="120" y1="120" x2="300" y2="224"/>
+    <line x1="120" y1="120" x2="150" y2="312"/><line x1="260" y1="64" x2="430" y2="150"/>
+    <line x1="260" y1="64" x2="300" y2="224"/><line x1="300" y1="224" x2="430" y2="150"/>
+    <line x1="300" y1="224" x2="150" y2="312"/><line x1="300" y1="224" x2="520" y2="266"/>
+    <line x1="430" y1="150" x2="520" y2="266"/><line x1="520" y1="266" x2="380" y2="368"/>
+    <line x1="150" y1="312" x2="380" y2="368"/><line x1="520" y1="266" x2="610" y2="92"/>
+    <line x1="610" y1="92" x2="700" y2="206"/><line x1="520" y1="266" x2="700" y2="206"/>
+    <line x1="700" y1="206" x2="828" y2="150"/><line x1="828" y1="150" x2="1004" y2="220"/>
+    <line x1="610" y1="92" x2="828" y2="150"/><line x1="700" y1="206" x2="762" y2="346"/>
+    <line x1="762" y1="346" x2="636" y2="430"/><line x1="636" y1="430" x2="906" y2="300"/>
+    <line x1="906" y1="300" x2="1004" y2="220"/><line x1="906" y1="300" x2="762" y2="346"/>
+    <line x1="1004" y1="220" x2="1084" y2="382"/><line x1="1084" y1="382" x2="940" y2="466"/>
+    <line x1="906" y1="300" x2="940" y2="466"/><line x1="1004" y1="220" x2="1106" y2="116"/>
+    <line x1="828" y1="150" x2="1106" y2="116"/><line x1="380" y1="368" x2="636" y2="430"/>
+    <line x1="380" y1="368" x2="500" y2="494"/><line x1="636" y1="430" x2="500" y2="494"/>
+    <line x1="520" y1="266" x2="762" y2="346"/><line x1="700" y1="206" x2="636" y2="430"/>
+  </g>
+  <g class="cf-nodes">
+    <circle cx="120" cy="120" r="3"/><circle cx="260" cy="64" r="2.4"/><circle cx="300" cy="224" r="3"/>
+    <circle cx="150" cy="312" r="2.6"/><circle cx="430" cy="150" r="2.6"/><circle cx="520" cy="266" r="3.4"/>
+    <circle cx="380" cy="368" r="2.6"/><circle cx="610" cy="92" r="2.4"/><circle cx="700" cy="206" r="3"/>
+    <circle cx="636" cy="430" r="2.6"/><circle cx="828" cy="150" r="3"/><circle cx="906" cy="300" r="3.2"/>
+    <circle cx="762" cy="346" r="2.4"/><circle cx="1004" cy="220" r="3"/><circle cx="1084" cy="382" r="2.6"/>
+    <circle cx="940" cy="466" r="2.4"/><circle cx="1106" cy="116" r="2.6"/><circle cx="500" cy="494" r="2.6"/>
+  </g>
+  <g class="cf-wave">
+    <path d="M-20 470 C 130 428, 250 512, 400 470 S 650 428, 800 470 S 1050 512, 1220 470"/>
+    <path d="M-20 524 C 130 492, 250 556, 400 524 S 650 492, 800 524 S 1050 556, 1220 524"/>
+  </g>
+</svg>`;
+
 PAGES.conference = () => {
-  const confArr = Array.isArray(CONF) && CONF.length ? CONF : [];
-  const latest = (confArr.find(c=>c && c.latest) || confArr[confArr.length - 1] || {});
-  const latestCity = latest && (latest.city || latest.town || '') || '';
-  const latestCountry = latest && (latest.country || '') || '';
-  const latestDates = latest && (latest.dates || '') || '';
-  const latestVenue = latest && (latest.venue || latest.location || '') || '';
-  const total = confArr.reduce((t,c)=> t + ['plenary','keynote','invited','steering','ipc','loc']
-      .reduce((u,k)=> u + (c && c[k] && Array.isArray(c[k]) ? c[k].length : 0), 0)
-      + (c && c.invitedGroups && Array.isArray(c.invitedGroups)
-        ? c.invitedGroups.reduce((v,g)=> v + (g && g.list && Array.isArray(g.list) ? g.list.length : 0), 0) : 0), 0);
+  const figures = [
+    ['7',   'editions'],
+    ['4',   'host countries'],
+    ['108', 'speakers'],
+    ['7',   'African countries represented'],
+  ];
+  const nobels = [
+    {n:'Serge Haroche',  d:'Nobel Prize in Physics, 2012. Speaker, Durban 2010 and Rabat 2014.'},
+    {n:'Alain Aspect',   d:'Nobel Prize in Physics, 2022. Plenary speaker, Tunis 2017.'},
+    {n:'Anthony Leggett',d:'Nobel Prize in Physics, 2003. Programme committee, Tunis 2017.'},
+  ];
   return `
 ${crumb([{t:'Home',h:'#/'},{t:'Conference Series'}])}
-<section class="sec phero" style="padding-top:52px;padding-bottom:36px">${africaWatermark('wm-hero')}<div class="wrap">
-  <div class="sec-idx"><span class="lbl">${cx('pages.conference.heroEyebrow', 'Conference series')}</span><i></i></div>
-  <h1 style="font-size:clamp(2.2rem,4.2vw,3.4rem);letter-spacing:-.035em;max-width:18ch">${cx('pages.conference.heroTitle', 'Quantum Africa')}</h1>
-  <p class="lede" style="max-width:62ch">${cx('pages.conference.heroLede', 'Bringing the best quantum research to Africa. Seven editions since 2010, in South Africa, Morocco, Tunisia and Rwanda.')}</p>
-  <div class="phero-meta" style="margin-top:18px"><a class="btn teal" href="https://quantumafrica.org/" target="_blank" rel="noopener noreferrer">${cx('pages.conference.heroBtn1', 'Visit Quantum Africa Conference Website')} <span class="ar" aria-hidden="true">&rarr;</span></a></div>
+<section class="sec cf-open">${cfField()}<div class="wrap">
+  <div class="cf-open-eye">${cx('pages.conference.heroEyebrow', 'The Quantum Africa Conference')}</div>
+  <h1>Fifteen years of quantum science in Africa</h1>
+  <p class="cf-open-lede">Since 2010, the Quantum Africa conference series has brought leading quantum scientists to the continent and connected them with African researchers, students and institutions.</p>
+  <div class="cf-figures">
+    ${figures.map(([n,l])=>`<div class="cf-metric"><span class="cf-metric-n">${n}</span><span class="cf-metric-l">${l}</span></div>`).join('')}
+  </div>
 </div></section>
 
-<section class="sec flush"><div class="wrap">
-  <blockquote class="conf-quote" style="border-left:0;background:transparent;padding:18px 0 0;font-size:1.02rem;line-height:1.7;color:var(--ink-1);max-width:72ch;font-style:normal;margin:0">${cx('pages.conference.quoteBody', 'Quantum Africa is a conference series dedicated to promoting quantum science and technology across the continent. Held in various African countries, the series fosters collaboration both within Africa and with the global scientific community.')}</blockquote>
+<section class="sec tint cf-banner"><div class="wrap cf-banner-in">
+  <h2>Recognised in the International Year of Quantum</h2>
+  <p>Quantum Africa 7, held in Kénitra in 2025, was an IYQ Global Event of the International Year of Quantum Science and Technology.</p>
+  <a class="btn teal" href="https://quantum2025.org/iyq-global-events/" target="_blank" rel="noopener noreferrer">View the official list <span class="ar" aria-hidden="true">&rarr;</span></a>
+  <div class="cf-banner-logos">
+    <span class="cf-banner-logo"><img src="${esc(_assetSrc('media/companies/unesco.png'))}" alt="UNESCO" loading="lazy"></span>
+    <span class="cf-banner-logo"><img src="${esc(_assetSrc('media/companies/IYQST-horiz-rgb.webp'))}" alt="International Year of Quantum Science and Technology" loading="lazy"></span>
+  </div>
 </div></section>
 
-<section class="sec" style="padding-top:22px"><div class="wrap">
-  ${sectionHead(
-    cx('pages.conference.edEyebrow', 'Editions'),
-    cx('pages.conference.edTitle', 'Seven editions, four countries'),
-    cx('pages.conference.edLede', '')
-  )}
-  <div class="tl">
-    ${CONF.map(c=>`<a class="tl-i ${c.latest?'now':''}" href="#/conference/${c.slug}">
-      <span class="dot"></span>
-      <span class="ed">QA${c.n.replace(/^0/,'')}</span>
-      <span class="yr">${c.year}</span>
-      <span class="ct">${esc(c.city)}</span>
-      <span class="cy">${cCountry(c.country)}</span>
+<section class="sec tint"><div class="wrap">
+  ${sectionHead('Past conferences', 'Ten years of quantum in Africa', 'Seven editions across South Africa, Morocco, Tunisia and Rwanda since 2010, one thread in a much wider story of African quantum science.')}
+  <div class="cf-past">
+    ${CONF.slice().reverse().map(c=>`<a class="cf-past-card${c.latest?' now':''}" href="#/conference/${esc(c.slug)}">
+      <span class="cf-past-photo"><img src="${esc(_assetSrc(CONF_PLACES[c.slug] || 'media/conference/kenitra.jpeg'))}" alt="${esc(c.city)}, ${esc(c.country)}" loading="lazy"></span>
+      <span class="cf-past-when">${esc(c.city)}<span class="bar" aria-hidden="true">|</span>${esc(c.dates||'')}</span>
+      <span class="cf-past-name">Edition ${esc(String(c.n||'').replace(/^0/,''))}</span>
     </a>`).join('')}
   </div>
-  <div class="stats mt48" style="grid-template-columns:repeat(4,1fr);gap:0;border:1px solid var(--line);border-radius:4px;background:#fff">
-    ${[[ cx('pages.conference.stat1N','7'),cx('pages.conference.stat1L','Editions')],
-       [cx('pages.conference.stat2N','4'),cx('pages.conference.stat2L','Host countries')],
-       [cx('pages.conference.stat3N','15'),cx('pages.conference.stat3L','Years')],
-       [String(total),cx('pages.conference.stat4L','People on record')]]
-      .map(([n,l])=>`<div class="stat" style="border-right:1px solid var(--line);background:#fff;box-shadow:none;padding:22px 18px;border-radius:0;margin:0"><span class="n" data-count="${n}" style="font-feature-settings:\"tnum\";font-size:2rem">${n}</span><span class="l" style="color:var(--ink-3);text-transform:uppercase;letter-spacing:.08em;font-size:.72rem">${l}</span></div>`).join('')}
+</div></section>
+
+<section class="sec cf-inst-sec"><div class="wrap">
+  ${sectionHead('Institutions', 'Host universities and other sponsors', null, null, '')}
+  <div class="cf-logos-block insec">
+    ${CONF_LOGO_ROWS.concat([CONF_INDUSTRY_ROW]).map(confLogoRow).join('')}
   </div>
 </div></section>
 
-<section class="sec" style="padding-top:18px;padding-bottom:18px">
-  <div class="wrap">
-    <div class="sec-idx"><span class="n"></span><span class="lbl">${cx('pages.conference.latestLbl', 'Latest edition')}</span><i></i></div>
-    <div class="conf-hero" style="display:grid;grid-template-columns:1.1fr .9fr;gap:26px;align-items:center;border:1px solid var(--line);border-radius:4px;padding:28px;background:#fff">
-      <div>
-        <h2 style="font-size:clamp(1.6rem,2.6vw,2.2rem);letter-spacing:-.02em;max-width:20ch">${cx('pages.conference.latestTitle', 'Quantum Africa 7')}</h2>
-        <p class="lede mt16" style="font-size:1.02rem;font-weight:500">${esc(latestCity)}${latestCountry?`${esc(latestCity)?', ':''}${esc(latestCountry)}`:''}${latestDates?` · ${esc(latestDates)}`:''}</p>
-        <p class="small mt16" style="color:var(--ink-2);max-width:54ch">${esc(latestVenue)}</p>
-        <div class="hero-cta" style="margin-top:18px">
-          <a class="btn teal" href="https://quantumafrica.org/" target="_blank" rel="noopener noreferrer">${cx('pages.conference.latestBtn1', 'Visit Quantum Africa Conference Website')} <span class="ar" aria-hidden="true">&rarr;</span></a>
-        </div>
-      </div>
-      <div>${(() => { const v = cval('pages.conference.latestImage') || 'media/conference/kenitra.jpeg'; return `<div class="slot filled tall" style="position:relative;display:block;aspect-ratio:16/9;min-height:340px;overflow:hidden;background:var(--bg-3);border-radius:10px"><img src="${esc(_assetSrc(v))}" alt="Photograph from Quantum Africa 7" loading="lazy" style="width:100%;height:100%;object-fit:cover;object-position:center 28%;display:block;border-radius:10px"></div>`; })()}</div>
-    </div>
+<section class="sec"><div class="wrap">
+  ${sectionHead('Recognition', 'Nobel laureates in the series', null)}
+  <div class="cf-nobels">
+    ${nobels.map(x=>`<article class="cf-nobel"><h3>${esc(x.n)}</h3><p>${esc(x.d)}</p></article>`).join('')}
   </div>
-</section>
-
-<section class="sec" style="padding-top:18px;padding-bottom:16px"><div class="wrap">
-  ${sectionHead(
-    cx('pages.conference.spkEyebrow', 'Speakers'),
-    cx('pages.conference.spkTitle', 'Who has spoken at Quantum Africa'),
-    cx('pages.conference.spkLede', '')
-  )}
-  ${nameGrid([
-    {n:'Serge Haroche', a:'Collège de France & École Normale Supérieure · QA1 and QA3'},
-    {n:'Artur Ekert', a:'University of Oxford · QA1 and QA2'},
-    {n:'Sir Peter Knight', a:'Imperial College London · QA1'},
-    {n:'Nicolas Gisin', a:'University of Geneva · QA2 plenary'},
-    {n:'Miles Padgett', a:'University of Glasgow · QA2 plenary'},
-    {n:'Fedor Jelezko', a:'Ulm University · QA2 and QA3 plenary'},
-    {n:'Peter Zoller', a:'University of Innsbruck / IQOQI · QA3 keynote'},
-    {n:'Alain Aspect', a:'Institut d’Optique · QA4 plenary'},
-    {n:'Claudia Felser', a:'Max Planck Institute for Chemical Physics of Solids · QA4 plenary'},
-    {n:'Heike Riel', a:'IBM Research – Zurich · QA5 plenary'},
-    {n:'Gerald Gabrielse', a:'Northwestern University · QA5 plenary'},
-    {n:'Will Oliver', a:'MIT · QA6 invited'},
-    {n:'Giulia Galli', a:'University of Chicago · QA6 invited'},
-    {n:'Jean-Marc Lévy-Leblond', a:'Université de Nice · QA7 plenary'},
-    {n:'Norbert Hounkonnou', a:'University of Abomey-Calavi, Benin · QA7 plenary'},
-    {n:'Romain Murenzi', a:'Worcester Polytechnic Institute · QA7 plenary'},
-  ], 'scientific', {photo:false})}
 </div></section>
 
-<section class="sec" style="padding-top:12px;padding-bottom:32px"><div class="wrap">
-  ${sectionHead(
-    cx('pages.conference.govEyebrow', 'Governance'),
-    cx('pages.conference.govTitle', 'Steering committee'),
-    cx('pages.conference.govLede', '')
-  )}
-  ${nameGrid(CONF_SC, 'scientific', {photo:false})}
-  <h4 class="mt48" style="font-size:.72rem;letter-spacing:.16em;text-transform:uppercase;color:var(--ink-3)">${cx('pages.conference.formerScLbl', 'Former steering committee members')}</h4>
-  <div class="mt16">${nameGrid(CONF_SC_PAST, 'scientific', {photo:false})}</div>
+<section class="sec"><div class="wrap">
+  ${sectionHead('Speakers', 'Speakers, 2010 to 2025', null, null, '')}
+  ${confSpeakerBlock()}
 </div></section>
 
-<section class="cta-band" style="padding-top:44px;padding-bottom:44px;background:#fff;border-top:1px solid var(--line);border-bottom:1px solid var(--line);color:inherit">
-  <div class="wrap"><div class="hero-eye" style="color:var(--ink-2)">${cx('pages.conference.ctaBandEyebrow', 'Next edition')}</div>
-    <h2 class="mt24" style="color:var(--ink-1);font-size:clamp(1.8rem,3.2vw,2.6rem);max-width:22ch">${cx('pages.conference.ctaBandTitle', 'Be there for Quantum Africa 8.')}</h2>
-    <div class="btns"><a class="btn teal" href="https://quantumafrica.org/" target="_blank" rel="noopener noreferrer">${cx('pages.conference.ctaBandBtn1', 'Visit Quantum Africa Conference Website')} <span class="ar" aria-hidden="true">&rarr;</span></a></div>
-  </div>
+<section class="sec tint"><div class="wrap">
+  ${sectionHead('Committee', 'Steering committee', null, null, '')}
+  ${nameGrid(CONF_SC, '', {photo:false})}
+  <h4 class="grp-h mt24">Former members</h4>
+  ${nameGrid(CONF_SC_PAST, '', {photo:false})}
+</div></section>
+
+<section class="cta-band">${ringMark('cta-ring')}
+  <div class="wrap"><div class="hero-eye">The next decade</div>
+  <h2 class="mt24">Help write the next ten years of African quantum.</h2>
+  <div class="btns">
+    <a class="btn teal" href="#/partners">Partner with us</a>
+    <a class="btn inv ghost" href="#/get-involved">Get involved</a>
+  </div></div>
 </section>`;
 };
 
 PAGES.confEdition = (slug) => {
   const c = CONF.find(x=>x.slug===slug) || CONF[CONF.length-1];
   const num = c.n.replace(/^0/,'');
-  const people = ['plenary','keynote','invited','steering','ipc','loc']
-    .reduce((t,k)=> t + (c[k] ? c[k].length : 0), 0)
-    + (c.invitedGroups ? c.invitedGroups.reduce((t,g)=>t+g.list.length,0) : 0);
-  const block = (key, label, title, note, cls) => c[key] ? `
+  const steeringList = c.steering || CONF_SC;
+  const block = (key, label, title, note, cls) => (c[key] && c[key].length) ? `
 <section class="sec ${cls||''}"><div class="wrap">
   ${sectionHead(
     cx('pages.confEdition.'+key+'Label', label),
@@ -3362,14 +3524,22 @@ PAGES.confEdition = (slug) => {
     <h4 class="grp-h">${esc(g.label)}</h4>
     ${nameGrid(g.list, g.list.length > 18 ? 'compact' : '', {photo:'sm'})}`).join('')}
 </div></section>` : '';
+  const speakers = (c.plenary||[]).length + (c.keynote||[]).length + (c.invited||[]).length
+    + (c.invitedGroups||[]).reduce((t,g)=>t+(g.list||[]).length,0);
+  const progBits = [];
+  if((c.plenary||[]).length) progBits.push(`${c.plenary.length} plenary talks`);
+  if((c.keynote||[]).length) progBits.push(`${c.keynote.length} keynote talks`);
+  if((c.invited||[]).length) progBits.push(`${c.invited.length} invited talks`);
+  const progGroups = (c.invitedGroups||[]).reduce((t,g)=>t+(g.list||[]).length,0);
+  if(progGroups) progBits.push(`${progGroups} invited speakers`);
   return `
-${crumb([{t:'Home',h:'#/'},{t:'Conference',h:'#/conference'},{t:'QA'+num}])}
-<section class="sec flush" style="padding:0"><div class="wrap">${(() => { const v = cval('pages.confEdition.heroImage') || c.heroImage || 'media/conference/kenitra.jpeg'; return `<div class="slot wide filled" style="position:relative;display:block;aspect-ratio:2400/1000;width:100%;overflow:hidden;background:var(--bg-3)"><img src="${esc(_assetSrc(v))}" alt="Photograph from Quantum Africa ${num}" loading="lazy" style="width:100%;height:100%;object-fit:cover;object-position:center 32%;display:block"></div>`; })()}</div></section>
+${crumb([{t:'Home',h:'#/'},{t:'Conference',h:'#/conference'},{t:'Edition '+num}])}
+<section class="sec flush" style="padding:0"><div class="wrap">${(() => { const v = cval('pages.confEdition.heroImage') || c.heroImage || CONF_PLACES[c.slug] || 'media/conference/kenitra.jpeg'; return `<div class="slot wide filled" style="position:relative;display:block;aspect-ratio:2400/1000;width:100%;overflow:hidden;background:var(--bg-3)"><img src="${esc(_assetSrc(v))}" alt="Photograph from Quantum Africa ${num}" loading="lazy" style="width:100%;height:100%;object-fit:cover;object-position:center 32%;display:block"></div>`; })()}</div></section>
 <section class="phero" style="padding-top:34px"><div class="wrap">
   <div class="phero-meta" style="margin:0 0 16px">
-    <span class="tag">${cx('pages.confEdition.editionPrefix', 'Edition')} ${esc(c.n)}</span>
+    <span class="tag">${cx('pages.confEdition.editionPrefix', 'Edition')} ${esc(num)}</span>
     <span class="pill ${c.latest?'current':'future'}">${c.latest?cx('pages.confEdition.statusRecent','Most recent'):cx('pages.confEdition.statusPast','Past edition')}</span>
-    <span class="pill current">${people} ${cx('pages.confEdition.peopleSuffix', 'people on record')}</span>
+    ${speakers?`<span class="pill current">${speakers} speakers</span>`:''}
   </div>
   <h1 style="font-size:clamp(2rem,4vw,3.2rem)">Quantum Africa ${num}</h1>
   <p class="lede">${esc(c.city)}, ${cCountry(c.country)} · ${esc(c.dates)}</p>
@@ -3395,7 +3565,14 @@ ${c.invited?`
   </div>
 </section>`:''}
 ${groups}
-${block('steering','Committee','Steering committee','As listed on this edition’s page.','tint')}
+<section class="sec tint"><div class="wrap">
+  ${sectionHead(
+    cx('pages.confEdition.steeringLabel', 'Committee'),
+    cx('pages.confEdition.steeringTitle', 'Steering committee'),
+    null
+  )}
+  ${nameGrid(steeringList, '', {photo:false})}
+</div></section>
 ${block('ipc','Committee','Programme committee',null,'')}
 ${c.loc?`
 <section class="sec tint"><div class="wrap">
@@ -3420,15 +3597,11 @@ ${c.sponsors?`
   <div class="prose">
     <h3>${cx('pages.confEdition.aboutHead', 'About this edition')}</h3>
     <p>${cx('pages.confEdition.aboutPrefix1', 'Quantum Africa')} ${num} ${cx('pages.confEdition.aboutPrefix2', 'was held in')} ${esc(c.city)}, ${cCountry(c.country)}, ${esc(c.dates)}.</p>
-    <h3>${cx('pages.confEdition.progHead', 'Programme')}</h3><p>${pht(cx('pages.confEdition.progBody', 'Session titles, talk titles and schedule'))}</p>
-    <h3>${cx('pages.confEdition.photosHead', 'Photographs')}</h3>
-    <div class="grid g3 mt16">${[1,2,3].map((i)=>{ const v = cval('pages.confEdition.photo'+i) || (Array.isArray(c.gallery) && c.gallery[i-1]) || (c.photos && c.photos[i-1]) || 'media/conference/kenitra.jpeg'; return `<div class="slot filled short" style="position:relative;display:block;aspect-ratio:3/2;min-height:180px;overflow:hidden;background:var(--bg-3);border-radius:12px"><img src="${esc(_assetSrc(v))}" alt="Conference photograph ${i}" loading="lazy" style="width:100%;height:100%;object-fit:cover;object-position:center;display:block;border-radius:12px"></div>`; }).join('')}</div>
-    <h3>${cx('pages.confEdition.portraitsHead', 'Portraits and profiles')}</h3>
-    <p>${pht(cx('pages.confEdition.portraitsBody', 'Every speaker and committee member above has an empty portrait slot and an empty profile link. Supply a 600×600 JPG and a URL, personal page, university page, ORCID or Google Scholar, per person. Use only photographs you have permission to publish.'))}</p>
+    <h3>${cx('pages.confEdition.progHead', 'Programme')}</h3><p>${progBits.length?`${cx('pages.confEdition.progPrefix', 'The programme included')} ${progBits.join(', ')}.`:cx('pages.confEdition.progBody', 'Programme details are held by the organisers.')}</p>
   </div>
   <aside>
     <div class="panel"><h5>${cx('pages.confEdition.glanceHead', 'At a glance')}</h5><dl class="dl-list">
-      <div class="dl-item"><dt>${cx('pages.confEdition.gEdition', 'Edition')}</dt><dd>QA${num}</dd></div>
+      <div class="dl-item"><dt>${cx('pages.confEdition.gEdition', 'Edition')}</dt><dd>${esc(num)}</dd></div>
       <div class="dl-item"><dt>${cx('pages.confEdition.gDates', 'Dates')}</dt><dd>${esc(c.dates)}</dd></div>
       <div class="dl-item"><dt>${cx('pages.confEdition.gCity', 'City')}</dt><dd>${esc(c.city)}</dd></div>
       <div class="dl-item"><dt>${cx('pages.confEdition.gCountry', 'Country')}</dt><dd>${cCountry(c.country)}</dd></div>
@@ -3469,14 +3642,14 @@ ${crumb([{t:'Home',h:'#/'},{t:'Pledge your support'}])}
 <section class="phero">${africaWatermark('wm-hero')}<div class="wrap">
   <div class="sec-idx"><span class="lbl">${cx('pages.support.heroEyebrow', 'Support us')}</span><i></i></div>
   <h1 class="mt24">${cx('pages.support.heroTitle', 'Pledge your support.')}</h1>
-  <p class="lede">${cx('pages.support.heroLede', 'Quantum Africa runs on people who decide to help. There is more than one way to do that, and not all of them cost money.')}</p>
+  <p class="lede">${cx('pages.support.heroLede', 'Quantum Africa depends on people who choose to help. There are several ways to contribute, not all of them financial.')}</p>
 </div></section>
 
 <section class="sec"><div class="wrap">
   ${sectionHead(
     cx('pages.support.waysEyebrow', 'Ways in'),
-    cx('pages.support.waysTitle', 'Pick the one that fits'),
-    cx('pages.support.waysLede', 'Every pledge is a conversation first. Tell us what you can offer and we will come back to you about what it would actually involve.')
+    cx('pages.support.waysTitle', 'Ways to support Quantum Africa'),
+    null
   )}
   <div class="grid g3">
     ${[['01',cx('pages.support.way1Title','Fund a programme'),cx('pages.support.way1Body','Underwrite a workshop, a cohort of students, or a year of the AI Tutor.'),cx('pages.support.way1Who','Organisations and individuals')],
@@ -3514,22 +3687,10 @@ ${crumb([{t:'Home',h:'#/'},{t:'Pledge your support'}])}
       </div>
       <div class="field"><label>${cx('pages.support.fMoreLbl','Tell us more')}</label><textarea rows="4" placeholder="${cx('pages.support.fMorePh','What you have in mind, and any constraints we should know about.')}"></textarea></div>
       <button class="btn teal">${cx('pages.support.fSubmit','Send my pledge')} <span class="ar" aria-hidden="true">&rarr;</span></button>
-      <p class="xs mt16">${pht(cx('pages.support.fNote', 'WIRE THIS FORM UP, endpoint, autoresponder and where submissions land. Until then it does nothing.'))}</p>
     </div>
   </div>
   <aside>
-    <div class="panel"><h5>${cx('pages.support.panelMoneyHead','Giving money')}</h5>
-      <p class="small">${cx('pages.support.donation', pht(cx('pages.support.donationNote','DONATION DETAILS, bank account, payment link, registered status and any tax position. Do not publish a donate button until this is real and the legal entity is confirmed.')))}</p>
-    </div>
-    <div class="panel mt16"><h5>${cx('pages.support.panelSplitHead','Where support goes')}</h5>
-      <dl class="dl-list">
-        <div class="dl-item"><dt>${cx('pages.support.splitProgLbl','Programmes')}</dt><dd>${cval('support.splitProgrammes')!=='' ? cval('support.splitProgrammes')+'%' : pht(cx('pages.support.splitProgPh','%'))}</dd></div>
-        <div class="dl-item"><dt>${cx('pages.support.splitStuLbl','Student costs')}</dt><dd>${cval('support.splitStudents')!=='' ? cval('support.splitStudents')+'%' : pht(cx('pages.support.splitStuPh','%'))}</dd></div>
-        <div class="dl-item"><dt>${cx('pages.support.splitOpsLbl','Operations')}</dt><dd>${cval('support.splitOperations')!=='' ? cval('support.splitOperations')+'%' : pht(cx('pages.support.splitOpsPh','%'))}</dd></div>
-      </dl>
-      <p class="xs mt16">${pht(cx('pages.support.splitNote', 'Publish a real breakdown, or remove this panel. An invented split is worse than none.'))}</p>
-    </div>
-    <div class="panel mt16"><h5>${cx('pages.support.panelPartnerHead','Partnering instead?')}</h5>
+    <div class="panel"><h5>${cx('pages.support.panelPartnerHead','Partnering instead?')}</h5>
       <a class="link-a" href="#/partners" style="display:flex">${cx('pages.support.panelPartnerLink','Institutional partnerships')} <span class="ar" aria-hidden="true">&rarr;</span></a>
     </div>
   </aside>
@@ -3539,7 +3700,7 @@ ${crumb([{t:'Home',h:'#/'},{t:'Pledge your support'}])}
   ${patternPanel('soft')}
   ${africaWatermark('wm-cta')}
   <div class="wrap"><div class="hero-eye">${cx('pages.support.ctaBandEyebrow', 'Thank you')}</div>
-    <h2 class="mt24">${cx('pages.support.ctaBandTitle', 'Every pledge is a door<br>opening for someone.')}</h2>
+    <h2 class="mt24">${cx('pages.support.ctaBandTitle', 'Your support sustains<br>our programmes.')}</h2>
     <div class="btns"><a class="btn teal" href="#/contact">${cx('pages.support.ctaBandBtn1', 'Talk to us first')} <span class="ar" aria-hidden="true">&rarr;</span></a><a class="btn inv ghost" href="#/impact">${cx('pages.support.ctaBandBtn2', 'See what we have done')}</a></div>
   </div>
 </section>`;
@@ -3553,8 +3714,8 @@ PAGES.opportunities = () => {
 ${crumb([{t:'Home',h:'#/'},{t:'Opportunities'}])}
 <section class="phero"><div class="wrap">
   <div class="sec-idx"><span class="lbl">${cx('pages.opportunities.heroEyebrow', 'Opportunities')}</span><i></i></div>
-  <h1 class="mt24">${cx('pages.opportunities.heroTitle', 'Your Quantum Journey Starts Here')}</h1>
-  <p class="lede">${cx('pages.opportunities.heroLede', 'Discover curated opportunities across quantum computing, research, academia, and industry, from Master’s and PhD positions to postdocs, internships, and professional roles, with anything based in Africa pushed to the top.')}</p>
+  <h1 class="mt24">${cx('pages.opportunities.heroTitle', 'Opportunities in quantum science and technology')}</h1>
+  <p class="lede">${cx('pages.opportunities.heroLede', 'Master’s and PhD positions, postdocs, internships and professional roles in quantum computing, research, academia and industry. African opportunities appear first.')}</p>
   <p class="feed-note" id="opFeed">${cx('pages.opportunities.feedLoading', 'Loading the latest listings…')}</p>
 </div></section>
 
@@ -3729,8 +3890,7 @@ function personShot(p, size){
   return p.photo
     ? `<div class="pc-shot filled"><img src="${esc(mediaUrl(p.photo))}" alt="${esc(p.name||'')}" loading="lazy"></div>`
     : `<div class="pc-shot">
-        <span class="pc-av">${svgIcon('user', size||44)}</span>
-        <span class="pc-spec">Portrait<br><em>1200×1500 · JPG</em></span>
+        <span class="pc-av">${svgIcon('user', size||28)}</span>
       </div>`;
 }
 function personCard(p){
@@ -3741,7 +3901,7 @@ function personCard(p){
       <h3>${p.name ? esc(p.name) : pht('Full name')}</h3>
       <p class="pc-role">${p.role ? esc(p.role) : pht('Role at Quantum Africa')}</p>
       ${where ? `<p class="pc-aff">${esc(where)}</p>` : ''}
-      <p class="pc-bio">${p.bio ? esc(p.bio) : pht('SHORT BIO, two or three sentences, written by this person')}</p>
+      <p class="pc-bio">${p.bio ? esc(p.bio) : pht('Biography to be published.')}</p>
       <div class="pc-foot">
         <button class="pc-more" type="button" data-bio="${esc(p.slug)}">Read bio</button>
         ${personLinks(p)}
@@ -3755,18 +3915,17 @@ ${crumb([{t:'Home',h:'#/'},{t:'About',h:'#/about'},{t:'Team'}])}
 <section class="phero">${africaWatermark('wm-hero')}<div class="wrap">
   <div class="sec-idx"><span class="lbl">${cx('pages.people.heroEyebrow', 'Team')}</span><i></i></div>
   <h1 class="mt24">${cx('pages.people.heroTitle', 'The people behind<br>Quantum Africa.')}</h1>
-  <p class="lede">${cx('pages.people.heroLede', 'A network is only its people. Everyone here writes their own entry ')}</p>
 </div></section>
 
 ${PEOPLE_GROUPS.map(([g, note], gi) => `
 <section class="sec ${gi % 2 ? 'tint' : ''}" style="padding-top:28px;padding-bottom:28px"><div class="wrap">
-  ${sectionHead(g, g, note)}
+  ${sectionHead(PEOPLE_EYEBROW[g] || 'Team', esc(g), note)}
   <div class="grid g4 pgrid">${PEOPLE.filter(p => p.group === g).map(personCard).join('')}</div>
 </div></section>`).join('')}
 
 <section class="sec" style="padding-top:34px;padding-bottom:36px"><div class="wrap">
   ${sectionHead(
-    cx('pages.people.wideEyebrow', 'Community Members'),
+    cx('pages.people.wideEyebrow', 'By the numbers'),
     cx('pages.people.wideTitle', 'Our Community Members'),
     cx('pages.people.wideLede', '')
   )}
@@ -3782,7 +3941,7 @@ ${PEOPLE_GROUPS.map(([g, note], gi) => `
   ${patternPanel('soft')}
   ${africaWatermark('wm-cta')}
   <div class="wrap"><div class="hero-eye">${cx('pages.people.ctaBandEyebrow', 'Join Us')}</div>
-    <h2 class="mt24">${cx('pages.people.ctaBandTitle', 'There is room here<br>for what you do.')}</h2>
+    <h2 class="mt24">${cx('pages.people.ctaBandTitle', 'Join the Quantum Africa community.')}</h2>
     <div class="btns"><a class="btn teal" href="#/join">${cx('pages.people.ctaBandBtn1', 'Join Quantum Africa')} <span class="ar" aria-hidden="true">&rarr;</span></a><a class="btn inv ghost" href="#/support">${cx('pages.people.ctaBandBtn2', 'Pledge your support')}</a></div>
   </div>
 </section>`;
@@ -3792,7 +3951,7 @@ PAGES.partners = () => `
 ${crumb([{t:'Home',h:'#/'},{t:'Collaborators & Partners',h:'#/partners'}])}
 <section class="phero"><div class="wrap">
   <div class="sec-idx"><span class="lbl">${cx('pages.partners.heroEyebrow', 'Collaborators & Partners')}</span><i></i></div>
-  <h1 class="mt24">${cx('pages.partners.heroTitle', 'Collaborators partners, and organisations we worked with')}</h1>
+  <h1 class="mt24">${cx('pages.partners.heroTitle', 'Partners and organisations we work with')}</h1>
   <p class="lede">${cx('pages.partners.heroLede', "Universities, research institutions, industry partners and international organisations building Africa's quantum workforce with us.")}</p>
   <div class="phero-meta"><a class="btn teal sm" href="#/contact">${cx('pages.partners.heroBtn', "Let's collaborate")}</a></div>
 </div></section>
@@ -3802,6 +3961,9 @@ ${crumb([{t:'Home',h:'#/'},{t:'Collaborators & Partners',h:'#/partners'}])}
     cx('pages.partners.wallTitle','Collaborators & Partners')
   )}
   <div class="logo-wall">${partnerWall()}</div>
+  <div class="cf-logos-block">
+    ${CONF_LOGO_ROWS.map(confLogoRow).join('')}
+  </div>
 </div></section>
 <section class="sec tint"><div class="wrap">
   ${sectionHead(
@@ -3822,7 +3984,7 @@ ${crumb([{t:'Home',h:'#/'},{t:'Collaborators & Partners',h:'#/partners'}])}
   ${sectionHead(
     cx('pages.partners.whyEyebrow','For institutions'),
     cx('pages.partners.whyTitle','Why institutions partner with Quantum Africa'),
-    cx('pages.partners.whyLede','A credible, measurable way to invest in African quantum capacity, with real reach, transparent outcomes and a single entry point to the continent.')
+    cx('pages.partners.whyLede','A credible, measurable way to invest in African quantum capacity, with transparent outcomes and one entry point to the continent.')
   )}
   <div class="grid g3">
     ${[[cx('pages.partners.why1Title','Continental reach'),cx('pages.partners.why1Body','Chapters in nine countries and a network reaching learners and researchers in 51 countries.')],
@@ -3838,7 +4000,7 @@ ${crumb([{t:'Home',h:'#/'},{t:'Collaborators & Partners',h:'#/partners'}])}
       .map(([n,l])=>`<div class="metric"><span class="n">${n}</span><span class="l">${l}</span></div>`).join('')}
   </div>
   <div class="phero-meta" style="margin-top:30px">
-    <a class="btn teal" href="#/programs">${cx('pages.partners.whyCta1','Our Three Pillars')}</a>
+    <a class="btn teal" href="#/programs">${cx('pages.partners.whyCta1','Our Four Pillars')}</a>
     <a class="btn inv ghost" href="#/contact">${cx('pages.partners.whyCta2','Start a conversation')}</a>
   </div>
 </div></section>
@@ -3857,7 +4019,7 @@ ${crumb([{t:'Home',h:'#/'},{t:'Programs',h:'#/education'},{t:'University Program
     <div class="sec-idx"><span class="lbl">${cx('pages.universities.heroEyebrow', 'Programs · University partnerships')}</span><i></i></div>
     <div>
       <h1 class="mt24" style="font-size:clamp(2rem,4.2vw,3.3rem);line-height:1.05;letter-spacing:-.03em;max-width:20ch">${cx('pages.universities.heroTitle', 'Bring Quantum to Your Campus')}</h1>
-      <p class="lede mt16" style="max-width:52ch">${cx('pages.universities.heroLede', 'Structured programmes that help African universities launch, teach and grow quantum, from first workshops to long-term research partnerships.')}</p>
+      <p class="lede mt16" style="max-width:52ch">${cx('pages.universities.heroLede', 'Structured programmes that help African universities launch and grow quantum teaching and research.')}</p>
       <div class="phero-meta mt24">
         <a class="btn teal" href="#/contact">${cx('pages.universities.heroBtn1', 'Start a partnership')} <span class="ar" aria-hidden="true">&rarr;</span></a>
         <a class="btn ghost" href="#/education">${cx('pages.universities.heroBtn2', 'Explore programmes')}</a>
@@ -3892,7 +4054,7 @@ ${crumb([{t:'Home',h:'#/'},{t:'Programs',h:'#/education'},{t:'University Program
 <section class="sec tint"><div class="wrap">
   ${sectionHead(
     cx('pages.universities.howEyebrow', 'How we start'),
-    cx('pages.universities.howTitle', 'From first email to first workshop'),
+    cx('pages.universities.howTitle', 'How a partnership begins'),
     cx('pages.universities.howLede', '')
   )}
   <div class="grid g2" style="gap:14px">
@@ -3922,7 +4084,7 @@ ${crumb([{t:'Home',h:'#/'},{t:'For Students'}])}
   ${ringMark('cta-ring')}
   <div class="wrap">
     <div class="sec-idx"><span class="lbl">${cx('pages.students.heroEyebrow', 'For students')}</span><i></i></div>
-    <h1 style="max-width:14ch">${cx('pages.students.heroTitle', 'Start Your Quantum Journey')}</h1>
+    <h1 style="max-width:14ch">${cx('pages.students.heroTitle', 'Start learning quantum computing')}</h1>
     <p class="lede mt24">${cx('pages.students.heroLede', '')}</p>
   </div>
 </section>
@@ -3945,8 +4107,8 @@ ${crumb([{t:'Home',h:'#/'},{t:'For Students'}])}
 <section class="sec tint"><div class="wrap">
   ${sectionHead(
     cx('pages.students.realityEyebrow', 'Reality check'),
-    cx('pages.students.realityTitle', 'What you actually need'),
-    cx('pages.students.realityLede', 'Curiosity, some linear algebra, and an internet connection. That is the entry bar.')
+    cx('pages.students.realityTitle', 'What you need to get started'),
+    cx('pages.students.realityLede', 'Curiosity, some linear algebra and an internet connection are enough to begin.')
   )}
   <div class="grid g3">
     ${[[cx('pages.students.r1Title','No prior quantum'),cx('pages.students.r1Desc','Every programme starts from first principles.')],
@@ -3966,11 +4128,22 @@ ${crumb([{t:'Home',h:'#/'},{t:'For Students'}])}
   <div class="grid g3">${VOICES.concat(Array.from({length: Math.max(0, 3 - VOICES.length)}).map(()=>({}))).slice(0,3).map(v=>`<div class="vq rv">
     <span class="vq-quote-tl" aria-hidden="true">"</span>
     <span class="vq-quote-br" aria-hidden="true">"</span>
+    <div class="vq-head">${circuitRing(v.photo || '')}</div>
     <div class="vq-body" style="order:1"><p style="font-size:1.02rem;line-height:1.55">${v.quote ? esc(v.quote) : cx('pages.students.voicesQuotePlaceholder', pht('[ Student quote ]'))}</p></div>
     <div class="vq-by" style="order:2;text-align:left;margin-top:14px">
       <div class="xs" style="font-size:0.78rem;font-weight:500;letter-spacing:0.01em;color:var(--muted);text-transform:none">${(v.name ? esc(v.name) : cx('pages.students.voicesWhoPlaceholder', pht('[ Name ]'))) + (v.institution ? ' · ' + esc(v.institution) : ' · ' + pht('[ University ]')) + (v.country ? ' · ' + esc(tc(v.country)) : ' · ' + pht('[ Country ]'))}</div>
     </div>
   </div>`).join('')}</div>
+</div></section>
+
+<section class="sec"><div class="wrap">
+  ${sectionHead(
+    cx('pages.students.oppsEyebrow', 'Opportunities'),
+    cx('pages.students.oppsTitle', 'Open right now'),
+    null,
+    {t:cx('pages.students.oppsCta', 'All opportunities'),h:'#/opportunities'}
+  )}
+  <div class="opps">${oppPick(3).map(oppRow).join('')}</div>
 </div></section>
 
 <section class="cta-band">
@@ -3986,7 +4159,7 @@ PAGES.researchers = () => `
 ${crumb([{t:'Home',h:'#/'},{t:'For Researchers'}])}
 <section class="phero"><div class="wrap">
   <div class="sec-idx"><span class="lbl">${cx('pages.researchers.heroEyebrow', 'For researchers')}</span><i></i></div>
-  <h1 class="mt24">${cx('pages.researchers.heroTitle', 'Collaborate. Research. Build.')}</h1>
+  <h1 class="mt24">${cx('pages.researchers.heroTitle', 'Research collaboration with Quantum Africa')}</h1>
   <p class="lede">${cx('pages.researchers.heroLede', 'Open projects, open code. Bring one, join one, or supervise students through one.')}</p>
 </div></section>
 <section class="sec"><div class="wrap">
@@ -4017,7 +4190,7 @@ PAGES.news = () => `
 ${crumb([{t:'Home',h:'#/'},{t:'News & Articles'}])}
 <section class="phero"><div class="wrap">
   <div class="sec-idx"><span class="lbl">${cx('pages.news.heroEyebrow', 'News &amp; articles')}</span><i></i></div>
-  <h1>${cx('pages.news.heroTitle', 'What the network is doing.')}</h1>
+  <h1>${cx('pages.news.heroTitle', 'News from across the network.')}</h1>
   <p class="lede">${cx('pages.news.heroLede', 'News, chapter updates, member stories and reports.')}</p>
 </div></section>
 
@@ -4050,7 +4223,7 @@ ${crumb([{t:'Home',h:'#/'},{t:'News & Articles'}])}
     <div>
       ${sectionHead(
         cx('pages.news.newsletterEyebrow', 'Newsletter'),
-        cx('pages.news.newsletterTitle', 'Get it in your inbox'),
+        cx('pages.news.newsletterTitle', 'Subscribe to our newsletter'),
         cx('pages.news.newsletterLede', 'One email a month: what happened, what is coming, and which deadlines are close.')
       )}
     </div>
@@ -4080,12 +4253,12 @@ ${crumb([{t:'Home',h:'#/'},{t:'News',h:'#/news'},{t:'Article'}])}
 <section class="sec"><div class="wrap-n">
   <div class="news-meta" style="margin-bottom:20px"><span class="t">${cx('pages.article.metaTypePlaceholder', pht('Type'))}</span><span>${cx('pages.article.metaDatePlaceholder', pht('DATE'))}</span><span>${cx('pages.article.metaReadPlaceholder', pht('READ TIME'))}</span></div>
   <h1 style="font-size:clamp(1.9rem,3.4vw,2.9rem)">${cx('pages.article.headlinePlaceholder', pht('Article headline'))}</h1>
-  <p class="lede mt16">${cx('pages.article.standfirstPlaceholder', pht('Standfirst, one or two sentences'))}</p>
+  <p class="lede mt16">${cx('pages.article.standfirstPlaceholder', pht('Standfirst'))}</p>
   <div class="prose mt32">
-    <p>${cx('pages.article.bodyPlaceholder1', pht('BODY, the full article, written by the chapter or the author and edited in the CMS.'))}</p>
-    <p>${cx('pages.article.bodyPlaceholder2', pht('BODY continued'))}</p>
+    <p>${cx('pages.article.bodyPlaceholder1', pht('Article body'))}</p>
+    <p>${cx('pages.article.bodyPlaceholder2', pht('Continued'))}</p>
     <h3>${cx('pages.article.subheadPlaceholder', pht('Subheading'))}</h3>
-    <p>${cx('pages.article.bodyPlaceholder3', pht('BODY continued'))}</p>
+    <p>${cx('pages.article.bodyPlaceholder3', pht('Continued'))}</p>
   </div>
 </div></section>
 <section class="sec tint"><div class="wrap">
@@ -4161,7 +4334,7 @@ PAGES.join = () => `
 ${crumb([{t:'Home',h:'#/'},{t:'Join'}])}
 <section class="phero"><div class="wrap">
   <div class="sec-idx"><span class="lbl">${cx('pages.join.heroEyebrow', 'Join')}</span><i></i></div>
-  <h1 class="mt24">${cx('pages.join.heroTitle', "Be Part of Africa's Quantum Future.")}</h1>
+  <h1 class="mt24">${cx('pages.join.heroTitle', "Join Quantum Africa.")}</h1>
 </div></section>
 <section class="sec"><div class="wrap"><div class="side">
   <div>
@@ -4276,13 +4449,13 @@ ${crumb([{t:'Home',h:'#/'},{t:'Legal'}])}
   <div class="prose mt32">
     <h3>Privacy Policy</h3>${privacy
       ? _mdToHtml(privacy)
-      : `<p>${pht('PRIVACY POLICY, required before collecting emails. Must cover what is collected, why, how long it is kept, and how to request deletion.')}</p>`}
+      : `<p>${pht('Privacy policy to be published.')}</p>`}
     <h3 class="mt48">Terms of Use</h3>${terms
       ? _mdToHtml(terms)
       : `<p>${pht('TERMS OF USE')}</p>`}
     <h3 class="mt48">Code of Conduct</h3>${conduct
       ? _mdToHtml(conduct)
-      : `<p>${pht('CODE OF CONDUCT, expected behaviour at events and in community channels, and how to report a problem. Universities and funders will look for this.')}</p>`}
+      : `<p>${pht('Code of conduct to be published.')}</p>`}
   </div>
 </div></section>`;
 };
@@ -4305,7 +4478,6 @@ const ROUTES = [
   [/^\/programs$/,                 () => PAGES.programs()],
   [/^\/pillars$/,                  () => PAGES.programs()],
   [/^\/ecosystem$/,                () => PAGES.ecosystem()],
-  [/^\/retrospective$/,            () => PAGES.retrospective()],
   [/^\/governance$/,               () => PAGES.governance()],
   [/^\/publications$/,             () => PAGES.publications()],
   [/^\/news-impact$/,              () => PAGES.newsImpact()],
@@ -4348,10 +4520,9 @@ const SEO_DESC_HOME  = 'Quantum Africa is a pan-African organization building ca
 const SEO_TITLE_BY_ROUTE = {
   'about':        'About Quantum Africa: Building a pan-African quantum community',
   'impact':       'Impact: Quantum Africa projects, chapters and community outcomes',
-  'programs':     'Our Three Pillars: Quantum Education, Quantum Research & Innovation, and Ecosystem Development',
-  'pillars':      'Our Three Pillars: Quantum Education, Quantum Research & Innovation, and Ecosystem Development',
+  'programs':     'Our Four Pillars: Education & Talent, Awareness & Policy, Funding & Capital, and Innovation & Ecosystem',
+  'pillars':      'Our Four Pillars: Education & Talent, Awareness & Policy, Funding & Capital, and Innovation & Ecosystem',
   'ecosystem':    'The African Quantum Ecosystem: chapters, universities and research community',
-  'retrospective':'10 Years of Quantum in Africa: a decade of progress, a future of possibilities',
   'governance':   'Leadership & Governance: the board, directors and advisory committees of Quantum Africa',
   'publications': 'Reports & Publications: annual reports, policy briefs and research outputs',
   'news-impact':  'News & Impact: announcements, research and verified impact from Quantum Africa',
@@ -4382,7 +4553,6 @@ const SEO_DESC_BY_ROUTE = {
   'programs':     'Quantum Africa works across three pillars: Quantum Education & Talent Development, Quantum Research & Innovation, and Ecosystem Development & Collaboration, built for partnership with universities, governments, industry and funders.',
   'pillars':      'Quantum Africa works across three pillars: Quantum Education & Talent Development, Quantum Research & Innovation, and Ecosystem Development & Collaboration, built for partnership with universities, governments, industry and funders.',
   'ecosystem':    'The African Quantum Ecosystem: Quantum Africa\u2019s national chapters, university network, research community and continental partnerships, one connected ecosystem for quantum science and technology in Africa.',
-  'retrospective':'10 Years of Quantum in Africa: a retrospective on the development of quantum science and technology across the continent over the past decade, its researchers, universities, conferences and collaborations.',
   'governance':   'Meet the board of directors, executive team and advisory committees of Quantum Africa, a pan-African non-profit advancing quantum science and technology across the continent.',
   'publications': 'Reports, policy briefs, papers, preprints and open resources from Quantum Africa and its collaborators across the continent.',
   'news-impact':  'The latest news, research, institutional partnerships and verified impact indicators from Quantum Africa across the African continent.',
@@ -4552,6 +4722,7 @@ function render(){
   if(path === '/' || path === '') { initSlider(); initTyping(); initHighlight(); }
   initMap();
   initFilters();
+  initConference();
   closeDrawer();
 }
 
@@ -4580,9 +4751,6 @@ function buildNav(){
     <div class="grp">${n.label}</div>
     ${n.items.map(it=>`<a class="dl" href="${it.h}">${it.t}</a>`).join('')}
   `).join('') + `<div class="grp">More</div>
-    <a class="dl" href="#/governance">Leadership &amp; Governance</a>
-    <a class="dl" href="#/retrospective">10 Years of Quantum in Africa</a>
-    <a class="dl" href="#/publications">Reports &amp; Publications</a>
     <a class="dl" href="#/events">Events</a>
     <a class="dl" href="#/impact">Our Impact</a>
     <a class="dl" href="#/contact">Contact</a>`;
@@ -4798,6 +4966,63 @@ function initFilters(){
   loadContent();
 }
 
+/* Conference speakers: one tab per edition, newest first, with a search box.
+   Re-attached on every render, so no state has to survive a route change. */
+function initConference(){
+  const spk = document.querySelector('.cf-spk');
+  if(!spk) return;
+  const tabs = [...spk.querySelectorAll('[data-cftab]')];
+  const panels = [...spk.querySelectorAll('.cf-panel')];
+  const search = spk.querySelector('[data-cfsearch]');
+  const activate = slug => {
+    tabs.forEach(t=>{
+      const on = t.dataset.cftab === slug;
+      t.classList.toggle('on', on);
+      t.setAttribute('aria-selected', on ? 'true' : 'false');
+      t.tabIndex = on ? 0 : -1;
+    });
+    panels.forEach(p=>{ p.hidden = p.id !== 'cfpanel-' + slug; });
+  };
+  const filterSpeakers = () => {
+    const q = (search && search.value ? search.value : '').trim().toLowerCase();
+    const active = panels.find(p => !p.hidden) || panels[0];
+    if(!active) return;
+    let any = false;
+    active.querySelectorAll('.cf-grp-block').forEach(block=>{
+      let shown = 0;
+      block.querySelectorAll('.cf-spk-card').forEach(card=>{
+        const hit = !q || (card.dataset.s || '').includes(q);
+        card.hidden = !hit;
+        if(hit) shown++;
+      });
+      block.hidden = shown === 0;
+      if(shown) any = true;
+    });
+    const none = active.querySelector('.cf-spk-none');
+    if(none) none.hidden = any;
+  };
+  if(tabs.length) activate(tabs[0].dataset.cftab);
+  tabs.forEach((t,i)=>{
+    t.addEventListener('click', ()=>{ activate(t.dataset.cftab); filterSpeakers(); });
+    t.addEventListener('keydown', e=>{
+      let ni = null;
+      if(e.key === 'ArrowRight' || e.key === 'ArrowDown') ni = (i + 1) % tabs.length;
+      else if(e.key === 'ArrowLeft' || e.key === 'ArrowUp') ni = (i - 1 + tabs.length) % tabs.length;
+      else if(e.key === 'Home') ni = 0;
+      else if(e.key === 'End') ni = tabs.length - 1;
+      if(ni === null) return;
+      e.preventDefault();
+      tabs[ni].focus();
+      activate(tabs[ni].dataset.cftab);
+      filterSpeakers();
+    });
+  });
+  if(search){
+    let t = null;
+    search.addEventListener('input', ()=>{ clearTimeout(t); t = setTimeout(filterSpeakers, 120); });
+  }
+}
+
 function applyFilters(bar){
   const kind = bar.dataset.filter;
   const get = k => { const c = bar.querySelector(`.chip.on[data-k="${k}"]`); return c ? c.dataset.v : 'All'; };
@@ -4925,9 +5150,9 @@ function bioModal(slug){
         ${where ? `<p class="bio-aff">${esc(where)}</p>` : ''}
         ${body
           ? body.split(/\n{2,}/).map(par => `<p>${esc(par)}</p>`).join('')
-          : `<p>${pht('FULL BIOGRAPHY, as many paragraphs as this person wants to write. Written by them, not about them.')}</p>`}
+          : `<p>${pht('Full biography to be published.')}</p>`}
         <h4>Research interests</h4>
-        <p>${(p.interests && p.interests.length) ? esc(p.interests.join(', ')) : pht('Comma-separated interests')}</p>
+        <p>${(p.interests && p.interests.length) ? esc(p.interests.join(', ')) : pht('Interests to be published.')}</p>
       </div>
     </div>`;
   document.body.appendChild(el);
@@ -5056,7 +5281,7 @@ function rebuildFromContent(){
     const people = clist('people');
     if(people.length){
       PEOPLE = people.map((p, i) => Object.assign({ slug: p.id || ('p' + (i+1)),
-        group: p.group || 'Directors and Leadership' }, p));
+        group: p.group || 'Directors & Leadership' }, p));
     }
   });
   _safe(() => {
