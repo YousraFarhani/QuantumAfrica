@@ -834,12 +834,6 @@ tr:last-child td{border-bottom:0}
 .sec.inv .card,.sec.deep .card{background:rgba(255,255,255,.055);border-color:rgba(255,255,255,.14)}
 .sec.inv .card-b h4,.sec.deep .card-b h4{color:#fff}
 .sec.inv .card-b p,.sec.inv .why-card p,.sec.deep .card-b p,.sec.deep .why-card p{color:rgba(255,255,255,.72)}
-.metric-row{display:grid;grid-template-columns:repeat(4,1fr);gap:18px;margin-top:34px}
-.metric{text-align:center;padding:20px 12px;border-radius:var(--r);background:color-mix(in srgb,var(--ink) 5%,transparent);border:1px solid var(--line)}
-.metric .n{font-family:var(--f);font-weight:800;font-size:clamp(1.7rem,3vw,2.3rem);letter-spacing:-.03em;background:var(--duo-w);-webkit-background-clip:text;background-clip:text;color:transparent;line-height:1}
-.metric .l{display:block;margin-top:9px;font-family:var(--f);font-weight:500;font-size:.74rem;letter-spacing:.08em;text-transform:uppercase;color:rgba(255,255,255,.62)}
-.sec.inv .metric,.sec.deep .metric{background:rgba(255,255,255,.055);border-color:rgba(255,255,255,.14)}
-@media(max-width:760px){.metric-row{grid-template-columns:1fr 1fr}}
 .dl-list{display:flex;flex-direction:column;margin:0}
 .dl-item{display:flex;justify-content:space-between;gap:16px;padding:12px 0;border-bottom:1px solid var(--line);font-size:.87rem}
 .dl-item:last-child{border-bottom:0}
@@ -1505,6 +1499,13 @@ a.cf-logo-in:hover,a.cf-logo-in:focus-visible{opacity:.78}
 @media(max-width:1024px){.cf-logos-block.insec .cf-logos-row{grid-template-columns:repeat(3,1fr)}}
 @media(max-width:640px){.cf-logos-block.insec .cf-logos-row{grid-template-columns:repeat(2,1fr)}
   .cf-logos-block.insec .cf-logo-mark{min-height:84px}.cf-logos-block.insec .cf-logo-mark img{max-height:76px}}
+
+/* Partners page: the conference logos without a panel, matching the logo wall */
+.cf-logos-block.plain{margin-top:clamp(30px,3.6vw,50px);padding:0;background:none;border:0;border-radius:0}
+.cf-logos-block.plain .cf-logos + .cf-logos{margin-top:clamp(30px,3.6vw,46px)}
+.cf-logos-block.plain .cf-logos-h{text-align:center}
+.cf-logos-block.plain .cf-logos-row{display:flex;flex-wrap:wrap;justify-content:center;align-items:center;gap:clamp(18px,2.4vw,30px) clamp(28px,4vw,56px)}
+.cf-logos-block.plain .cf-logo{flex:0 1 auto;max-width:220px}
 
 /* closing band */
 .cf-close-in{display:flex;flex-wrap:wrap;align-items:center;justify-content:space-between;gap:22px 40px}

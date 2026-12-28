@@ -1765,7 +1765,7 @@ function initHighlight(){
    Every file listed here was supplied by the team and lives in
    public/media/partners_logo/. A missing file falls back to the name as text. */
 const CONF_LOGO_ROWS = [
-  {t:'Host universities', items:[
+  {t:'Host universities', partnersTitle:'Host universities for the Quantum Africa conference', items:[
     {n:'University of KwaZulu-Natal',                              u:'https://www.ukzn.ac.za/', f:'UKZN-Logo-Color.png'},
     {n:'Mohammed V University, Rabat',                             u:'https://www.um5.ac.ma/',  f:'Université Mohammed V.webp'},
     {n:'Stellenbosch University',                                  u:'https://www.sun.ac.za/',  f:'Stellenbosch_University_New_Logo.jpg'},
@@ -1775,7 +1775,7 @@ const CONF_LOGO_ROWS = [
     {n:'Durban University of Technology',                          u:'https://www.dut.ac.za/',  f:'durban.png'},
     {n:'University of Kigali',                                     u:'https://uok.ac.rw/',     f:'univ_kigali.png'},
   ]},
-  {t:'Sponsors and partners of past editions', items:[
+  {t:'Sponsors and partners of past editions', partnersTitle:'Sponsors and partners of past editions of the Quantum Africa conference', items:[
     {n:'Abdus Salam International Centre for Theoretical Physics', u:'https://www.ictp.it/', f:'ictp.webp'},
     {n:'ICTP East African Institute for Fundamental Research',     u:'https://eaifr.org/',   f:'ictp.png'},
     {n:'International Union of Pure and Applied Physics',          u:'https://iupap.org/',   f:'IUPAP_logo.png'},
@@ -3951,18 +3951,15 @@ PAGES.partners = () => `
 ${crumb([{t:'Home',h:'#/'},{t:'Collaborators & Partners',h:'#/partners'}])}
 <section class="phero"><div class="wrap">
   <div class="sec-idx"><span class="lbl">${cx('pages.partners.heroEyebrow', 'Collaborators & Partners')}</span><i></i></div>
-  <h1 class="mt24">${cx('pages.partners.heroTitle', 'Partners and organisations we work with')}</h1>
+  <h1 class="mt24">${cx('pages.partners.heroTitle', 'Partners and organisations<br>we work with')}</h1>
   <p class="lede">${cx('pages.partners.heroLede', "Universities, research institutions, industry partners and international organisations building Africa's quantum workforce with us.")}</p>
   <div class="phero-meta"><a class="btn teal sm" href="#/contact">${cx('pages.partners.heroBtn', "Let's collaborate")}</a></div>
 </div></section>
 <section class="sec"><div class="wrap">
-  ${sectionHead(
-    cx('pages.partners.wallEyebrow','Directory'),
-    cx('pages.partners.wallTitle','Collaborators & Partners')
-  )}
+  <div class="sec-title"><h2>${cx('pages.partners.wallTitle','Collaborators & Partners')}</h2></div>
   <div class="logo-wall">${partnerWall()}</div>
-  <div class="cf-logos-block">
-    ${CONF_LOGO_ROWS.map(confLogoRow).join('')}
+  <div class="cf-logos-block plain">
+    ${CONF_LOGO_ROWS.map(r=>confLogoRow({...r, t:r.partnersTitle||r.t})).join('')}
   </div>
 </div></section>
 <section class="sec tint"><div class="wrap">
@@ -3983,8 +3980,7 @@ ${crumb([{t:'Home',h:'#/'},{t:'Collaborators & Partners',h:'#/partners'}])}
 <section class="sec deep"><div class="wrap">
   ${sectionHead(
     cx('pages.partners.whyEyebrow','For institutions'),
-    cx('pages.partners.whyTitle','Why institutions partner with Quantum Africa'),
-    cx('pages.partners.whyLede','A credible, measurable way to invest in African quantum capacity, with transparent outcomes and one entry point to the continent.')
+    cx('pages.partners.whyTitle','Why institutions partner with Quantum Africa')
   )}
   <div class="grid g3">
     ${[[cx('pages.partners.why1Title','Continental reach'),cx('pages.partners.why1Body','Chapters in nine countries and a network reaching learners and researchers in 51 countries.')],
@@ -3994,10 +3990,6 @@ ${crumb([{t:'Home',h:'#/'},{t:'Collaborators & Partners',h:'#/partners'}])}
        [cx('pages.partners.why5Title','Policy access'),cx('pages.partners.why5Body','A seat at the table as Africa&rsquo;s quantum community engages governments and global fora.')],
        [cx('pages.partners.why6Title','Co-branded visibility'),cx('pages.partners.why6Body','Joint workshops, reports and events, with recognition for your institution across our network.')]]
       .map(([t,d])=>`<div class="card pad rv why-card"><div class="card-b"><h4>${t}</h4><p>${d}</p></div></div>`).join('')}
-  </div>
-  <div class="metric-row">
-    ${[[cnum('stats.chapters',9),'National chapters'],[cnum('stats.countries',51),'Countries reached'],[cnum('stats.members',414),'Community members'],[cnum('stats.events',12),'Events held']]
-      .map(([n,l])=>`<div class="metric"><span class="n">${n}</span><span class="l">${l}</span></div>`).join('')}
   </div>
   <div class="phero-meta" style="margin-top:30px">
     <a class="btn teal" href="#/programs">${cx('pages.partners.whyCta1','Our Four Pillars')}</a>
