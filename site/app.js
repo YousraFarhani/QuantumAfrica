@@ -89,7 +89,7 @@ let CONF = [
      {n:'Ilya Sinayskiy', a:'University of KwaZulu-Natal'},
    ]},
 
-  {n:'02', slug:'qa2', year:'2012', city:'Northern Drakensberg', country:'South Africa',
+  {n:'02', slug:'qa2', year:'2012', city:'Drakensberg', country:'South Africa',
    dates:'3–7 September 2012',
    locLabel:'Organising committee',
    plenary:[
@@ -2286,7 +2286,7 @@ ${crumb([{t:'Home',h:'#/'},{t:'Programs',h:'#/programs'},{t:'Our Four Pillars'}]
         <a class="btn ghost sm" href="#/partners">Partner as a funder</a>
       </div>
     </div>
-    <div class="pillar-visual">${media('network','Photograph: quantum funding and capital partnership','16:9','wide')}</div>
+    <div class="pillar-visual"><div class="slot wide filled"><img src="${esc(_assetSrc('media/projects/Quantum Funding Growth Dashboard.png'))}" alt="Quantum funding and capital" loading="lazy"></div></div>
   </div>
 </div></section>
 
@@ -2305,7 +2305,7 @@ ${crumb([{t:'Home',h:'#/'},{t:'Programs',h:'#/programs'},{t:'Our Four Pillars'}]
         <li><b>Country chapters and the university network</b> that connect Africa into one quantum ecosystem.</li>
       </ul>
     </div>
-    <div class="pillar-visual"><div class="slot wide filled"><img src="/media/programs/Programs.png" alt="Quantum innovation and ecosystem" loading="lazy"></div></div>
+    <div class="pillar-visual"><div class="slot wide filled"><img src="${esc(_assetSrc('media/projects/Quantum_innovation.png'))}" alt="Quantum innovation and ecosystem" loading="lazy"></div></div>
   </div>
   <div class="grid g2" style="margin-top:44px">
     <div class="card pad rv"><div class="card-b">
