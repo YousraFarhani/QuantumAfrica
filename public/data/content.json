@@ -18,19 +18,19 @@
     "eyebrow": "",
     "statements": [
       {
+        "a": "Advancing quantum science and ",
+        "b": "technology across Africa.",
+        "lede": "Connecting African talent, institutions, research, and global opportunities to build a strong and sustainable quantum ecosystem."
+      },
+      {
         "a": "We are building Africa’s ",
         "b": "quantum ecosystem.",
-        "lede": "We equip African students, educators and researchers with the knowledge, skills and opportunities to shape the quantum future."
+        "lede": "An institutional, continental platform connecting African quantum talent, universities, researchers, industry, governments and international partners."
       },
       {
-        "a": "We are training Africa’s ",
-        "b": "quantum generation.",
-        "lede": "Building accessible learning pathways and strengthening the talent, skills and institutions needed for Africa to thrive in the quantum era."
-      },
-      {
-        "a": " We are connecting Africa to ",
-        "b": "the Quantum World.",
-        "lede": "We connect African talent and institutions with education, research and global opportunities in quantum technology."
+        "a": "Education, research and ",
+        "b": "ecosystem development.",
+        "lede": "Four pillars, one continent and one flagship conference."
       }
     ],
     "slides": [
@@ -114,13 +114,52 @@
   },
   "people": [
     {
-      "name": "Yousra Farhani",
-      "group": "Directors and Leadership",
+      "name": "Prof Francesco Petruccione",
+      "group": "Directors & Leadership",
       "category": "",
-      "role": "Founder & Director",
+      "role": "Board Director",
+      "institution": "Stellenbosch University",
+      "country": "South Africa",
+      "photo": "media/team/francesco.jpeg",
+      "bio": "Professor at Stellenbosch University and chair of the Quantum Africa Conference series steering committee, he has guided the series since its first edition in Durban in 2010.",
+      "fullBio": "Professor at Stellenbosch University and chair of the Quantum Africa Conference series steering committee. He has guided the Quantum Africa Conference series since its first edition in Durban in 2010.",
+      "interests": [
+        "Quantum information science",
+        "Open quantum systems",
+        "Quantum computing"
+      ],
+      "chapter": "",
+      "linkedin": "",
+      "scholar": "",
+      "orcid": ""
+    },
+    {
+      "name": "Prof Yaseera Ismail",
+      "group": "Directors & Leadership",
+      "category": "",
+      "role": "Board Director",
+      "institution": "University of KwaZulu-Natal",
+      "country": "South Africa",
+      "photo": "media/team/yassera.jpeg",
+      "bio": "Professor at the University of KwaZulu-Natal and a member of the Quantum Africa Conference organising committee.",
+      "fullBio": "Professor at the University of KwaZulu-Natal and a member of the Quantum Africa Conference organising committee.",
+      "interests": [
+        "Quantum optics",
+        "Quantum information"
+      ],
+      "chapter": "",
+      "linkedin": "",
+      "scholar": "",
+      "orcid": ""
+    },
+    {
+      "name": "Yousra Farhani",
+      "group": "Directors & Leadership",
+      "category": "",
+      "role": "Founder & Executive Director",
       "institution": "Niels Bohr Institute, NQCP, University of Copenhagen",
       "country": "Algeria",
-      "photo": "media/2ed89ea2fe4af44c.png",
+      "photo": "media/team/Yousra_PP.png",
       "bio": "Founder of Quantum Africa, and PhD in Quantum Computing at Niels Bohr Institute, NQCP, University of Copenhagen.",
       "fullBio": "Founder of Quantum Africa, and PhD in Quantum Computing at Niels Bohr Institute, NQCP, University of Copenhagen.",
       "interests": [
@@ -135,7 +174,7 @@
     },
     {
       "name": "Walid Elmaouki",
-      "group": "Directors and Leadership",
+      "group": "Directors & Leadership",
       "category": "",
       "role": "Co-founder & Director",
       "institution": "New York University of Abu Dhabi",
@@ -154,7 +193,7 @@
     },
     {
       "name": "Dr. Maria Schuld",
-      "group": "Directors and Leadership",
+      "group": "Directors & Leadership",
       "category": "",
       "role": "Board Director",
       "institution": "",
@@ -392,7 +431,7 @@
     },
     {
       "name": "Aliyu Ibrahim Usman",
-      "group": "Directors and Leadership",
+      "group": "Directors & Leadership",
       "category": "",
       "role": "Partnerships & Outreach Lead ",
       "institution": "Kwantom",
@@ -429,7 +468,7 @@
     },
     {
       "name": "Somtochukwu Igwegbe",
-      "group": "Directors and Leadership",
+      "group": "Executive Team",
       "category": "",
       "role": "Lead Business Development",
       "institution": "Quantum Africa",
@@ -449,7 +488,7 @@
     },
     {
       "name": "Gamal Moneep",
-      "group": "Directors and Leadership",
+      "group": "Executive Team",
       "category": "",
       "role": "HR Manager",
       "institution": "Breast Cancer Therapeutics Ltd",
@@ -468,7 +507,7 @@
     },
     {
       "name": "Rana Saad",
-      "group": "Directors and Leadership",
+      "group": "Executive Team",
       "category": "",
       "role": "Education & Outreach",
       "institution": "",
@@ -548,7 +587,7 @@
     },
     {
       "name": "Israa Souiki",
-      "group": "Directors and Leadership",
+      "group": "Executive Team",
       "category": "",
       "role": "Lead Media & Communication",
       "institution": "",
@@ -563,6 +602,22 @@
       ],
       "chapter": "",
       "linkedin": "https://www.linkedin.com/in/israa-souiki",
+      "scholar": "",
+      "orcid": ""
+    },
+    {
+      "name": "Rodéo Oswald Y. TOHA",
+      "group": "Executive Team",
+      "category": "",
+      "role": "Education and Partnerships",
+      "institution": "",
+      "country": "Benin",
+      "photo": "media/team/Rodeo.jpeg",
+      "bio": "Rodéo Oswald Y. TOHA is an AI researcher driven by a simple idea: deep understanding begins with intuition. His work and teaching focus on making complex ideas clear enough to reason about, question, and build upon.",
+      "fullBio": "Rodéo Oswald Y. TOHA is an AI researcher driven by a simple idea: deep understanding begins with intuition. His work and teaching focus on making complex ideas clear enough to reason about, question, and build upon.\n\nHis long-term vision is to create a research lab in Africa where young scientists can learn deeply, experiment freely, innovate, and grow into independent researchers. For him, research is not only about creating new methods, but also about building the next generation of African scientists capable of shaping the future of AI.",
+      "interests": [],
+      "chapter": "",
+      "linkedin": "https://www.linkedin.com/in/rodeooswald/",
       "scholar": "",
       "orcid": ""
     },
@@ -724,7 +779,7 @@
       "title": "Quantum-Inspired Machine Learning for Disease Prediction",
       "area": "Quantum machine learning · Health",
       "short": "A feature-mapping and interpretability study asking whether quantum-inspired kernels help on the small, noisy health datasets African clinical research actually produces.",
-      "description": "Quantum-inspired feature maps are nonlinear kernel transforms motivated by parameterised quantum circuits, and they run on ordinary hardware. The open question is whether they classify better than classical kernels on small, noisy data, the situation common in African health research, where a study may have a few hundred labelled cases rather than a few hundred thousand.\n\nCandidate datasets include malaria microscopy, malaria rapid-test metadata and TB screening records. Quantum-inspired kernels are compared directly against classical baselines on the same splits, with the same preprocessing, so the comparison means something.\n\nAccuracy is not the only measure. A model a clinician cannot interrogate is not usable in a clinic, so the study also asks what each approach gives up in interpretability and what it costs to train and run. Both findings get published. A clear negative result is more valuable than a positive one nobody can reproduce.\n\nData note for the site: any clinical dataset used must be openly licensed or covered by an agreement with the institution holding it, with ethics approval where required. Settled before modelling starts, not after.",
+      "description": "Quantum-inspired feature maps are nonlinear kernel transforms motivated by parameterised quantum circuits, and they run on ordinary hardware. The open question is whether they classify better than classical kernels on small, noisy data, the situation common in African health research, where a study may have a few hundred labelled cases rather than a few hundred thousand.\n\nCandidate datasets include malaria microscopy, malaria rapid-test metadata and TB screening records. Quantum-inspired kernels are compared directly against classical baselines on the same splits, with the same preprocessing, so the comparison means something.\n\nAccuracy is not the only measure. A model a clinician cannot interrogate is not usable in a clinic, so the study also asks what each approach gives up in interpretability and what it costs to train and run. Both findings get published. A clear negative result is more valuable than a positive one nobody can reproduce.",
       "objectives": [
         "Assemble and document a small set of openly licensed, low-data African health datasets",
         "Implement quantum-inspired feature maps and matched classical baselines under one evaluation protocol",
@@ -799,7 +854,7 @@
       "title": "Quantum Education LLM for African Communities",
       "area": "Education technology · Quantum education",
       "short": "A domain-specific language model for quantum computing education, built for the contexts, prior backgrounds and constraints African learners actually have.",
-      "description": "A general-purpose model can answer a quantum computing question. What it cannot easily do is tell whether the person asking has already met linear algebra, whether they are on a phone with a data cap, or whether the example it just reached for means anything where they live. This project asks what a model built specifically for quantum education across African communities would need to do differently.\n\nThree constraints shape it. Prior background varies enormously, so the model has to meet a learner where they are rather than where a syllabus assumes. Language and context matter, so worked examples should be recognisable. And resources are finite, so it has to remain usable on modest hardware and an intermittent connection.\n\nThe project runs alongside the AI Tutor and feeds into it.\n\n[ SCOPE TO CONFIRM WITH THE PROJECT LEAD, whether this is fine-tuning an open model, building a retrieval layer over curated quantum teaching material, or both. ]",
+      "description": "A general-purpose model can answer a quantum computing question. What it cannot easily do is tell whether the person asking has already met linear algebra, whether they are on a phone with a data cap, or whether the example it just reached for means anything where they live. This project asks what a model built specifically for quantum education across African communities would need to do differently.\n\nThree constraints shape it. Prior background varies enormously, so the model has to meet a learner where they are rather than where a syllabus assumes. Language and context matter, so worked examples should be recognisable. And resources are finite, so it has to remain usable on modest hardware and an intermittent connection.\n\nThe project runs alongside the AI Tutor and feeds into it.",
       "objectives": [
         "Assemble and license a curated corpus of quantum computing teaching material",
         "Adapt a model to that corpus and to varied prior backgrounds, and evaluate it on real learner questions",
@@ -823,7 +878,7 @@
       "title": "Quantum Computing for Healthcare Applications",
       "area": "Quantum algorithms · Health",
       "short": "Where in the biomedical research pipeline quantum methods could genuinely shorten a computation, and where they could not.",
-      "description": "Biomedical research contains several stages that are computationally expensive: molecular simulation, structure and binding prediction, optimisation over large combinatorial spaces. Quantum computing is often proposed for these in general terms. This project takes the narrower and more useful question, which specific stages have a structure a quantum or hybrid method could actually help with, on hardware that exists or is credibly near.\n\nThe work is a mapping exercise before it is an implementation one: identify the candidate stages, characterise what makes each one hard, and match them against what these algorithms can currently do. Ruling a stage out is a result, and a more honest one than a demonstration that only works on a toy instance.\n\n[ SCOPE TO CONFIRM WITH THE PROJECT LEAD, which stage or stages the project will take on, and whether the output is a survey, a benchmark or a prototype. ]",
+      "description": "Biomedical research contains several stages that are computationally expensive: molecular simulation, structure and binding prediction, optimisation over large combinatorial spaces. Quantum computing is often proposed for these in general terms. This project takes the narrower and more useful question, which specific stages have a structure a quantum or hybrid method could actually help with, on hardware that exists or is credibly near.\n\nThe work is a mapping exercise before it is an implementation one: identify the candidate stages, characterise what makes each one hard, and match them against what these algorithms can currently do. Ruling a stage out is a result, and a more honest one than a demonstration that only works on a toy instance.",
       "objectives": [
         "Map the computationally intensive stages of a defined biomedical research pipeline",
         "Match each against quantum and hybrid algorithms, and state the hardware each would require",
@@ -848,7 +903,7 @@
       "title": "Secure Quantum Machine Learning",
       "area": "Quantum machine learning · Security",
       "short": "Whether quantum machine learning models can be attacked, how, and what it takes to make them trustworthy.",
-      "description": "Classical machine learning has a well-developed literature on how models fail under attack: adversarial examples, data poisoning, model extraction, privacy leakage from training data. Quantum machine learning is young enough that the equivalent picture is incomplete. This project asks which of those attacks carry over unchanged, which change shape in a quantum or hybrid pipeline, and which are new.\n\nThe security question is inseparable from a trust question. A model whose failure modes are unknown and whose behaviour cannot be audited should not carry a decision that matters, and that holds for a quantum model exactly as it does for a classical one.\n\n[ SCOPE TO CONFIRM WITH THE PROJECT LEAD, which threat model and which class of QML model the project takes on first. ]",
+      "description": "Classical machine learning has a well-developed literature on how models fail under attack: adversarial examples, data poisoning, model extraction, privacy leakage from training data. Quantum machine learning is young enough that the equivalent picture is incomplete. This project asks which of those attacks carry over unchanged, which change shape in a quantum or hybrid pipeline, and which are new.\n\nThe security question is inseparable from a trust question. A model whose failure modes are unknown and whose behaviour cannot be audited should not carry a decision that matters, and that holds for a quantum model exactly as it does for a classical one.",
       "objectives": [
         "Survey the known attacks on classical ML and assess which transfer to quantum models",
         "Characterise the threat models specific to quantum and hybrid pipelines",
@@ -958,6 +1013,15 @@
       "category": "Industry",
       "logo": "/media/partners/new-event.png",
       "url": "",
+      "country": "Global",
+      "note": ""
+    },
+    {
+      "id": "International_Year_of_Quantum_logo.png",
+      "name": "International Year of Quantum",
+      "category": "International organisations",
+      "logo": "/media/partners/International_Year_of_Quantum_logo.png",
+      "url": "https://quantum2025.org/",
       "country": "Global",
       "note": ""
     }
@@ -1142,516 +1206,6 @@
     "photos": [],
     "profiles": []
   },
-  "confEditions": [
-    {
-      "edition": "QA1",
-      "slug": "qa1",
-      "number": "01",
-      "year": "2010",
-      "city": "Durban",
-      "country": "South Africa",
-      "dates": "19–24 September 2010",
-      "host": "University of KwaZulu-Natal",
-      "website": "",
-      "heroImage": "",
-      "theme": "",
-      "locNote": "All committee members are part of the Quantum Research Group, School of Physics, University of KwaZulu-Natal.",
-      "locLabel": "Organising committee",
-      "invitedLabel": "Invited speakers and topics",
-      "invited": [
-        {
-          "name": "Hans Briegel",
-          "affiliation": "University of Innsbruck, Innsbruck, Austria",
-          "topic": "Quantum effects in biology"
-        },
-        {
-          "name": "Andreas Buchleitner",
-          "affiliation": "University of Freiburg, Freiburg, Germany",
-          "topic": "Transport, disorder, and entanglement"
-        },
-        {
-          "name": "Tommaso Calarco",
-          "affiliation": "University of Ulm, Ulm, Germany",
-          "topic": "To be announced"
-        },
-        {
-          "name": "Lajos Diósi",
-          "affiliation": "Research Institute for Particle and Nuclear Physics, Budapest, Hungary",
-          "topic": "Quantum information loss by frame averaging"
-        },
-        {
-          "name": "Artur Ekert",
-          "affiliation": "University of Oxford, Oxford, United Kingdom",
-          "topic": "Less reality, more security"
-        },
-        {
-          "name": "Serge Haroche",
-          "affiliation": "Collège de France & École Normale Supérieure, Paris, France",
-          "topic": "Manipulation and control of non-classical field states in cavity QED"
-        },
-        {
-          "name": "Arne Kastberg",
-          "affiliation": "University of Nice – CNRS, Nice, France",
-          "topic": "Quantum information with cold atoms and photons"
-        },
-        {
-          "name": "Sir Peter Knight",
-          "affiliation": "Imperial College London, United Kingdom",
-          "topic": "Quantum state engineering and the simulation of nature"
-        },
-        {
-          "name": "Hermann Uys",
-          "affiliation": "National Institute of Standards and Technology, Boulder, Colorado, USA",
-          "topic": "Toward spin squeezing of trapped beryllium ions"
-        }
-      ],
-      "plenary": [],
-      "keynote": [],
-      "ipc": [],
-      "loc": [
-        {
-          "name": "Francesco Petruccione",
-          "affiliation": "",
-          "role": "Conference chair"
-        },
-        {
-          "name": "Thomas Konrad",
-          "affiliation": "",
-          "role": "Conference secretary"
-        },
-        {
-          "name": "Elena Brüning",
-          "affiliation": "",
-          "role": ""
-        },
-        {
-          "name": "Asif Mirza",
-          "affiliation": "",
-          "role": ""
-        },
-        {
-          "name": "Mervin Moodley",
-          "affiliation": "",
-          "role": ""
-        },
-        {
-          "name": "Michael Nock",
-          "affiliation": "",
-          "role": ""
-        },
-        {
-          "name": "Michael Porrmann",
-          "affiliation": "",
-          "role": ""
-        },
-        {
-          "name": "Moritz Rehn",
-          "affiliation": "",
-          "role": ""
-        },
-        {
-          "name": "Ilya Sinayskiy",
-          "affiliation": "",
-          "role": ""
-        }
-      ],
-      "summary": ""
-    },
-    {
-      "edition": "QA2",
-      "slug": "qa2",
-      "number": "02",
-      "year": "2012",
-      "city": "Northern Drakensburg",
-      "country": "South Africa",
-      "dates": "3–7 September 2012",
-      "host": "",
-      "website": "",
-      "heroImage": "",
-      "theme": "",
-      "locNote": "",
-      "locLabel": "Organising committee",
-      "invitedLabel": "",
-      "invited": [],
-      "plenary": [
-        {
-          "name": "Luiz Davidovich",
-          "affiliation": "Federal University of Rio de Janeiro, Brazil"
-        },
-        {
-          "name": "Artur Ekert",
-          "affiliation": "National University of Singapore / University of Oxford, UK"
-        },
-        {
-          "name": "Nicolas Gisin",
-          "affiliation": "University of Geneva, Switzerland"
-        },
-        {
-          "name": "Fedor Jelezko",
-          "affiliation": "Ulm University, Germany"
-        },
-        {
-          "name": "Miles Padgett",
-          "affiliation": "University of Glasgow, UK"
-        }
-      ],
-      "keynote": [
-        {
-          "name": "Angelo Bassi",
-          "affiliation": "University of Trieste, Italy"
-        },
-        {
-          "name": "Andreas Buchleitner",
-          "affiliation": "University of Freiburg, Germany"
-        },
-        {
-          "name": "Marco Genovese",
-          "affiliation": "INRiM, Torino, Italy"
-        },
-        {
-          "name": "Beatrix Hiesmayr",
-          "affiliation": "University of Vienna, Austria"
-        },
-        {
-          "name": "Wolfgang Loeffler",
-          "affiliation": "Leiden University, Netherlands"
-        },
-        {
-          "name": "Norbert Lütkenhaus",
-          "affiliation": "University of Waterloo, Canada"
-        },
-        {
-          "name": "Michele Mosca",
-          "affiliation": "University of Waterloo, Canada"
-        },
-        {
-          "name": "Juan Pablo Paz",
-          "affiliation": "University of Buenos Aires, Argentina"
-        },
-        {
-          "name": "Timothy Ralph",
-          "affiliation": "University of Queensland, Australia"
-        },
-        {
-          "name": "Luis Sánchez Soto",
-          "affiliation": "Complutense University of Madrid, Spain"
-        },
-        {
-          "name": "Wolfgang Schleich",
-          "affiliation": "Ulm University, Germany"
-        },
-        {
-          "name": "Simone Severini",
-          "affiliation": "University College London, UK"
-        },
-        {
-          "name": "Paolo Villoresi",
-          "affiliation": "University of Padova, Italy"
-        }
-      ],
-      "ipc": [],
-      "loc": [
-        {
-          "name": "Francesco Petruccione",
-          "affiliation": "NITheP KZN & University of KwaZulu-Natal",
-          "role": "Chair"
-        },
-        {
-          "name": "Elena Bruning",
-          "affiliation": "University of KwaZulu-Natal",
-          "role": ""
-        },
-        {
-          "name": "Thomas Konrad",
-          "affiliation": "University of KwaZulu-Natal",
-          "role": ""
-        },
-        {
-          "name": "Ilya Sinayskiy",
-          "affiliation": "NITheP KZN",
-          "role": ""
-        },
-        {
-          "name": "Sile Nic Chormaic",
-          "affiliation": "University of KwaZulu-Natal",
-          "role": ""
-        },
-        {
-          "name": "Stef Roux",
-          "affiliation": "National Laser Centre, CSIR",
-          "role": ""
-        },
-        {
-          "name": "Hermann Uys",
-          "affiliation": "National Laser Centre, CSIR",
-          "role": ""
-        }
-      ],
-      "summary": ""
-    },
-    {
-      "edition": "QA3",
-      "slug": "qa3",
-      "number": "03",
-      "year": "2014",
-      "city": "Rabat",
-      "country": "Morocco",
-      "dates": "22–26 September 2014",
-      "host": "Mohamed V-Agdal University",
-      "website": "",
-      "heroImage": "",
-      "theme": "",
-      "locNote": "",
-      "locLabel": "Organising committee",
-      "invitedLabel": "",
-      "invited": [],
-      "plenary": [
-        {
-          "name": "Serge Haroche",
-          "affiliation": "Collège de France & École Normale Supérieure, Paris, France"
-        },
-        {
-          "name": "Fedor Jelezko",
-          "affiliation": "University of Ulm, Germany"
-        },
-        {
-          "name": "Greg Scholes",
-          "affiliation": "Princeton University, USA"
-        }
-      ],
-      "keynote": [
-        {
-          "name": "Markus Aspelmeyer",
-          "affiliation": "University of Vienna, Austria"
-        },
-        {
-          "name": "Rainer Blatt",
-          "affiliation": "University of Innsbruck / IQOQI, Austria"
-        },
-        {
-          "name": "Nilanjana Datta",
-          "affiliation": "University of Cambridge, UK"
-        },
-        {
-          "name": "Mark Hillery",
-          "affiliation": "City University of New York, USA"
-        },
-        {
-          "name": "Tjaart Krüger",
-          "affiliation": "University of Pretoria, South Africa"
-        },
-        {
-          "name": "Alexandra Olaya-Castro",
-          "affiliation": "University College London, UK"
-        },
-        {
-          "name": "Bruno Robert",
-          "affiliation": "CEA Saclay, France"
-        },
-        {
-          "name": "Christine Silberhorn",
-          "affiliation": "Paderborn University, Germany"
-        },
-        {
-          "name": "Peter Zoller",
-          "affiliation": "University of Innsbruck / IQOQI, Austria"
-        }
-      ],
-      "ipc": [
-        {
-          "name": "Martin Plenio",
-          "affiliation": "University of Ulm, Germany",
-          "role": "Chair"
-        },
-        {
-          "name": "Alain Aspect",
-          "affiliation": "Institut d’Optique, Paris, France",
-          "role": ""
-        },
-        {
-          "name": "Angelo Bassi",
-          "affiliation": "University of Trieste, Italy",
-          "role": ""
-        },
-        {
-          "name": "Michael Berry",
-          "affiliation": "University of Bristol, UK",
-          "role": ""
-        },
-        {
-          "name": "Mohamed Bourennane",
-          "affiliation": "University of Stockholm, Sweden",
-          "role": ""
-        },
-        {
-          "name": "Luiz Davidovich",
-          "affiliation": "Federal University of Rio de Janeiro, Brazil",
-          "role": ""
-        },
-        {
-          "name": "Jiangfeng Du",
-          "affiliation": "University of Science and Technology of China, Hefei, China",
-          "role": ""
-        },
-        {
-          "name": "Morad El Baz",
-          "affiliation": "Mohamed V-Agdal University, Rabat, Morocco",
-          "role": ""
-        },
-        {
-          "name": "Fesseha Kassahun",
-          "affiliation": "University of Addis Ababa, Ethiopia",
-          "role": ""
-        },
-        {
-          "name": "Abdel-Shafy Fahmy Obada",
-          "affiliation": "Al-Azhar University, Cairo, Egypt",
-          "role": ""
-        },
-        {
-          "name": "Gerard Milburn",
-          "affiliation": "The University of Queensland, Australia",
-          "role": ""
-        },
-        {
-          "name": "Michele Mosca",
-          "affiliation": "University of Waterloo, Ontario, Canada",
-          "role": ""
-        },
-        {
-          "name": "Mio Murao",
-          "affiliation": "The University of Tokyo, Japan",
-          "role": ""
-        },
-        {
-          "name": "Terry Rudolph",
-          "affiliation": "Imperial College, London, UK",
-          "role": ""
-        },
-        {
-          "name": "Herman Uys",
-          "affiliation": "Council for Scientific and Industrial Research, Pretoria, South Africa",
-          "role": ""
-        },
-        {
-          "name": "Rienk van Grondelle",
-          "affiliation": "VU University, Amsterdam, The Netherlands",
-          "role": ""
-        }
-      ],
-      "loc": [
-        {
-          "name": "Yassine Hassouni",
-          "affiliation": "Mohamed V-Agdal University, Rabat, Morocco",
-          "role": "Chair"
-        },
-        {
-          "name": "Asmae Arbaoui",
-          "affiliation": "Mohamed V-Agdal University, Rabat, Morocco",
-          "role": "Communications"
-        },
-        {
-          "name": "Aziz Bouchene",
-          "affiliation": "Paul Sabatier University, Toulouse, France",
-          "role": ""
-        },
-        {
-          "name": "Daniel Braun",
-          "affiliation": "Institut für Theoretische Physik, Universität Tübingen, Germany",
-          "role": ""
-        }
-      ],
-      "summary": ""
-    },
-    {
-      "edition": "QA4",
-      "slug": "qa4",
-      "number": "04",
-      "year": "2016",
-      "city": "",
-      "country": "",
-      "dates": "",
-      "host": "",
-      "website": "",
-      "heroImage": "",
-      "theme": "",
-      "locNote": "",
-      "locLabel": "Organising committee",
-      "invitedLabel": "",
-      "invited": [],
-      "plenary": [],
-      "keynote": [],
-      "ipc": [],
-      "loc": [],
-      "summary": ""
-    },
-    {
-      "edition": "QA5",
-      "slug": "qa5",
-      "number": "05",
-      "year": "2018",
-      "city": "",
-      "country": "",
-      "dates": "",
-      "host": "",
-      "website": "",
-      "heroImage": "",
-      "theme": "",
-      "locNote": "",
-      "locLabel": "Organising committee",
-      "invitedLabel": "",
-      "invited": [],
-      "plenary": [],
-      "keynote": [],
-      "ipc": [],
-      "loc": [],
-      "summary": ""
-    },
-    {
-      "edition": "QA6",
-      "slug": "qa6",
-      "number": "06",
-      "year": "2022",
-      "city": "",
-      "country": "",
-      "dates": "",
-      "host": "",
-      "website": "",
-      "heroImage": "",
-      "theme": "",
-      "locNote": "",
-      "locLabel": "Organising committee",
-      "invitedLabel": "",
-      "invited": [],
-      "plenary": [],
-      "keynote": [],
-      "ipc": [],
-      "loc": [],
-      "summary": ""
-    },
-    {
-      "edition": "QA7",
-      "slug": "qa7",
-      "number": "07",
-      "year": "2024",
-      "city": "",
-      "country": "",
-      "dates": "",
-      "host": "",
-      "website": "",
-      "heroImage": "",
-      "theme": "",
-      "locNote": "",
-      "locLabel": "Organising committee",
-      "invitedLabel": "",
-      "invited": [],
-      "plenary": [],
-      "keynote": [],
-      "ipc": [],
-      "loc": [],
-      "summary": ""
-    }
-  ],
   "tutor": {
     "intro": "",
     "status": "",
@@ -1816,12 +1370,12 @@
   "pages.about": {
     "heroEyebrow": "About us",
     "heroTitle": "Building Africa’s Quantum Capacity",
-    "heroLede": "Quantum Africa is building the people, knowledge, research capacity, and institutional connections Africa needs to participate in, and help shape, the global quantum future.",
+    "heroLede": "Quantum Africa is building the people, knowledge, research capacity and institutional connections Africa needs to help shape the global quantum future.",
     "heroImage": "media/6c583a94e65b5194.jpg",
     "whoWeAreHead": "",
-    "whoWeAreBody": "Quantum Africa is a pan-African organization advancing quantum science and technology through education, research, talent development, and collaboration. We connect students, researchers, educators, universities, professionals, and partners across Africa and beyond.\nOur work is focused on building lasting capacity, not simply delivering individual programmes or events. We create pathways that enable people to learn, develop skills, conduct research, access opportunities, collaborate internationally, and grow into leaders in the quantum ecosystem.",
+    "whoWeAreBody": "Quantum Africa is a pan-African organization advancing quantum science and technology through education, research, talent development and collaboration. We connect students, researchers, educators, universities, professionals and partners across Africa and beyond.\nOur focus is lasting capacity, not single programmes or events. We create pathways to learn, develop skills, conduct research, access opportunities, collaborate internationally and grow into quantum leaders.",
     "storyHead": "",
-    "storyBody": "Quantum Africa was with a simple conviction: Africa should not be a passive observer of the quantum revolution. The continent has talented students, researchers, and institutions, but greater access to education, research opportunities, networks, and global collaboration is needed to unlock this potential.\n\nThe organization began by bringing together students, researchers, and quantum enthusiasts through educational activities, community engagement, and knowledge sharing. What started as an initiative to make quantum computing more accessible gradually grew into a broader pan-African effort focused on developing talent and strengthening the emerging quantum ecosystem.\n\nAs the community expanded, Quantum Africa developed national chapters, educational programmes, research initiatives, workshops, webinars, and international collaborations, creating new pathways for African talent to engage with quantum science and technology.\n\nToday, Quantum Africa is building the foundations for a connected continental ecosystem, linking people, universities, research, opportunities, and global partners to help develop Africa’s quantum capacity for the long term.",
+    "storyBody": "Quantum Africa began with a simple conviction: Africa should not be a passive observer of the quantum revolution. The continent has talented students, researchers and institutions, but needs greater access to education, research opportunities, networks and global collaboration.\n\nIt started by bringing students, researchers and enthusiasts together through educational activities and knowledge sharing. That grew into a pan-African effort with national chapters, educational programmes, research initiatives, workshops, webinars and international collaborations. Today we link people, universities, research, opportunities and global partners to build Africa’s quantum capacity for the long term.",
     "missionHead": "",
     "missionBody": "To build Africa’s capacity in quantum science and technology by expanding access to quality education, strengthening research and innovation, developing the next generation of quantum leaders and workforce, and connecting African talent and institutions with the global quantum ecosystem.",
     "visionHead": "",
