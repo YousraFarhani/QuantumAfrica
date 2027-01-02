@@ -3996,6 +3996,17 @@ ${crumb([{t:'Home',h:'#/'},{t:'Collaborators & Partners',h:'#/partners'}])}
     <a class="btn inv ghost" href="#/contact">${cx('pages.partners.whyCta2','Start a conversation')}</a>
   </div>
 </div></section>
+<section class="sec tint"><div class="wrap">
+  ${sectionHead(
+    cx('pages.partners.formEyebrow','Apply'),
+    cx('pages.partners.formTitle','Become a partner'),
+    cx('pages.partners.formLede','Tell us about your institution and how you would like to work with Quantum Africa. It takes a few minutes.')
+  )}
+  <div class="form-embed">
+    <iframe src="https://docs.google.com/forms/d/e/1FAIpQLSd5AzXOJMDwnLs6OoDW6jesHfKyyHqx4X6wvbCZIwEDkiCZ0w/viewform?embedded=true" title="Partner with us form" loading="lazy">Loading form&hellip;</iframe>
+  </div>
+  <p class="small mt16">${cx('pages.partners.formFallback','If the form does not load, ')}<a href="https://docs.google.com/forms/d/e/1FAIpQLSd5AzXOJMDwnLs6OoDW6jesHfKyyHqx4X6wvbCZIwEDkiCZ0w/viewform" target="_blank" rel="noopener noreferrer">${cx('pages.partners.formFallbackLink','open it in a new tab')}</a>.</p>
+</div></section>
 <section class="cta-band">
   ${ringMark('cta-ring')}
   <div class="wrap"><h2>${cx('pages.partners.ctaBandTitle','Let&rsquo;s collaborate.')}</h2>

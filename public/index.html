@@ -1507,6 +1507,11 @@ a.cf-logo-in:hover,a.cf-logo-in:focus-visible{opacity:.78}
 .cf-logos-block.plain .cf-logos-row{display:flex;flex-wrap:wrap;justify-content:center;align-items:center;gap:clamp(18px,2.4vw,30px) clamp(28px,4vw,56px)}
 .cf-logos-block.plain .cf-logo{flex:0 1 auto;max-width:220px}
 
+/* Partners page: embedded Google Form */
+.form-embed{margin-top:clamp(24px,3vw,38px);border:1px solid var(--line);border-radius:var(--r);overflow:hidden;background:#fff}
+.form-embed iframe{display:block;width:100%;height:2260px;border:0}
+@media(max-width:640px){.form-embed iframe{height:2560px}}
+
 /* closing band */
 .cf-close-in{display:flex;flex-wrap:wrap;align-items:center;justify-content:space-between;gap:22px 40px}
 .cf-close-eye{font-family:var(--f);font-weight:600;font-size:.74rem;letter-spacing:.16em;text-transform:uppercase;color:var(--ink-3);display:inline-flex;align-items:center;gap:12px}
@@ -6340,6 +6345,17 @@ ${crumb([{t:'Home',h:'#/'},{t:'Collaborators & Partners',h:'#/partners'}])}
     <a class="btn teal" href="#/programs">${cx('pages.partners.whyCta1','Our Four Pillars')}</a>
     <a class="btn inv ghost" href="#/contact">${cx('pages.partners.whyCta2','Start a conversation')}</a>
   </div>
+</div></section>
+<section class="sec tint"><div class="wrap">
+  ${sectionHead(
+    cx('pages.partners.formEyebrow','Apply'),
+    cx('pages.partners.formTitle','Become a partner'),
+    cx('pages.partners.formLede','Tell us about your institution and how you would like to work with Quantum Africa. It takes a few minutes.')
+  )}
+  <div class="form-embed">
+    <iframe src="https://docs.google.com/forms/d/e/1FAIpQLSd5AzXOJMDwnLs6OoDW6jesHfKyyHqx4X6wvbCZIwEDkiCZ0w/viewform?embedded=true" title="Partner with us form" loading="lazy">Loading form&hellip;</iframe>
+  </div>
+  <p class="small mt16">${cx('pages.partners.formFallback','If the form does not load, ')}<a href="https://docs.google.com/forms/d/e/1FAIpQLSd5AzXOJMDwnLs6OoDW6jesHfKyyHqx4X6wvbCZIwEDkiCZ0w/viewform" target="_blank" rel="noopener noreferrer">${cx('pages.partners.formFallbackLink','open it in a new tab')}</a>.</p>
 </div></section>
 <section class="cta-band">
   ${ringMark('cta-ring')}
