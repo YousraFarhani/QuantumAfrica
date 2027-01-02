@@ -1507,6 +1507,11 @@ a.cf-logo-in:hover,a.cf-logo-in:focus-visible{opacity:.78}
 .cf-logos-block.plain .cf-logos-row{display:flex;flex-wrap:wrap;justify-content:center;align-items:center;gap:clamp(18px,2.4vw,30px) clamp(28px,4vw,56px)}
 .cf-logos-block.plain .cf-logo{flex:0 1 auto;max-width:220px}
 
+/* Partners page: embedded Google Form */
+.form-embed{margin-top:clamp(24px,3vw,38px);border:1px solid var(--line);border-radius:var(--r);overflow:hidden;background:#fff}
+.form-embed iframe{display:block;width:100%;height:2260px;border:0}
+@media(max-width:640px){.form-embed iframe{height:2560px}}
+
 /* closing band */
 .cf-close-in{display:flex;flex-wrap:wrap;align-items:center;justify-content:space-between;gap:22px 40px}
 .cf-close-eye{font-family:var(--f);font-weight:600;font-size:.74rem;letter-spacing:.16em;text-transform:uppercase;color:var(--ink-3);display:inline-flex;align-items:center;gap:12px}
